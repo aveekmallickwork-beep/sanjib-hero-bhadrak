@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Builds index.html, models/*.html, sitemap.xml from js/data.js. Run: python3 build.py"""
-import json, re, pathlib, html
+import json, re, pathlib, html, time
+V = str(int(time.time()))
 ROOT = pathlib.Path(__file__).parent
 BASE = 'https://aveekmallickwork-beep.github.io/sanjib-hero-bhadrak/'
 data = (ROOT/'js/data.js').read_text(encoding='utf-8')
@@ -25,7 +26,7 @@ def head(title, desc, root, path, extra=''):
 <meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{BASE}images/og.png">
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
 {FONTS}
-<link rel="stylesheet" href="{root}css/style.css">
+<link rel="stylesheet" href="{root}css/style.css?v={V}">
 {extra}</head>'''
 
 def nav(root, home=False):
@@ -42,8 +43,8 @@ WA_ICON = '<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 
 def footer(root):
     return f'''<footer><span data-i="foot">Sanjib Hero, Bhadrak · Authorised Hero MotoCorp sales &amp; service</span><span>© <span id="yr"></span> Sanjib Hero · <a href="https://www.heromotocorp.com" target="_blank" rel="noopener">heromotocorp.com</a></span></footer>
 <a class="fab" data-wa="" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">{WA_ICON}</a>
-<script src="{root}js/data.js"></script>
-<script src="{root}js/app.js"></script>
+<script src="{root}js/data.js?v={V}"></script>
+<script src="{root}js/app.js?v={V}"></script>
 </body>
 </html>
 '''

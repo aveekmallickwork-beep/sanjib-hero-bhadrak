@@ -34,7 +34,7 @@ a{color:inherit}
 .tr{display:flex;justify-content:flex-end;align-items:center;gap:10px}
 .lang{display:flex;border-radius:999px;background:rgba(0,0,0,.28);padding:3px}.lang button{min-height:38px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:#fff;font:700 14px Manrope,"Noto Sans Oriya",sans-serif;cursor:pointer}.lang button[aria-pressed=true]{background:#fff;color:#1a0f09}
 .tr .pill{min-height:42px;padding:8px 18px;font-size:14px}
-@media(max-width:900px){.top .wrap{grid-template-columns:1fr auto}.nav{grid-column:1/-1;order:3;overflow-x:auto;margin:0 -8px;scrollbar-width:none}.tr .pill{display:none}}
+@media(max-width:900px){.hero{padding-top:132px}.mhero{padding-top:140px}.top .wrap{grid-template-columns:1fr auto}.nav{grid-column:1/-1;order:3;overflow-x:auto;margin:0 -8px;scrollbar-width:none}.tr .pill{display:none}}
 
 /* home hero */
 .hero{min-height:min(100svh,920px);background:radial-gradient(120% 80% at 50% 38%,#ffc27e 0%,#f39a4f 32%,#d9622a 62%,#8e3313 100%);color:#fff;padding:96px max(5vw,16px) 28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;overflow:hidden;position:relative}
