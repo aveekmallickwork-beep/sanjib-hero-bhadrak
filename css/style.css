@@ -44,7 +44,7 @@ a{color:inherit}
 .hl{max-width:340px;z-index:3}.hl .disp{font-size:clamp(17px,1.9vw,22px);margin-bottom:10px}.hl p{font-size:14px;margin:0 0 16px;color:#fff3e6}
 .hr{justify-self:end;text-align:right;max-width:420px;z-index:3}.hr h1{font-size:clamp(34px,4.6vw,62px);margin-bottom:10px}.hr p{font-size:14px;margin:0;color:#fff3e6}
 .stage{grid-column:1/-1;position:relative;display:grid;place-items:end center;min-height:300px;perspective:1200px;z-index:1}
-.giant{position:absolute;left:50%;bottom:6%;transform:translate(-50%,var(--gy,0));font:900 clamp(120px,27vw,420px)/.78 Archivo,sans-serif;font-stretch:125%;color:rgba(255,255,255,.93);letter-spacing:-.02em;white-space:nowrap;z-index:0;user-select:none;text-shadow:0 20px 60px rgba(120,40,10,.25)}
+.giant{position:absolute;left:50%;top:-2%;transform:translate(-50%,var(--gy,0));font:900 clamp(120px,27vw,420px)/.78 Archivo,sans-serif;font-stretch:125%;color:rgba(255,255,255,.93);letter-spacing:-.02em;white-space:nowrap;z-index:0;user-select:none;text-shadow:0 20px 60px rgba(120,40,10,.25)}
 .bike{position:relative;z-index:1;width:min(860px,96%);transform:rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg)) translateY(var(--by,0));transition:transform .25s ease-out;filter:drop-shadow(0 30px 40px rgba(70,20,5,.45));animation:ride 1.6s cubic-bezier(.2,.8,.2,1) both}
 .bike svg{width:100%;height:auto;display:block}
 @keyframes ride{from{transform:translateX(60vw)}to{transform:none}}
@@ -102,7 +102,7 @@ input[type=range]{min-height:30px;padding:0;border:0;accent-color:var(--red);bac
 .cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px}
 .cstack{display:grid;gap:16px}.cbox{padding:22px}.cbox h3{margin-bottom:8px}.cbox p{margin:0 0 14px;color:var(--mute)}.cbox .pill{margin:0 8px 8px 0}
 .map{border-radius:20px;overflow:hidden;min-height:360px;border:1px solid var(--line)}.map iframe{width:100%;height:100%;min-height:360px;border:0;filter:saturate(.9) contrast(1.05)}
-.outline{font:900 clamp(64px,15vw,230px)/.85 Archivo,sans-serif;font-stretch:125%;color:transparent;-webkit-text-stroke:1.5px rgba(255,200,150,.35);white-space:nowrap;margin-top:clamp(30px,5vw,70px);text-align:center;user-select:none}
+.outline{display:block;width:100%;height:auto;margin-top:clamp(30px,5vw,70px);overflow:visible}.outline text{font:900 130px Archivo,sans-serif;font-stretch:125%;fill:none;stroke:rgba(255,200,150,.4);stroke-width:1.5;user-select:none}
 footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:20px max(5vw,16px);font-size:13px;color:var(--mute);background:var(--bg2);border-top:1px solid var(--line)}
 footer a{color:var(--mute)}
 @media(max-width:820px){.cgrid{grid-template-columns:1fr}}
@@ -133,3 +133,29 @@ footer a{color:var(--mute)}
 .others .rail{grid-auto-columns:minmax(240px,300px)}
 @media(max-width:900px){.mgrid{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+
+/* real-photo hero */
+.stage{place-items:end center;min-height:clamp(360px,52vw,560px)}
+.hphoto{position:relative;z-index:1;margin:0;width:min(720px,90%);aspect-ratio:16/9;border-radius:26px;overflow:hidden;box-shadow:0 40px 80px rgba(70,20,5,.5),0 0 0 1px rgba(255,255,255,.35);transform:perspective(1200px) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg)) translateY(var(--by,0));transition:transform .25s ease-out;animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both;background:#5a230d}
+.hphoto img,.hphoto video{width:100%;height:100%;object-fit:cover}
+.hphoto figcaption{position:absolute;left:12px;bottom:10px;font-size:11px;background:rgba(0,0,0,.5);padding:3px 10px;border-radius:999px;color:#fff}.hphoto figcaption a{color:#fff}
+@keyframes rise{from{opacity:0;transform:translateY(80px) scale(.94)}to{opacity:1;transform:none}}
+.hb{margin-top:18px}
+@media(max-width:760px){.stage{min-height:300px}.giant{top:0;font-size:30vw}.hphoto{width:100%;margin-top:22vw}}
+/* model tiles without photos */
+.tilecard{width:100%;height:100%;display:grid;align-content:center;justify-items:center;gap:6px;padding:20px;text-align:center;background:radial-gradient(90% 80% at 50% 30%,rgba(255,255,255,.22),transparent 60%)}
+.tilecard b{font:900 clamp(28px,4vw,44px)/1 Archivo,sans-serif;font-stretch:125%;text-transform:uppercase;color:#fff;text-shadow:0 8px 30px rgba(80,20,0,.4)}
+.tc-seg{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#ffe6cc}.tc-cc{font:800 18px Archivo,sans-serif;color:#fff}
+.dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:6px}.dots i{width:18px;height:18px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.75)}
+.dots.sm{justify-content:flex-start;margin-top:8px}.dots.sm i{width:14px;height:14px;box-shadow:0 0 0 1.5px rgba(255,255,255,.5)}
+.slide.empty .tilecard b{font-size:clamp(40px,7vw,80px)}
+.slide figcaption a{color:#fff}.slide figcaption.soon{left:50%;transform:translateX(-50%);bottom:16px;max-width:calc(100% - 28px);text-align:center;font-size:13px}
+.thumbs .tilecard b{font-size:12px}.thumbs .tilecard .tc-seg,.thumbs .tilecard .tc-cc,.thumbs .tilecard .dots{display:none}
+/* specs + colours */
+.specgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.spect{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden}
+.spect th,.spect td{padding:14px 18px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.spect tr:last-child th,.spect tr:last-child td{border-bottom:0}
+.spect th{color:var(--mute);font-weight:600;width:38%}.spect td{font-weight:700}
+.cols{list-style:none;margin:0;padding:0;display:grid;gap:10px}.cols li{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:14px;background:var(--glass);border:1px solid var(--line);font-weight:700}
+.cols i{width:34px;height:34px;border-radius:50%;flex:none;box-shadow:0 0 0 2px rgba(255,255,255,.7),inset 0 -6px 10px rgba(0,0,0,.3),inset 0 6px 10px rgba(255,255,255,.25)}
+@media(max-width:820px){.specgrid{grid-template-columns:1fr}}

@@ -16,7 +16,7 @@ errName:'Please enter your name.',errPhone:'Please enter a 10-digit mobile numbe
 emiT:'Plan your EMI',emiP:"Pick a model, set your down payment and see your monthly EMI. Ask us about this month's offers and exchange bonus.",ePrice:'Bike price (₹)',eDown:'Down payment',eRate:'Interest rate (yearly)',eTen:'Tenure',months:'months',eMonthly:'Monthly EMI',eLoan:'Loan amount',eInt:'Total interest',eTotal:'Total payable',eAskBtn:'Ask about offers on WhatsApp',eNote:'Estimate only. Actual rate, processing fee and approval depend on the finance partner.',
 conT:'Visit us in Bhadrak',addr:'Address',dir:'Get directions',callT:'Call or WhatsApp',callBtn:'Call now',hrsT:'Opening hours',hrsSub:'Sales and service desk',foot:'Sanjib Hero, Bhadrak · Authorised Hero MotoCorp sales & service',
 home:'Home',models:'Models',engine:'Engine',body:'Type',gearbox:'Gearbox',segment:'Segment',mPriceNote:'Indicative ex-showroom starting price. Ask us for the on-road price in Bhadrak.',
-mRide:'Book a test ride',mPrice:'Get on-road price',mCall:'Call showroom',mEmi:'EMI from',perMonth:'/month*',mEmiNote:'*36 months, 20% down, 9.5% yearly — estimate only.',others:'More models',illus:'Illustration · showroom photos coming soon',official:'Full specifications on heromotocorp.com ↗',bikeT:'Motorcycle',scootT:'Scooter'},
+mRide:'Book a test ride',mPrice:'Get on-road price',mCall:'Call showroom',mEmi:'EMI from',perMonth:'/month*',mEmiNote:'*36 months, 20% down, 9.5% yearly — estimate only.',others:'More models',soon:'Real showroom photos coming soon.',askPhotos:'Ask us for photos on WhatsApp →',fMileage:'Mileage',fPowerL:'Power',specsT:'Specifications',coloursT:'Colour options',sEngine:'Engine',sPower:'Max power',sTorque:'Max torque',sGear:'Gearbox',sMileage:'Mileage',sTank:'Fuel tank',sWeight:'Kerb weight',claimed:'(claimed)',specNote:'Manufacturer-claimed figures; they can differ slightly by variant. Colours depend on variant and stock.',official:'Full specifications on heromotocorp.com ↗',bikeT:'Motorcycle',scootT:'Scooter'},
 or:{navModels:'ମଡେଲ୍',navRide:'ଟେଷ୍ଟ ରାଇଡ୍',navService:'ସର୍ଭିସ',navEmi:'EMI',navContact:'ଯୋଗାଯୋଗ',navCta:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍',
 hl:'ଭରସାର ହିରୋ ନେଇ ଘରକୁ ଫେରନ୍ତୁ',hlp:'ନୂଆ ବାଇକ୍ ଓ ସ୍କୁଟର, ଟେଷ୍ଟ ରାଇଡ୍, ସହଜ EMI ଓ ଅସଲି ସର୍ଭିସ — ବରାଳ ପୋଖରୀ, ଚରମ୍ପାରେ।',hExplore:'ମଡେଲ୍ ଦେଖନ୍ତୁ',hr:'ବିକ୍ରି ଓ ସର୍ଭିସ',hrp:'ଭଦ୍ରକର ଅନୁମୋଦିତ ହିରୋ ସୋରୁମ୍। ଗାଡ଼ି ବାଛନ୍ତୁ, ଟେଷ୍ଟ ରାଇଡ୍ କରନ୍ତୁ, ଫାଇନାନ୍ସ କରନ୍ତୁ ଓ ଚଳାଉଥାନ୍ତୁ — ଏକ ପରିଚିତ ଟିମ୍ ସହ।',
 s1:'ହିରୋ ମଡେଲ୍',s2:'ଖୋଲା ସମୟ',s3:'ବୁକିଂ',hcT:'ପ୍ରତି ଯାତ୍ରାରେ ଆପଣଙ୍କ ସାଥୀ',hcP:'ମାଗଣା ଓ ପେଡ୍ ସର୍ଭିସ, ଅଏଲ୍ ବଦଳ ଓ ମରାମତି। ଏକ ମିନିଟରେ ସ୍ଲଟ୍ ବୁକ୍ କରନ୍ତୁ।',
@@ -31,7 +31,7 @@ errName:'ଦୟାକରି ଆପଣଙ୍କ ନାମ ଲେଖନ୍ତୁ�
 emiT:'ଆପଣଙ୍କ EMI ଯୋଜନା',emiP:'ମଡେଲ୍ ବାଛନ୍ତୁ, ଡାଉନ୍ ପେମେଣ୍ଟ ସେଟ୍ କରନ୍ତୁ ଓ ମାସିକ EMI ଦେଖନ୍ତୁ। ଏହି ମାସର ଅଫର୍ ଓ ଏକ୍ସଚେଞ୍ଜ ବୋନସ୍ ବିଷୟରେ ପଚାରନ୍ତୁ।',ePrice:'ଗାଡ଼ି ମୂଲ୍ୟ (₹)',eDown:'ଡାଉନ୍ ପେମେଣ୍ଟ',eRate:'ସୁଧ ହାର (ବାର୍ଷିକ)',eTen:'ଅବଧି',months:'ମାସ',eMonthly:'ମାସିକ EMI',eLoan:'ଋଣ ପରିମାଣ',eInt:'ମୋଟ ସୁଧ',eTotal:'ମୋଟ ପରିଶୋଧ',eAskBtn:'ହ୍ୱାଟସଆପ୍‌ରେ ଅଫର୍ ପଚାରନ୍ତୁ',eNote:'ଏହା କେବଳ ଆକଳନ। ପ୍ରକୃତ ସୁଧ ହାର, ପ୍ରୋସେସିଂ ଫି ଓ ଅନୁମୋଦନ ଫାଇନାନ୍ସ ସଂସ୍ଥା ଉପରେ ନିର୍ଭର କରେ।',
 conT:'ଭଦ୍ରକରେ ଆମ ପାଖକୁ ଆସନ୍ତୁ',addr:'ଠିକଣା',dir:'ରାସ୍ତା ଦେଖନ୍ତୁ',callT:'କଲ୍ ବା ହ୍ୱାଟସଆପ୍',callBtn:'ବର୍ତ୍ତମାନ କଲ୍ କରନ୍ତୁ',hrsT:'ଖୋଲା ସମୟ',hrsSub:'ସେଲ୍ସ ଓ ସର୍ଭିସ ଡେସ୍କ',foot:'ସଞ୍ଜିବ ହିରୋ, ଭଦ୍ରକ · ଅନୁମୋଦିତ ହିରୋ ମୋଟୋକର୍ପ ବିକ୍ରି ଓ ସର୍ଭିସ',
 home:'ମୂଳ ପୃଷ୍ଠା',models:'ମଡେଲ୍',engine:'ଇଞ୍ଜିନ୍',body:'ପ୍ରକାର',gearbox:'ଗିଅରବକ୍ସ',segment:'ଶ୍ରେଣୀ',mPriceNote:'ଆନୁମାନିକ ଏକ୍ସ-ସୋରୁମ୍ ଆରମ୍ଭ ମୂଲ୍ୟ। ଭଦ୍ରକରେ ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ ପାଇଁ ପଚାରନ୍ତୁ।',
-mRide:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍ କରନ୍ତୁ',mPrice:'ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ ଜାଣନ୍ତୁ',mCall:'ସୋରୁମ୍‌କୁ କଲ୍',mEmi:'EMI ଆରମ୍ଭ',perMonth:'/ମାସ*',mEmiNote:'*୩୬ ମାସ, ୨୦% ଡାଉନ୍, ୯.୫% ବାର୍ଷିକ — କେବଳ ଆକଳନ।',others:'ଅନ୍ୟ ମଡେଲ୍',illus:'ଚିତ୍ର · ସୋରୁମ୍ ଫଟୋ ଶୀଘ୍ର ଆସୁଛି',official:'ସମ୍ପୂର୍ଣ୍ଣ ବିବରଣୀ heromotocorp.com ରେ ↗',bikeT:'ମୋଟରସାଇକେଲ୍',scootT:'ସ୍କୁଟର'}};
+mRide:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍ କରନ୍ତୁ',mPrice:'ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ ଜାଣନ୍ତୁ',mCall:'ସୋରୁମ୍‌କୁ କଲ୍',mEmi:'EMI ଆରମ୍ଭ',perMonth:'/ମାସ*',mEmiNote:'*୩୬ ମାସ, ୨୦% ଡାଉନ୍, ୯.୫% ବାର୍ଷିକ — କେବଳ ଆକଳନ।',others:'ଅନ୍ୟ ମଡେଲ୍',soon:'ସୋରୁମ୍‌ର ପ୍ରକୃତ ଫଟୋ ଶୀଘ୍ର ଆସୁଛି।',askPhotos:'ହ୍ୱାଟସଆପ୍‌ରେ ଫଟୋ ମାଗନ୍ତୁ →',fMileage:'ମାଇଲେଜ୍',fPowerL:'ପାୱାର',specsT:'ବିଶେଷ ବିବରଣୀ',coloursT:'ରଙ୍ଗ ବିକଳ୍ପ',sEngine:'ଇଞ୍ଜିନ୍',sPower:'ସର୍ବାଧିକ ପାୱାର',sTorque:'ସର୍ବାଧିକ ଟର୍କ',sGear:'ଗିଅରବକ୍ସ',sMileage:'ମାଇଲେଜ୍',sTank:'ଇନ୍ଧନ ଟ୍ୟାଙ୍କ',sWeight:'ଓଜନ',claimed:'(ଦାବି କରାଯାଇଥିବା)',specNote:'ନିର୍ମାତାଙ୍କ ଦାବି କରାଯାଇଥିବା ତଥ୍ୟ; ଭାରିଆଣ୍ଟ ଅନୁସାରେ ସାମାନ୍ୟ ଭିନ୍ନ ହୋଇପାରେ। ରଙ୍ଗ ଭାରିଆଣ୍ଟ ଓ ଷ୍ଟକ୍ ଉପରେ ନିର୍ଭର କରେ।',official:'ସମ୍ପୂର୍ଣ୍ଣ ବିବରଣୀ heromotocorp.com ରେ ↗',bikeT:'ମୋଟରସାଇକେଲ୍',scootT:'ସ୍କୁଟର'}};
 const W={ride:'Test ride request',price:'On-road price enquiry',emi:'Finance / EMI enquiry',exch:'Exchange enquiry'};
 let L='en';
 const $=id=>document.getElementById(id), t=k=>T[L][k]??T.en[k];
@@ -42,70 +42,14 @@ const ROOT=document.body.dataset.root||'';
 const wa=text=>'https://wa.me/'+S.phone+'?text='+encodeURIComponent(text);
 const emiCalc=(P,ratePct,n)=>{const r=ratePct/1200;return P<=0?0:(r===0?P/n:P*r*(1+r)**n/((1+r)**n-1))};
 
-/* ---------- artwork (used until real photos are added) ---------- */
-let uid=0;
-function art(kind,color,opts){
-  opts=opts||{};const u='a'+(uid++);const c=color||'#e0262c';
-  if(kind==='scooter'||kind==='maxi'){
-    const maxi=kind==='maxi';
-    return `<svg viewBox="0 0 800 470" role="img" aria-label="Scooter illustration"><defs><linearGradient id="${u}b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".4" stop-color="${c}"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient><linearGradient id="${u}c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset=".5" stop-color="#9a9a9a"/><stop offset="1" stop-color="#ddd"/></linearGradient>
-    <g id="${u}w"><circle r="${maxi?86:78}" fill="#0c0c0c"/><circle r="${maxi?60:54}" fill="#1b1b1b"/><circle r="${maxi?56:50}" fill="none" stroke="#777" stroke-width="3"/><g stroke="#3a3a3a" stroke-width="9" stroke-linecap="round"><path d="M0-16V-46"/><path d="M0-16V-46" transform="rotate(72)"/><path d="M0-16V-46" transform="rotate(144)"/><path d="M0-16V-46" transform="rotate(216)"/><path d="M0-16V-46" transform="rotate(288)"/></g><circle r="16" fill="url(#${u}c)"/></g></defs>
-    <ellipse cx="400" cy="452" rx="300" ry="13" fill="#3a1205" opacity=".35"/>
-    <use href="#${u}w" x="${maxi?610:600}" y="${maxi?362:370}"/>
-    <path d="M250 330 C300 330 330 360 380 360 L560 360 C600 330 640 300 680 300 L700 250 C690 210 640 196 590 200 L430 210 C400 212 380 236 360 260 C340 290 300 300 260 296Z" fill="url(#${u}b)"/>
-    <path d="M440 196 C500 170 600 168 650 182 C668 188 664 204 646 206 L450 214Z" fill="#161616"/>
-    <path d="M590 200 C640 200 690 212 708 236" stroke="#fff" stroke-opacity=".35" stroke-width="4" fill="none"/>
-    <path d="M684 260 L720 252 L722 270 L688 276Z" fill="#ff3b3b"/>
-    <path d="M190 330 L250 110" stroke="#555" stroke-width="16" stroke-linecap="round"/>
-    <path d="M150 150 C150 110 200 80 250 90 L300 120 L320 300 L260 330 C230 300 200 270 190 240Z" fill="url(#${u}b)"/>
-    <path d="M230 96 L300 70" stroke="#1a1a1a" stroke-width="12" stroke-linecap="round"/><path d="M196 92 L236 98" stroke="#222" stroke-width="12" stroke-linecap="round"/>
-    <path d="M162 150 C166 124 196 112 216 120 L220 160 C200 170 172 172 162 150Z" fill="#fff8dc"/>
-    ${maxi?'<path d="M228 92 L262 40 L290 48 L262 104Z" fill="#9fd3ff" opacity=".55"/>':''}
-    <path d="M120 300 C140 250 220 240 260 260" stroke="${c}" stroke-width="16" fill="none" stroke-linecap="round"/>
-    <use href="#${u}w" x="${maxi?190:192}" y="${maxi?362:370}"/>
-    </svg>`;
-  }
-  const sport=kind==='sporty', prem=kind==='premium';
-  const wa1=opts.hero?' class="wheel" id="wr"':'', wa2=opts.hero?' class="wheel" id="wf"':'';
-  return `<svg viewBox="0 0 800 470" role="img" aria-label="Motorcycle illustration"><defs>
-  <linearGradient id="${u}t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".45" stop-color="${c}"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></linearGradient>
-  <linearGradient id="${u}c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset=".5" stop-color="#9a9a9a"/><stop offset="1" stop-color="#dcdcdc"/></linearGradient>
-  <linearGradient id="${u}d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#111"/></linearGradient>
-  <linearGradient id="${u}g" x1="0" x2="1"><stop offset="0" stop-color="#b8862f"/><stop offset=".5" stop-color="#f1c66a"/><stop offset="1" stop-color="#a8761f"/></linearGradient>
-  <radialGradient id="${u}l"><stop offset="0" stop-color="#fffbe6"/><stop offset=".6" stop-color="#ffe08a"/><stop offset="1" stop-color="#ffb300" stop-opacity="0"/></radialGradient>
-  <g id="${u}w"><circle r="104" fill="#0c0c0c"/><circle r="104" fill="none" stroke="#262626" stroke-width="3" stroke-dasharray="6 10"/><circle r="80" fill="#1b1b1b"/><circle r="76" fill="none" stroke="${c}" stroke-width="3"/>
-  <g fill="url(#${u}d)" stroke="#2c2c2c" stroke-width="2"><path d="M-6 -18 L-10 -74 L10 -74 L6 -18Z"/><path d="M-6 -18 L-10 -74 L10 -74 L6 -18Z" transform="rotate(72)"/><path d="M-6 -18 L-10 -74 L10 -74 L6 -18Z" transform="rotate(144)"/><path d="M-6 -18 L-10 -74 L10 -74 L6 -18Z" transform="rotate(216)"/><path d="M-6 -18 L-10 -74 L10 -74 L6 -18Z" transform="rotate(288)"/></g>
-  <circle r="50" fill="none" stroke="#8d8d8d" stroke-width="7" stroke-dasharray="4 8" opacity=".8"/><circle r="20" fill="url(#${u}c)"/><circle r="7" fill="#333"/></g></defs>
-  <ellipse cx="400" cy="452" rx="330" ry="14" fill="#3a1205" opacity=".35"/>
-  <g${wa1}><use href="#${u}w" x="612" y="342"/></g>
-  <path d="M470 300 L612 342" stroke="url(#${u}d)" stroke-width="22" stroke-linecap="round"/>
-  <path d="M520 250 L560 300" stroke="${c}" stroke-width="10" stroke-linecap="round"/>
-  <path d="M440 312 C520 300 620 290 700 250 L712 268 C640 312 540 330 452 336Z" fill="url(#${u}d)"/>
-  <path d="M640 262 L716 236 L726 262 L650 288Z" fill="url(#${u}c)"/>
-  <path d="M300 220 L380 300 L470 300 L520 210Z" fill="#222"/>
-  <rect x="352" y="238" width="122" height="88" rx="14" fill="url(#${u}d)"/><g stroke="#555" stroke-width="3"><path d="M362 254 H464"/><path d="M362 268 H464"/><path d="M362 282 H464"/><path d="M362 296 H464"/></g>
-  <circle cx="440" cy="310" r="18" fill="url(#${u}c)"/><circle cx="440" cy="310" r="8" fill="#444"/>
-  <path d="M352 300 C330 330 340 360 400 362 L470 356" stroke="url(#${u}c)" stroke-width="12" fill="none" stroke-linecap="round"/>
-  <path d="M470 ${sport?150:160} C540 168 610 ${sport?176:182} 640 196 L628 214 C590 206 520 200 468 198Z" fill="#141414"/>
-  <path d="M600 190 L720 ${sport?136:150} L730 ${sport?146:160} L660 210 L620 214Z" fill="url(#${u}t)"/><path d="M712 ${sport?140:154} L730 ${sport?146:160} L726 ${sport?156:170} L708 ${sport?152:166}Z" fill="#ff3b3b"/>
-  <path d="M296 186 C320 ${prem?150:140} 400 120 470 138 C500 146 512 170 506 200 L470 214 L330 226 C306 222 290 206 296 186Z" fill="url(#${u}t)"/>
-  <path d="M322 168 C360 140 430 134 478 148" stroke="#fff" stroke-opacity=".45" stroke-width="5" fill="none" stroke-linecap="round"/>
-  <path d="M330 226 L300 300 L338 300 L380 226Z" fill="${sport?c:'#2a2a2a'}" opacity="${sport?'.85':'1'}"/>
-  <path d="M250 150 L188 342" stroke="${sport||prem?`url(#${u}g)`:`url(#${u}c)`}" stroke-width="18" stroke-linecap="round"/><path d="M270 156 L208 342" stroke="${sport||prem?`url(#${u}g)`:`url(#${u}c)`}" stroke-width="10" stroke-linecap="round" opacity=".8"/>
-  <path d="M246 118 L322 106" stroke="#1a1a1a" stroke-width="10" stroke-linecap="round"/>
-  <path d="M270 128 L318 150 L300 190 L254 168Z" fill="#191919"/>
-  ${prem?`<circle cx="232" cy="146" r="36" fill="#1a1a1a"/><circle cx="232" cy="146" r="70" fill="url(#${u}l)" opacity=".7"/><circle cx="232" cy="146" r="26" fill="#fff8dc"/><circle cx="232" cy="146" r="26" fill="none" stroke="#999" stroke-width="5"/>`
-  :`<path d="M206 140 C200 110 236 96 262 108 L280 128 L262 180 C236 182 212 168 206 140Z" fill="url(#${u}t)"/><circle cx="226" cy="146" r="60" fill="url(#${u}l)" opacity=".75"/><path d="M212 132 C214 120 230 116 240 122 L246 150 C236 158 216 154 212 132Z" fill="#fff8dc"/>`}
-  ${sport?`<path d="M200 120 L262 60 L280 70 L240 128Z" fill="#111" opacity=".85"/>`:''}
-  <g${wa2}><use href="#${u}w" x="188" y="342"/></g>
-  <path d="M120 290 C140 250 210 236 250 250" stroke="${c}" stroke-width="12" fill="none" stroke-linecap="round"/>
-  </svg>`;
+/* ---------- photos ---------- */
+const photoSrc=p=>/^https?:/.test(p.src)?p.src:`${ROOT}images/models/${p.slug||''}${p.slug?'/':''}${p.src}`;
+const credit=p=>p.by?`<a href="${esc(p.page)}" target="_blank" rel="noopener">Photo: ${esc(p.by)} · ${esc(p.license)}</a>`:'';
+function photoOf(m,i){const p=m.photos[i];return p?Object.assign({slug:/^https?:/.test(p.src)?'':m.slug},p):null}
+function tile(m){ // shown when a model has no photo yet
+  return `<div class="tilecard"><span class="tc-seg">${esc(m.seg)}</span><b>${esc(m.name)}</b><span class="tc-cc">${m.cc} cc</span><span class="dots">${m.colours.map(c=>`<i style="background:${c[1]}" title="${esc(c[0])}"></i>`).join('')}</span></div>`;
 }
-const ART_COLORS=['#e0262c','#1d1d1d','#1f5fd1'];
-const photo=(m,i)=>`${ROOT}images/models/${m.slug}/${m.photos[i]}`;
-function media(m,i,alt){
-  return m.photos.length?`<img src="${esc(photo(m,i))}" alt="${esc(alt||m.name)}" loading="lazy" decoding="async">`:art(m.art,ART_COLORS[i%3]);
-}
+function media(m,i){const p=photoOf(m,i);return p?`<img src="${esc(photoSrc(p))}" alt="${esc(p.caption||m.name)}" loading="lazy" decoding="async">`:tile(m)}
 
 /* ---------- language ---------- */
 function applyLang(l){
@@ -135,7 +79,7 @@ function common(){
 function cardHTML(m){
   return `<a class="mcard glass" href="${ROOT}models/${m.slug}.html"><div class="ph">${media(m,0)}</div><div class="bd"><span class="seg">${esc(m.seg)}</span><h3>${esc(m.name)}</h3>
   <div class="price">${m.price?inr(m.price):esc(t('ask'))}${m.price?`<small>${esc(t('from'))}</small>`:''}</div>
-  <div class="spec"><span><b>${m.cc}</b> cc</span><span>${esc(m.type==='bike'?t('manual'):t('auto'))}</span></div><span class="more">${esc(t('view'))}</span></div></a>`;
+  <div class="spec"><span><b>${m.cc}</b> cc</span><span><b>${esc(m.specs.mileage)}</b></span><span>${esc(m.type==='bike'?t('manual'):t('auto'))}</span></div><span class="dots sm">${m.colours.map(c=>`<i style="background:${c[1]}" title="${esc(c[0])}"></i>`).join('')}</span><span class="more">${esc(t('view'))}</span></div></a>`;
 }
 function rail(el,list){el.innerHTML=list.map(cardHTML).join('')}
 function railArrows(railEl,prev,next){
@@ -157,21 +101,16 @@ function modelOptions(){return M.map(m=>`<option>${esc(m.name)}</option>`).join(
 
 /* ---------- HOME ---------- */
 function home(){
-  // banner media
-  const hero=$('home');
-  if(S.heroVideo||S.heroImage){
-    const box=document.createElement('div');box.className='hero-media';
-    box.innerHTML=S.heroVideo?`<video autoplay muted loop playsinline ${S.heroImage?`poster="${esc(S.heroImage)}"`:''}><source src="${esc(S.heroVideo)}" type="video/mp4"></video>`:`<img src="${esc(S.heroImage)}" alt="">`;
-    hero.prepend(box);hero.classList.add('has-media');
-  }
-  const bike=$('bike');bike.innerHTML=art('commuter','#e0262c',{hero:true});
+  // banner photo / video
+  const hp=S.heroPhoto, frame=$('heroPhoto');
+  if(S.heroVideo){frame.innerHTML=`<video autoplay muted loop playsinline ${hp?`poster="${esc(hp.src)}"`:''}><source src="${esc(S.heroVideo)}" type="video/mp4"></video>`}
+  else if(hp){frame.innerHTML=`<img src="${esc(hp.src)}" alt="${esc(hp.caption||'Hero motorcycle')}" fetchpriority="high">${hp.by?`<figcaption>${esc(hp.caption)} · ${credit(hp)}</figcaption>`:''}`}
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, giant=document.querySelector('.giant');
-  $('stage').addEventListener('pointermove',e=>{if(reduce||e.pointerType!=='mouse')return;const r=e.currentTarget.getBoundingClientRect();bike.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*16+'deg');bike.style.setProperty('--rx',-((e.clientY-r.top)/r.height-.5)*8+'deg')});
-  $('stage').addEventListener('pointerleave',()=>{bike.style.setProperty('--ry','0deg');bike.style.setProperty('--rx','0deg')});
+  $('stage').addEventListener('pointermove',e=>{if(reduce||e.pointerType!=='mouse')return;const r=e.currentTarget.getBoundingClientRect();frame.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*8+'deg');frame.style.setProperty('--rx',-((e.clientY-r.top)/r.height-.5)*5+'deg')});
+  $('stage').addEventListener('pointerleave',()=>{frame.style.setProperty('--ry','0deg');frame.style.setProperty('--rx','0deg')});
   let tick=false;
-  const onScroll=()=>{const y=scrollY;if(!reduce&&y<1200){giant.style.setProperty('--gy',y*.25+'px');bike.style.setProperty('--by',y*-.08+'px');['wf','wr'].forEach(w=>$(w)&&$(w).style.setProperty('--spin',-y*.9+'deg'))}tick=false};
+  const onScroll=()=>{const y=scrollY;if(!reduce&&y<1200){giant.style.setProperty('--gy',y*-.15+'px');frame.style.setProperty('--by',y*-.06+'px')}tick=false};
   addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
-  bike.addEventListener('animationend',e=>{if(e.target===bike)bike.style.animation='none'});
   $('mCount').textContent=M.length;
 
   // showroom rail
@@ -222,10 +161,12 @@ function home(){
 /* ---------- MODEL PAGE ---------- */
 function model(){
   const m=M.find(x=>x.slug===document.body.dataset.model);if(!m)return;
-  const n=Math.max(m.photos.length,3), slides=$('slides'), thumbs=$('thumbs');
+  const n=Math.max(m.photos.length,1), slides=$('slides'), thumbs=$('thumbs');
   const build=()=>{
-    slides.innerHTML=Array.from({length:n},(_,i)=>`<figure class="slide" id="s${i}">${media(m,i,`${m.name} photo ${i+1}`)}${m.photos.length?'':`<figcaption>${esc(t('illus'))}</figcaption>`}</figure>`).join('');
-    thumbs.innerHTML=Array.from({length:n},(_,i)=>`<button aria-label="Photo ${i+1}" data-i="${''}" data-k="${i}">${media(m,i)}</button>`).join('').replace(/ data-i=""/g,'');
+    slides.innerHTML=Array.from({length:n},(_,i)=>{const p=photoOf(m,i);return `<figure class="slide${p?'':' empty'}" id="s${i}">${media(m,i)}${p?`<figcaption>${p.caption?esc(p.caption)+' · ':''}${credit(p)}</figcaption>`:`<figcaption class="soon">${esc(t('soon'))} <a data-wa-photo target="_blank" rel="noopener">${esc(t('askPhotos'))}</a></figcaption>`}</figure>`}).join('');
+    thumbs.innerHTML=n>1?Array.from({length:n},(_,i)=>`<button aria-label="Photo ${i+1}" data-k="${i}">${media(m,i)}</button>`).join(''):'';
+    slides.querySelectorAll('[data-wa-photo]').forEach(a=>a.href=wa(`Hi ${S.name}, please send me real photos of the ${m.name} in all colours.`));
+    $('gPrev').hidden=$('gNext').hidden=$('count').hidden=n<2;
   };
   build();
   let cur=0;const set=i=>{cur=(i+n)%n;slides.scrollTo({left:slides.clientWidth*cur,behavior:'smooth'})};
@@ -237,12 +178,16 @@ function model(){
   mark();
   const fill=()=>{
     $('mPriceV').textContent=m.price?inr(m.price):t('ask');
-    $('fEngine').textContent=m.cc+' cc';$('fType').textContent=m.type==='bike'?t('bikeT'):t('scootT');$('fBox').textContent=m.type==='bike'?t('manual'):t('auto');$('fSeg').textContent=m.seg;
+    const s=m.specs;
+    $('fEngine').textContent=m.cc+' cc';$('fMileage').textContent=s.mileage;$('fBox').textContent=s.gearbox;$('fPower').textContent=s.power.split(' @')[0];
+    const rows=[['sEngine',`${m.cc} cc · ${s.engine}`],['sPower',s.power],['sTorque',s.torque],['sGear',s.gearbox],['sMileage',s.mileage+' '+t('claimed')],['sTank',s.tank],['sWeight',s.weight],['segment',m.seg]];
+    $('specT').innerHTML=rows.map(r=>`<tr><th scope="row">${esc(t(r[0]))}</th><td>${esc(r[1])}</td></tr>`).join('');
+    $('cols').innerHTML=m.colours.map(c=>`<li><i style="background:${c[1]}"></i>${esc(c[0])}</li>`).join('');
     if(m.price){$('emiBox').hidden=false;$('mEmiV').textContent=inr(emiCalc(m.price*.8,9.5,36))}
     $('aRide').href=wa(`*Test ride request* – ${S.name} ${S.city}\nModel: ${m.name}\nPlease share a convenient time.`);
     $('aPrice').href=wa(`*On-road price enquiry* – ${S.name} ${S.city}\nModel: ${m.name}\nPlease share the on-road price in Bhadrak and available colours.`);
     rail($('others'),M.filter(x=>x.slug!==m.slug&&x.type===m.type).concat(M.filter(x=>x.type!==m.type)).slice(0,8));
-    if(!m.photos.length)build(),mark();
+    build();mark();
   };
   railArrows($('others'),$('oPrev'),$('oNext'));
   document.addEventListener('langchange',fill);fill();

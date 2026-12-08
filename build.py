@@ -5,8 +5,8 @@ ROOT = pathlib.Path(__file__).parent
 BASE = 'https://aveekmallickwork-beep.github.io/sanjib-hero-bhadrak/'
 data = (ROOT/'js/data.js').read_text(encoding='utf-8')
 models = []
-for m in re.finditer(r"\{slug:'([^']+)',\s*name:'([^']+)',\s*type:'(\w+)',\s*art:'\w+',\s*seg:'([^']+)',\s*cc:(\d+),\s*price:(\d+)", data):
-    models.append(dict(slug=m[1], name=m[2], type=m[3], seg=m[4], cc=int(m[5]), price=int(m[6])))
+for m in re.finditer(r"\{slug:'([^']+)',\s*name:'([^']+)',\s*type:'(\w+)',\s*seg:'([^']+)',\s*cc:([\d.]+),\s*price:(\d+)", data):
+    models.append(dict(slug=m[1], name=m[2], type=m[3], seg=m[4], cc=m[5], price=int(m[6])))
 assert len(models) == 15, len(models)
 E = html.escape
 
@@ -69,7 +69,7 @@ def home():
     <h1 data-i="hr">Sales &amp; Service</h1>
     <p data-i="hrp">Bhadrak's authorised Hero showroom. Choose it, test ride it, finance it and keep it running — with one team you know.</p>
   </div>
-  <div class="stage" id="stage"><div class="giant" aria-hidden="true">HERO</div><div class="bike" id="bike"></div></div>
+  <div class="stage" id="stage"><div class="giant" aria-hidden="true">HERO</div><figure class="hphoto" id="heroPhoto"></figure></div>
   <div class="hb">
     <div class="stats"><div class="stat"><small data-i="s1">Hero models</small><b id="mCount">15</b></div><div class="stat"><small data-i="s2">Open</small><b>10–8</b></div><div class="stat"><small data-i="s3">Book on</small><b>WhatsApp</b></div></div>
     <a class="hcard glass" href="#service"><div><span data-i="hcT">Your partner in every ride</span><i>↗</i></div><p data-i="hcP">Free and paid services, oil change and repairs. Book your slot in under a minute.</p></a>
@@ -150,7 +150,7 @@ def contact():
     </div>
     <div class="map"><iframe src="{q}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to Sanjib Hero, Bhadrak"></iframe></div>
   </div>
-  <div class="outline" aria-hidden="true">SANJIB HERO</div>
+  <svg class="outline" viewBox="0 0 1000 150" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><text x="500" y="122" text-anchor="middle" textLength="980" lengthAdjust="spacingAndGlyphs">SANJIB HERO</text></svg>
 </div></section>
 '''
 
@@ -179,9 +179,9 @@ def model_page(m):
       <div class="price"><span id="mPriceV"></span><small data-i="mPriceNote">Indicative ex-showroom starting price. Ask us for the on-road price in Bhadrak.</small></div>
       <div class="facts">
         <div class="fact glass"><small data-i="engine">Engine</small><b id="fEngine"></b></div>
-        <div class="fact glass"><small data-i="body">Type</small><b id="fType"></b></div>
+        <div class="fact glass"><small data-i="fMileage">Mileage</small><b id="fMileage"></b></div>
+        <div class="fact glass"><small data-i="fPowerL">Power</small><b id="fPower"></b></div>
         <div class="fact glass"><small data-i="gearbox">Gearbox</small><b id="fBox"></b></div>
-        <div class="fact glass"><small data-i="segment">Segment</small><b id="fSeg"></b></div>
       </div>
       <div class="fact glass" id="emiBox" hidden style="margin-bottom:18px"><small data-i="mEmi">EMI from</small><b><span id="mEmiV"></span><span data-i="perMonth">/month*</span></b><small data-i="mEmiNote">*36 months, 20% down, 9.5% yearly — estimate only.</small></div>
       <div class="acts">
@@ -192,6 +192,10 @@ def model_page(m):
       <p class="note"><a href="https://www.heromotocorp.com" target="_blank" rel="noopener" data-i="official">Full specifications on heromotocorp.com ↗</a></p>
     </div>
   </div>
+</div></section>
+<section class="band warm"><div class="wrap specgrid">
+  <div class="rv"><h2 data-i="specsT">Specifications</h2><table class="spect glass"><tbody id="specT"></tbody></table><p class="note" data-i="specNote">Manufacturer-claimed figures; they can differ slightly by variant. Colours depend on variant and stock.</p></div>
+  <div class="rv"><h2 data-i="coloursT">Colour options</h2><ul class="cols" id="cols"></ul></div>
 </div></section>
 <section class="band dark others"><div class="wrap">
   <div class="head"><h2 data-i="others">More models</h2><div class="arrows"><button id="oPrev" aria-label="Previous models">←</button><button id="oNext" aria-label="Next models">→</button></div></div>

@@ -1,6 +1,6 @@
 /* ============================================================
    SANJIB HERO BHADRAK — site data
-   Edit this file to change prices, add photos or update contact info.
+   Edit this file to change prices, specs, colours, photos or contact info.
    ============================================================ */
 window.SITE = {
   name: 'Sanjib Hero',
@@ -11,29 +11,68 @@ window.SITE = {
   address: '3GM8+5J8 Baral Pokhari, Charampa, Bhadrak, Odisha 756101',
   hours: '10:00 AM – 8:00 PM',
   mapsQuery: '3GM8+5J8 Baral Pokhari Charampa Bhadrak Odisha 756101',
-  // Optional banner media for the top of the home page. Put files in images/hero/ and set the paths:
-  heroVideo: '',                  // e.g. 'images/hero/banner.mp4'
-  heroImage: ''                   // e.g. 'images/hero/banner.jpg' (also used as the video poster)
+  // Home banner. A photo of your own showroom or a bike you sell works best.
+  // Put the file in images/hero/ and use e.g. 'images/hero/banner.jpg'. A video can go in heroVideo.
+  heroVideo: '',
+  heroPhoto: { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png/1600px-Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png',
+    caption: 'Hero Splendor+ (2023)', by: 'Sonachalam 2k Ramalingame', license: 'CC BY-SA 4.0',
+    page: 'https://commons.wikimedia.org/wiki/File:Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png' }
 };
 
-/* Models. To add real photos: copy them into images/models/<slug>/ and list the file names in `photos`,
-   e.g. photos: ['1.jpg','2.jpg','3.jpg']. The first photo is used on the home page card.
-   Leave photos empty and the site shows a drawn illustration instead.
-   price: indicative starting ex-showroom price in rupees (0 = "Call for price"). */
+/* Photo helpers. Your own photos: put them in images/models/<slug>/ and add {src:'1.jpg'} (local files need no credit).
+   Photos from Wikimedia Commons must keep their credit (by, license, page). */
+const BYSA = 'CC BY-SA 4.0';
+const C = (file, by, caption) => ({ src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/' + file + '/1600px-' + file.split('/').pop(), by, license: BYSA,
+  page: 'https://commons.wikimedia.org/wiki/File:' + file.split('/').pop(), caption });
+
+/* Models. price: indicative starting ex-showroom (0 = "Call for price").
+   specs are manufacturer-claimed figures; they vary slightly by variant. */
 window.MODELS = [
-  {slug:'hf-deluxe',         name:'HF Deluxe',          type:'bike',    art:'commuter', seg:'Commuter',          cc:97,  price:59839,  photos:[]},
-  {slug:'splendor-plus',     name:'Splendor+',          type:'bike',    art:'commuter', seg:'Commuter',          cc:97,  price:77777,  photos:[]},
-  {slug:'splendor-plus-xtec',name:'Splendor+ XTEC',     type:'bike',    art:'commuter', seg:'Commuter',          cc:97,  price:81283,  photos:[]},
-  {slug:'passion-plus',      name:'Passion+',           type:'bike',    art:'commuter', seg:'Commuter',          cc:97,  price:80328,  photos:[]},
-  {slug:'super-splendor-xtec',name:'Super Splendor XTEC',type:'bike',   art:'commuter', seg:'125cc commuter',    cc:125, price:0,      photos:[]},
-  {slug:'glamour',           name:'Glamour',            type:'bike',    art:'commuter', seg:'125cc commuter',    cc:125, price:84463,  photos:[]},
-  {slug:'xtreme-125r',       name:'Xtreme 125R',        type:'bike',    art:'sporty',   seg:'Sporty',            cc:125, price:89000,  photos:[]},
-  {slug:'xtreme-250r',       name:'Xtreme 250R',        type:'bike',    art:'sporty',   seg:'Sporty',            cc:249, price:166000, photos:[]},
-  {slug:'mavrick-440',       name:'Mavrick 440',        type:'bike',    art:'premium',  seg:'Premium roadster',  cc:440, price:0,      photos:[]},
-  {slug:'pleasure-plus',     name:'Pleasure+',          type:'scooter', art:'scooter',  seg:'Scooter',           cc:110, price:69766,  photos:[]},
-  {slug:'destini-110',       name:'Destini 110',        type:'scooter', art:'scooter',  seg:'Family scooter',    cc:110, price:73900,  photos:[]},
-  {slug:'xoom-110',          name:'Xoom 110',           type:'scooter', art:'scooter',  seg:'Sporty scooter',    cc:110, price:74321,  photos:[]},
-  {slug:'destini-125',       name:'Destini 125',        type:'scooter', art:'scooter',  seg:'Family scooter',    cc:125, price:79388,  photos:[]},
-  {slug:'xoom-125',          name:'Xoom 125',           type:'scooter', art:'scooter',  seg:'Sporty scooter',    cc:125, price:83394,  photos:[]},
-  {slug:'xoom-160',          name:'Xoom 160',           type:'scooter', art:'maxi',     seg:'Maxi scooter',      cc:160, price:149000, photos:[]}
+  {slug:'hf-deluxe', name:'HF Deluxe', type:'bike', seg:'Commuter', cc:97.2, price:59998,
+   specs:{power:'7.91 bhp @ 8000 rpm', torque:'8.05 Nm @ 6000 rpm', gearbox:'4-speed manual', mileage:'70 kmpl', tank:'9.6 L', weight:'112 kg', engine:'Air-cooled, single cylinder, fuel injection'},
+   colours:[['Canvas Black','#1b1b1b'],['Black Grey Stripe','#3d3f43'],['Candy Blazing Red','#c8141c'],['Black Nexus Blue','#1d3f8f'],['Sports Red Black','#d0262a']],
+   photos:[C('b/b1/Hero_HF_100.jpg','Lambani Lakyanaik','Shown: Hero HF 100, the HF Deluxe’s kick-start sister model'),C('d/d6/Hero_HF_100_(left_side).jpg','LeopardLakya','Shown: Hero HF 100, the HF Deluxe’s kick-start sister model')]},
+  {slug:'splendor-plus', name:'Splendor+', type:'bike', seg:'Commuter', cc:97.2, price:77777,
+   specs:{power:'7.91 bhp @ 8000 rpm', torque:'8.05 Nm @ 6000 rpm', gearbox:'4-speed manual', mileage:'70 kmpl', tank:'9.8 L', weight:'112 kg', engine:'Air-cooled, single cylinder, i3S idle stop-start'},
+   colours:[['Black And Accent','#141414'],['Sports Red Black','#d0262a'],['Blue Black','#1d3f8f'],['Black Grey Stripe','#3d3f43'],['Force Silver','#b8bcc2'],['Matt Grey','#6c6f73'],['Black Red Purple','#5a2a6a']],
+   photos:[C('6/60/Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png','Sonachalam 2k Ramalingame','Splendor+ i3S, Black edition (2023)'),C('a/a0/Hero_Splendor_Plus_i3s_and_IBS_2018.jpg','Sonachalam 2k Ramalingame','Splendor+ i3S (2018)')]},
+  {slug:'splendor-plus-xtec', name:'Splendor+ XTEC', type:'bike', seg:'Commuter', cc:97.2, price:81283,
+   specs:{power:'7.9 bhp @ 8000 rpm', torque:'8.05 Nm @ 6000 rpm', gearbox:'4-speed manual', mileage:'73 kmpl', tank:'9.8 L', weight:'112 kg', engine:'Air-cooled, single cylinder; digital console with Bluetooth'},
+   colours:[['Black Sparking Blue','#1f4fb8'],['Black Tornado Grey','#4a4d52'],['Red Black','#c8141c'],['Pearl Fadeless White','#eeeeea']], photos:[]},
+  {slug:'passion-plus', name:'Passion+', type:'bike', seg:'Commuter', cc:97.2, price:80328,
+   specs:{power:'7.91 bhp @ 8000 rpm', torque:'8.05 Nm @ 6000 rpm', gearbox:'4-speed manual', mileage:'70 kmpl', tank:'11 L', weight:'115 kg', engine:'Air-cooled, single cylinder, i3S idle stop-start'},
+   colours:[['Black Grey Stripe','#3d3f43'],['Sports Red','#d0262a'],['Black Nexus Blue','#1d3f8f'],['Black Heavy Grey','#55585c']], photos:[]},
+  {slug:'super-splendor-xtec', name:'Super Splendor XTEC', type:'bike', seg:'125cc commuter', cc:124.7, price:0,
+   specs:{power:'10.72 bhp @ 7500 rpm', torque:'10.6 Nm @ 6000 rpm', gearbox:'5-speed manual', mileage:'68 kmpl', tank:'12 L', weight:'122 kg', engine:'Air-cooled, single cylinder; digital console with Bluetooth'},
+   colours:[['Black','#141414'],['Candy Blazing Red','#c8141c'],['Matt Grey','#6c6f73'],['Matt Nexus Blue','#2c4f8a']], photos:[]},
+  {slug:'glamour', name:'Glamour', type:'bike', seg:'125cc commuter', cc:124.7, price:84463,
+   specs:{power:'10.39 bhp @ 7500 rpm', torque:'10.4 Nm @ 6000 rpm', gearbox:'5-speed manual', mileage:'65 kmpl', tank:'10 L', weight:'121 kg', engine:'Air-cooled, single cylinder, fuel injection'},
+   colours:[['Sports Red','#d0262a'],['Tornado Grey','#4a4d52'],['Techno Blue','#2156b8'],['Radiant Red','#b3121a']], photos:[]},
+  {slug:'xtreme-125r', name:'Xtreme 125R', type:'bike', seg:'Sporty', cc:124.7, price:89000,
+   specs:{power:'11.4 bhp @ 8250 rpm', torque:'10.5 Nm @ 6500 rpm', gearbox:'5-speed manual', mileage:'66 kmpl', tank:'10 L', weight:'136 kg', engine:'Air-cooled, single cylinder; ABS on top variants'},
+   colours:[['Stallion Black','#141414'],['Cobalt Blue','#1f4fb8'],['Firestorm Red','#d0262a']], photos:[]},
+  {slug:'xtreme-250r', name:'Xtreme 250R', type:'bike', seg:'Sporty', cc:249, price:166000,
+   specs:{power:'29.5 bhp @ 9250 rpm', torque:'25 Nm @ 7250 rpm', gearbox:'6-speed manual', mileage:'37 kmpl', tank:'11.5 L', weight:'167.7 kg', engine:'Liquid-cooled, 4-valve DOHC; dual-channel ABS'},
+   colours:[['Firestorm Red','#d0262a'],['Stealth Black','#141414'],['Neon Shooting Star','#c6e83a']], photos:[]},
+  {slug:'mavrick-440', name:'Mavrick 440', type:'bike', seg:'Premium roadster', cc:440, price:0,
+   specs:{power:'27 bhp @ 6000 rpm', torque:'36 Nm @ 4000 rpm', gearbox:'6-speed manual', mileage:'about 32 kmpl', tank:'13.5 L', weight:'187–191 kg', engine:'Air-oil cooled, single cylinder; slip-and-assist clutch'},
+   colours:[['Arctic White','#efefec'],['Phantom Black','#141414'],['Enigma Black','#26262a']], photos:[]},
+  {slug:'pleasure-plus', name:'Pleasure+', type:'scooter', seg:'Scooter', cc:110.9, price:69766,
+   specs:{power:'8 bhp @ 7000 rpm', torque:'8.7 Nm @ 5500 rpm', gearbox:'CVT automatic', mileage:'50 kmpl', tank:'4.8 L', weight:'104 kg', engine:'Air-cooled, single cylinder'},
+   colours:[['Sport Red','#d0262a'],['Polestar Blue','#2a63c9'],['Pearl Silver White','#e6e7e8']], photos:[]},
+  {slug:'destini-110', name:'Destini 110', type:'scooter', seg:'Family scooter', cc:110.9, price:73900,
+   specs:{power:'8.04 bhp @ 7250 rpm', torque:'8.7 Nm @ 5750 rpm', gearbox:'CVT automatic', mileage:'56.2 kmpl', tank:'5.3 L', weight:'114 kg', engine:'Air-cooled, single cylinder; metal body, 12-inch wheels'},
+   colours:[['Nexus Blue','#1d3f8f'],['Eternal White','#efefec'],['Matt Steel Grey','#7a7d80'],['Groovy Red','#c8141c'],['Aqua Grey','#7d9196']], photos:[]},
+  {slug:'xoom-110', name:'Xoom 110', type:'scooter', seg:'Sporty scooter', cc:110.9, price:74321,
+   specs:{power:'8.05 bhp @ 7250 rpm', torque:'8.7 Nm @ 5750 rpm', gearbox:'CVT automatic', mileage:'53.4 kmpl', tank:'5.2 L', weight:'108 kg', engine:'Air-cooled, single cylinder; LED projector headlamp'},
+   colours:[['Polestar Blue','#2a63c9'],['Sports Red','#d0262a'],['Black','#141414'],['Matte Abrax Orange','#e0702a']], photos:[]},
+  {slug:'destini-125', name:'Destini 125', type:'scooter', seg:'Family scooter', cc:124.6, price:79388,
+   specs:{power:'9 bhp @ 7000 rpm', torque:'10.4 Nm @ 5500 rpm', gearbox:'CVT automatic', mileage:'59 kmpl', tank:'5 L', weight:'114 kg', engine:'Air-cooled, single cylinder, i3S idle stop-start'},
+   colours:[['Groovy Red','#c8141c'],['Eternal White','#efefec'],['Regal Black','#141414'],['Mystique Magenta','#8a2a62'],['Cosmic Blue','#22408c'],['Gun Metal Grey','#4b4f55']], photos:[]},
+  {slug:'xoom-125', name:'Xoom 125', type:'scooter', seg:'Sporty scooter', cc:124.6, price:83394,
+   specs:{power:'9.8 bhp @ 7250 rpm', torque:'10.4 Nm @ 6000 rpm', gearbox:'CVT automatic', mileage:'52.8 kmpl', tank:'5 L', weight:'120 kg', engine:'Air-cooled, single cylinder, fuel injection'},
+   colours:[['Matte Neon Lime','#a6c83a'],['Metallic Turbo Blue','#1f5fd1'],['Matt Storm Grey','#5d6166'],['Inferno Red','#c8141c']], photos:[]},
+  {slug:'xoom-160', name:'Xoom 160', type:'scooter', seg:'Maxi scooter', cc:156, price:149000,
+   specs:{power:'14.6 bhp @ 8000 rpm', torque:'14 Nm @ 6250 rpm', gearbox:'CVT automatic', mileage:'40 kmpl', tank:'7 L', weight:'142 kg', engine:'Liquid-cooled, 4-valve SOHC; single-channel ABS, 14-inch wheels'},
+   colours:[['Matte Rainforest Green','#4f5f45'],['Canyon Red','#a8322a'],['Summit White','#efefec'],['Matte Volcanic Grey','#55575a']], photos:[]}
 ];
