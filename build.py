@@ -8,7 +8,7 @@ data = (ROOT/'js/data.js').read_text(encoding='utf-8')
 models = []
 for m in re.finditer(r"\{slug:'([^']+)',\s*name:'([^']+)',\s*type:'(\w+)',\s*seg:'([^']+)',\s*cc:([\d.]+),\s*price:(\d+)", data):
     models.append(dict(slug=m[1], name=m[2], type=m[3], seg=m[4], cc=m[5], price=int(m[6])))
-assert len(models) == 15, len(models)
+assert len(models) == 19, len(models)
 E = html.escape
 
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Manrope:wght@400;600;700&family=Noto+Sans+Oriya:wght@400;700&display=swap" rel="stylesheet">'
@@ -21,7 +21,7 @@ def head(title, desc, root, path, extra=''):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
-<meta name="theme-color" content="#0b0b0b">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="{BASE}{path}">
 <meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{BASE}images/og.png">
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
@@ -32,7 +32,7 @@ def head(title, desc, root, path, extra=''):
 def nav(root, home=False):
     p = '' if home else f'{root}index.html'
     return f'''<a class="skip" href="#main">Skip to content</a>
-<header class="top{'' if home else ' always'}" id="top"><div class="wrap">
+<header class="top always" id="top"><div class="wrap">
   <a class="logo" href="{root}index.html"><i>SH</i>SANJIB HERO</a>
   <nav class="nav" aria-label="Main"><a href="{p}#models" data-i="navModels">Models</a><a href="{p}#ride" data-i="navRide">Test ride</a><a href="{p}#service" data-i="navService">Service</a><a href="{p}#emi" data-i="navEmi">EMI</a><a href="{p}#contact" data-i="navContact">Contact</a></nav>
   <div class="tr"><div class="lang" role="group" aria-label="Language"><button id="lEn" aria-pressed="true">EN</button><button id="lOr" aria-pressed="false">ଓଡ଼ିଆ</button></div><a class="pill p-red" href="{p}#ride" data-i="navCta">Book test ride</a></div>
@@ -70,8 +70,8 @@ def home():
     <h1 data-i="hr">Sales &amp; Service</h1>
     <p data-i="hrp">Bhadrak's authorised Hero showroom. Choose it, test ride it, finance it and keep it running — with one team you know.</p>
   </div>
-  <figure class="hbg" id="heroPhoto"></figure>
-  <div class="stage" id="stage"><div class="giant" aria-hidden="true">HERO</div></div>
+  <span class="sweep" aria-hidden="true"></span><span class="sweep2" aria-hidden="true"></span>
+  <div class="stage" id="stage"><div class="giant" aria-hidden="true">HER<span>O</span></div></div>
   <div class="hb">
     <div class="stats"><div class="stat"><small data-i="s2">Open</small><b>10 AM – 8 PM</b></div><a class="stat" data-wa="" target="_blank" rel="noopener"><small data-i="s3">Book on</small><b>WhatsApp</b></a><a class="stat" data-tel><small data-i="s4">Call us</small><b data-phone>092899 22608</b></a></div>
     <a class="hcard glass" href="#service"><div><span data-i="hcT">Your partner in every ride</span><i>↗</i></div><p data-i="hcP">Free and paid services, oil change and repairs. Book your slot in under a minute.</p></a>
@@ -80,7 +80,7 @@ def home():
 
 <section class="band dark" id="models"><div class="wrap">
   <div class="head rv"><div><h2 data-i="catT">Explore the range</h2><p data-i="catP">Swipe through the line-up. Open any model for its gallery, price and a test ride.</p></div>
-    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div class="tabs" role="tablist" aria-label="Category"><button role="tab" id="tB" aria-selected="true" data-i="tabBikes">Motorcycles</button><button role="tab" id="tS" aria-selected="false" data-i="tabScoot">Scooters</button></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div class="tabs" role="tablist" aria-label="Category"><button role="tab" id="tB" aria-selected="true" data-i="tabBikes">Motorcycles</button><button role="tab" id="tS" aria-selected="false" data-i="tabScoot">Scooters</button><button role="tab" id="tE" aria-selected="false" data-i="tabEv">VIDA Electric</button></div>
     <div class="arrows"><button id="rPrev" aria-label="Previous models">←</button><button id="rNext" aria-label="Next models">→</button></div></div></div>
   <div class="rail" id="rail" tabindex="0" aria-label="Models"></div>
   <p class="note" data-i="priceNote">Prices are indicative ex-showroom starting prices. For today's on-road price in Bhadrak, colours and stock, call or WhatsApp us.</p>
@@ -158,7 +158,7 @@ def contact():
 
 def model_page(m):
     t = f"{m['name']} in Bhadrak | Price, Photos & Test Ride | Sanjib Hero"
-    d = f"Hero {m['name']} ({m['cc']} cc {m['seg'].lower()}) at Sanjib Hero, Bhadrak. See photos, starting price and EMI, and book a test ride on WhatsApp."
+    d = (f"Hero {m['name']} electric scooter at Sanjib Hero, Bhadrak: battery, range, price and test ride booking on WhatsApp." if m['type']=='ev' else f"Hero {m['name']} ({m['cc']} cc {m['seg'].lower()}) at Sanjib Hero, Bhadrak: specifications, colours, mileage, starting price and EMI, and test ride booking on WhatsApp.")
     ld = {"@context":"https://schema.org","@type":"Product","name":f"Hero {m['name']}","brand":{"@type":"Brand","name":"Hero MotoCorp"},"category":m['seg'],
           "offers":{"@type":"Offer","priceCurrency":"INR","price":str(m['price']) if m['price'] else None,"seller":{"@type":"MotorcycleDealer","name":"Sanjib Hero, Bhadrak"},"availability":"https://schema.org/InStoreOnly"}}
     if not m['price']: del ld['offers']['price']

@@ -5,7 +5,7 @@ const S=window.SITE, M=window.MODELS;
 const T={en:{navModels:'Models',navRide:'Test ride',navService:'Service',navEmi:'EMI',navContact:'Contact',navCta:'Book test ride',
 hl:'Ride home a Hero you can trust',hlp:'New bikes and scooters, test rides, easy EMI and genuine service — at Baral Pokhari, Charampa.',hExplore:'Explore models',hr:'Sales & Service',hrp:"Bhadrak's authorised Hero showroom. Choose it, test ride it, finance it and keep it running — with one team you know.",
 s2:'Open',s3:'Book on',s4:'Call us',hcT:'Your partner in every ride',hcP:'Free and paid services, oil change and repairs. Book your slot in under a minute.',
-catT:'Explore the range',catP:'Swipe through the line-up. Open any model for its gallery, price and a test ride.',tabBikes:'Motorcycles',tabScoot:'Scooters',
+catT:'Explore the range',catP:'Swipe through the line-up. Open any model for its gallery, price and a test ride.',tabBikes:'Motorcycles',tabScoot:'Scooters',tabEv:'VIDA Electric',electric:'Electric',sBattery:'Battery',sRange:'Range',sTop:'Top speed',sMotor:'Motor',sNotes:'Notes',askColours:'Ask us on WhatsApp for the colours in stock.',
 from:'Starting ex-showroom',ask:'Call for price',view:'View model →',manual:'Manual',auto:'Automatic',priceNote:"Prices are indicative ex-showroom starting prices. For today's on-road price in Bhadrak, colours and stock, call or WhatsApp us.",
 rideT:'Book a test ride',rideP:'Your details go straight to our sales team on WhatsApp.',fName:'Your name',fPhone:'Phone number',fModel:'Model',optRide:'Test ride',optPrice:'On-road price',optEmi:'Finance / EMI',optExch:'Exchange old bike',fDate:'Preferred date',fMsg:'Message (optional)',send:'Send on WhatsApp',doneTxt:"Your message is ready. If WhatsApp didn't open, tap here:",openWa:'Open WhatsApp',
 svcHead:'Service that keeps you riding',svcIntro:'Book any of these in a minute. Our workshop team confirms your slot on WhatsApp.',
@@ -20,7 +20,7 @@ mRide:'Book a test ride',mPrice:'Get on-road price',mCall:'Call showroom',mEmi:'
 or:{navModels:'ମଡେଲ୍',navRide:'ଟେଷ୍ଟ ରାଇଡ୍',navService:'ସର୍ଭିସ',navEmi:'EMI',navContact:'ଯୋଗାଯୋଗ',navCta:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍',
 hl:'ଭରସାର ହିରୋ ନେଇ ଘରକୁ ଫେରନ୍ତୁ',hlp:'ନୂଆ ବାଇକ୍ ଓ ସ୍କୁଟର, ଟେଷ୍ଟ ରାଇଡ୍, ସହଜ EMI ଓ ଅସଲି ସର୍ଭିସ — ବରାଳ ପୋଖରୀ, ଚରମ୍ପାରେ।',hExplore:'ମଡେଲ୍ ଦେଖନ୍ତୁ',hr:'ବିକ୍ରି ଓ ସର୍ଭିସ',hrp:'ଭଦ୍ରକର ଅନୁମୋଦିତ ହିରୋ ସୋରୁମ୍। ଗାଡ଼ି ବାଛନ୍ତୁ, ଟେଷ୍ଟ ରାଇଡ୍ କରନ୍ତୁ, ଫାଇନାନ୍ସ କରନ୍ତୁ ଓ ଚଳାଉଥାନ୍ତୁ — ଏକ ପରିଚିତ ଟିମ୍ ସହ।',
 s2:'ଖୋଲା ସମୟ',s3:'ବୁକିଂ',s4:'କଲ୍ କରନ୍ତୁ',hcT:'ପ୍ରତି ଯାତ୍ରାରେ ଆପଣଙ୍କ ସାଥୀ',hcP:'ମାଗଣା ଓ ପେଡ୍ ସର୍ଭିସ, ଅଏଲ୍ ବଦଳ ଓ ମରାମତି। ଏକ ମିନିଟରେ ସ୍ଲଟ୍ ବୁକ୍ କରନ୍ତୁ।',
-catT:'ସମସ୍ତ ମଡେଲ୍ ଦେଖନ୍ତୁ',catP:'ସ୍ୱାଇପ୍ କରି ମଡେଲ୍ ଦେଖନ୍ତୁ। ଫଟୋ, ମୂଲ୍ୟ ଓ ଟେଷ୍ଟ ରାଇଡ୍ ପାଇଁ ଯେକୌଣସି ମଡେଲ୍ ଖୋଲନ୍ତୁ।',tabBikes:'ମୋଟରସାଇକେଲ୍',tabScoot:'ସ୍କୁଟର',
+catT:'ସମସ୍ତ ମଡେଲ୍ ଦେଖନ୍ତୁ',catP:'ସ୍ୱାଇପ୍ କରି ମଡେଲ୍ ଦେଖନ୍ତୁ। ଫଟୋ, ମୂଲ୍ୟ ଓ ଟେଷ୍ଟ ରାଇଡ୍ ପାଇଁ ଯେକୌଣସି ମଡେଲ୍ ଖୋଲନ୍ତୁ।',tabBikes:'ମୋଟରସାଇକେଲ୍',tabScoot:'ସ୍କୁଟର',tabEv:'VIDA ଇଲେକ୍ଟ୍ରିକ୍',electric:'ଇଲେକ୍ଟ୍ରିକ୍',sBattery:'ବ୍ୟାଟେରୀ',sRange:'ରେଞ୍ଜ',sTop:'ସର୍ବାଧିକ ଗତି',sMotor:'ମୋଟର',sNotes:'ଟିପ୍ପଣୀ',askColours:'ଷ୍ଟକ୍‌ରେ ଥିବା ରଙ୍ଗ ପାଇଁ ହ୍ୱାଟସଆପ୍‌ରେ ପଚାରନ୍ତୁ।',
 from:'ଆରମ୍ଭ ଏକ୍ସ-ସୋରୁମ୍ ମୂଲ୍ୟ',ask:'ମୂଲ୍ୟ ପାଇଁ କଲ୍ କରନ୍ତୁ',view:'ମଡେଲ୍ ଦେଖନ୍ତୁ →',manual:'ମାନୁଆଲ୍',auto:'ଅଟୋମାଟିକ୍',priceNote:'ମୂଲ୍ୟଗୁଡ଼ିକ ଆନୁମାନିକ ଏକ୍ସ-ସୋରୁମ୍ ଆରମ୍ଭ ମୂଲ୍ୟ। ଭଦ୍ରକରେ ଆଜିର ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ, ରଙ୍ଗ ଓ ଷ୍ଟକ୍ ପାଇଁ ଆମକୁ କଲ୍ ବା ହ୍ୱାଟସଆପ୍ କରନ୍ତୁ।',
 rideT:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍ କରନ୍ତୁ',rideP:'ଆପଣଙ୍କ ବିବରଣୀ ସିଧା ହ୍ୱାଟସଆପ୍‌ରେ ଆମ ସେଲ୍ସ ଟିମ୍ ପାଖରେ ପହଞ୍ଚିବ।',fName:'ଆପଣଙ୍କ ନାମ',fPhone:'ଫୋନ୍ ନମ୍ବର',fModel:'ମଡେଲ୍',optRide:'ଟେଷ୍ଟ ରାଇଡ୍',optPrice:'ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ',optEmi:'ଫାଇନାନ୍ସ / EMI',optExch:'ପୁରୁଣା ଗାଡ଼ି ବଦଳ',fDate:'ପସନ୍ଦର ତାରିଖ',fMsg:'ବାର୍ତ୍ତା (ଇଚ୍ଛାଧୀନ)',send:'ହ୍ୱାଟସଆପ୍‌ରେ ପଠାନ୍ତୁ',doneTxt:'ଆପଣଙ୍କ ବାର୍ତ୍ତା ପ୍ରସ୍ତୁତ। ହ୍ୱାଟସଆପ୍ ନ ଖୋଲିଲେ ଏଠାରେ ଦବାନ୍ତୁ:',openWa:'ହ୍ୱାଟସଆପ୍ ଖୋଲନ୍ତୁ',
 svcHead:'ଆପଣଙ୍କ ଗାଡ଼ି ସଦା ଚାଲୁ ରଖିବା ସର୍ଭିସ',svcIntro:'ଏଥିରୁ ଯେକୌଣସି ଏକ ମିନିଟରେ ବୁକ୍ କରନ୍ତୁ। ଆମ ୱର୍କସପ୍ ଟିମ୍ ହ୍ୱାଟସଆପ୍‌ରେ ସ୍ଲଟ୍ ନିଶ୍ଚିତ କରିବ।',
@@ -43,11 +43,13 @@ const wa=text=>'https://wa.me/'+S.phone+'?text='+encodeURIComponent(text);
 const emiCalc=(P,ratePct,n)=>{const r=ratePct/1200;return P<=0?0:(r===0?P/n:P*r*(1+r)**n/((1+r)**n-1))};
 
 /* ---------- photos ---------- */
+const eng=m=>m.type==='ev'?m.specs.battery:m.cc+' cc';
+const isEv=m=>m.type==='ev';
 const photoSrc=p=>/^https?:/.test(p.src)?p.src:`${ROOT}images/models/${p.slug||''}${p.slug?'/':''}${p.src}`;
 const credit=p=>p.by?`<a href="${esc(p.page)}" target="_blank" rel="noopener">Photo: ${esc(p.by)} · ${esc(p.license)}</a>`:'';
 function photoOf(m,i){const p=m.photos[i];return p?Object.assign({slug:/^https?:/.test(p.src)?'':m.slug},p):null}
 function tile(m){ // shown when a model has no photo yet
-  return `<div class="tilecard"><span class="tc-seg">${esc(m.seg)}</span><b>${esc(m.name)}</b><span class="tc-cc">${m.cc} cc</span><span class="dots">${m.colours.map(c=>`<i style="background:${c[1]}" title="${esc(c[0])}"></i>`).join('')}</span></div>`;
+  return `<div class="tilecard"><span class="tc-seg">${esc(m.seg)}</span><b>${esc(m.name)}</b><span class="tc-cc">${esc(eng(m))}</span><span class="dots">${m.colours.map(c=>`<i style="background:${c[1]}" title="${esc(c[0])}"></i>`).join('')}</span></div>`;
 }
 function media(m,i){const p=photoOf(m,i);return p?`<img src="${esc(photoSrc(p))}" alt="${esc(p.caption||m.name)}" loading="lazy" decoding="async">`:tile(m)}
 
@@ -79,7 +81,7 @@ function common(){
 function cardHTML(m){
   return `<a class="mcard glass" href="${ROOT}models/${m.slug}.html"><div class="ph">${media(m,0)}</div><div class="bd"><span class="seg">${esc(m.seg)}</span><h3>${esc(m.name)}</h3>
   <div class="price">${m.price?inr(m.price):esc(t('ask'))}${m.price?`<small>${esc(t('from'))}</small>`:''}</div>
-  <div class="spec"><span><b>${m.cc}</b> cc</span><span><b>${esc(m.specs.mileage)}</b></span><span>${esc(m.type==='bike'?t('manual'):t('auto'))}</span></div><span class="dots sm">${m.colours.map(c=>`<i style="background:${c[1]}" title="${esc(c[0])}"></i>`).join('')}</span><span class="more">${esc(t('view'))}</span></div></a>`;
+  <div class="spec"><span><b>${esc(eng(m))}</b></span><span><b>${esc(isEv(m)?m.specs.mileage.replace(/ IDC range.*/,''):m.specs.mileage)}</b></span><span>${esc(m.type==='bike'?t('manual'):isEv(m)?t('electric'):t('auto'))}</span></div><span class="dots sm">${m.colours.map(c=>`<i style="background:${c[1]}" title="${esc(c[0])}"></i>`).join('')}</span><span class="more">${esc(t('view'))}</span></div></a>`;
 }
 function rail(el,list){el.innerHTML=list.map(cardHTML).join('')}
 function railArrows(railEl,prev,next){
@@ -101,20 +103,25 @@ function modelOptions(){return M.map(m=>`<option>${esc(m.name)}</option>`).join(
 
 /* ---------- HOME ---------- */
 function home(){
-  // banner photo / video (full-bleed background)
-  const hp=S.heroPhoto, frame=$('heroPhoto');
-  if(S.heroVideo){frame.innerHTML=`<video autoplay muted loop playsinline ${hp?`poster="${esc(hp.src)}"`:''}><source src="${esc(S.heroVideo)}" type="video/mp4"></video>`}
-  else if(hp){frame.innerHTML=`<img src="${esc(hp.src)}" alt="" fetchpriority="high">${hp.by?`<figcaption>${credit(hp)}</figcaption>`:''}`}
-  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, giant=document.querySelector('.giant');
+  const hero=$('home');
+  // banner: official banner images (if listed in data.js) as a slider, else the designed banner
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, giant=document.querySelector('.giant'), sweep=document.querySelector('.sweep');
+  if(S.banners&&S.banners.length){
+    const box=document.createElement('div');box.className='hslides';box.innerHTML=S.banners.map((u,i)=>`<img src="${esc(u)}" alt="${esc(S.name)} banner ${i+1}" ${i?'loading="lazy"':'fetchpriority="high"'}>`).join('');
+    hero.append(box);hero.classList.add('has-banners');
+    if(S.banners.length>1){const dots=document.createElement('div');dots.className='hdots';dots.innerHTML=S.banners.map((_,i)=>`<button aria-label="Banner ${i+1}"></button>`).join('');hero.append(dots);
+      let k=0;const go=i=>{k=(i+S.banners.length)%S.banners.length;box.scrollTo({left:box.clientWidth*k,behavior:'smooth'});dots.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-current',j===k))};
+      dots.onclick=e=>{const b=e.target.closest('button');if(b)go([...dots.children].indexOf(b))};go(0);if(!reduce)setInterval(()=>go(k+1),5000)}
+  }
   let tick=false;
-  const onScroll=()=>{const y=scrollY;if(!reduce&&y<1200){giant.style.setProperty('--gy',y*.3+'px');frame.style.setProperty('--zoom',Math.min(y/4000,.12))}tick=false};
+  const onScroll=()=>{const y=scrollY;if(!reduce&&y<1200){giant.style.setProperty('--gy',y*.25+'px');sweep&&sweep.style.setProperty('--sy',y*.15+'px')}tick=false};
   addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
 
   // showroom rail
   let tab='bike';const r=$('rail');
   const draw=()=>rail(r,M.filter(m=>m.type===tab));
-  const setTab=x=>{tab=x;$('tB').setAttribute('aria-selected',x==='bike');$('tS').setAttribute('aria-selected',x==='scooter');draw();r.scrollTo({left:0})};
-  $('tB').onclick=()=>setTab('bike');$('tS').onclick=()=>setTab('scooter');
+  const setTab=x=>{tab=x;$('tB').setAttribute('aria-selected',x==='bike');$('tS').setAttribute('aria-selected',x==='scooter');$('tE').setAttribute('aria-selected',x==='ev');draw();r.scrollTo({left:0})};
+  $('tB').onclick=()=>setTab('bike');$('tS').onclick=()=>setTab('scooter');$('tE').onclick=()=>setTab('ev');
   railArrows(r,$('rPrev'),$('rNext'));
 
   // service tiles
@@ -176,14 +183,14 @@ function model(){
   const fill=()=>{
     $('mPriceV').textContent=m.price?inr(m.price):t('ask');
     const s=m.specs;
-    $('fEngine').textContent=m.cc+' cc';$('fMileage').textContent=s.mileage;$('fBox').textContent=s.gearbox;$('fPower').textContent=s.power.split(' @')[0];
-    const rows=[['sEngine',`${m.cc} cc · ${s.engine}`],['sPower',s.power],['sTorque',s.torque],['sGear',s.gearbox],['sMileage',s.mileage+' '+t('claimed')],['sTank',s.tank],['sWeight',s.weight],['segment',m.seg]];
+    $('fEngine').textContent=eng(m);$('fMileage').textContent=isEv(m)?s.mileage.replace(/ IDC range.*/,''):s.mileage;$('fBox').textContent=s.gearbox;$('fPower').textContent=s.power.split(' @')[0];
+    const rows=isEv(m)?[['sBattery',s.tank],['sRange',s.mileage+' '+t('claimed')],['sTop',s.top],['sMotor',s.power],['sTorque',s.torque],['sNotes',s.engine],['segment',m.seg]]:[['sEngine',`${m.cc} cc · ${s.engine}`],['sPower',s.power],['sTorque',s.torque],['sGear',s.gearbox],['sMileage',s.mileage+' '+t('claimed')],['sTank',s.tank],['sWeight',s.weight],['segment',m.seg]];
     $('specT').innerHTML=rows.map(r=>`<tr><th scope="row">${esc(t(r[0]))}</th><td>${esc(r[1])}</td></tr>`).join('');
-    $('cols').innerHTML=m.colours.map(c=>`<li><i style="background:${c[1]}"></i>${esc(c[0])}</li>`).join('');
+    $('cols').innerHTML=m.colours.length?m.colours.map(c=>`<li><i style="background:${c[1]}"></i>${esc(c[0])}</li>`).join(''):`<li>${esc(t('askColours'))}</li>`;
     if(m.price){$('emiBox').hidden=false;$('mEmiV').textContent=inr(emiCalc(m.price*.8,9.5,36))}
     $('aRide').href=wa(`*Test ride request* – ${S.name} ${S.city}\nModel: ${m.name}\nPlease share a convenient time.`);
     $('aPrice').href=wa(`*On-road price enquiry* – ${S.name} ${S.city}\nModel: ${m.name}\nPlease share the on-road price in Bhadrak and available colours.`);
-    rail($('others'),M.filter(x=>x.slug!==m.slug&&x.type===m.type).concat(M.filter(x=>x.type!==m.type)).slice(0,8));
+    rail($('others'),M.filter(x=>x.slug!==m.slug&&x.type===m.type).concat(M.filter(x=>x.type!==m.type)).slice(0,10));
     build();mark();
   };
   railArrows($('others'),$('oPrev'),$('oNext'));

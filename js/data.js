@@ -13,10 +13,9 @@ window.SITE = {
   mapsQuery: '3GM8+5J8 Baral Pokhari Charampa Bhadrak Odisha 756101',
   // Home banner (full-width background). A photo of your own showroom or an official Hero banner works best.
   // Put the file in images/hero/ and use e.g. 'images/hero/banner.jpg'. A video can go in heroVideo.
-  heroVideo: '',
-  heroPhoto: { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png/1280px-Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png',
-    caption: 'Hero Splendor+ (2023)', by: 'Sonachalam 2k Ramalingame', license: 'CC BY-SA 4.0',
-    page: 'https://commons.wikimedia.org/wiki/File:Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png' }
+  // Official banners: put image files (1920x900 works well) in images/hero/ and list them here,
+  // e.g. banners: ['images/hero/banner-1.jpg','images/hero/banner-2.jpg']. They then fill the banner as a slider.
+  banners: []
 };
 
 /* Photo helpers. Your own photos: put them in images/models/<slug>/ and add {src:'1.jpg'} (local files need no credit).
@@ -74,5 +73,18 @@ window.MODELS = [
    colours:[['Matte Neon Lime','#a6c83a'],['Metallic Turbo Blue','#1f5fd1'],['Matt Storm Grey','#5d6166'],['Inferno Red','#c8141c']], photos:[]},
   {slug:'xoom-160', name:'Xoom 160', type:'scooter', seg:'Maxi scooter', cc:156, price:149000,
    specs:{power:'14.6 bhp @ 8000 rpm', torque:'14 Nm @ 6250 rpm', gearbox:'CVT automatic', mileage:'40 kmpl', tank:'7 L', weight:'142 kg', engine:'Liquid-cooled, 4-valve SOHC; single-channel ABS, 14-inch wheels'},
-   colours:[['Matte Rainforest Green','#4f5f45'],['Canyon Red','#a8322a'],['Summit White','#efefec'],['Matte Volcanic Grey','#55575a']], photos:[]}
+   colours:[['Matte Rainforest Green','#4f5f45'],['Canyon Red','#a8322a'],['Summit White','#efefec'],['Matte Volcanic Grey','#55575a']], photos:[]},
+  // VIDA electric (Hero MotoCorp). Prices vary with subsidy and battery plan; confirm at the showroom.
+  {slug:'vida-vx2-go', name:'VIDA VX2 Go', type:'ev', seg:'Electric scooter', cc:0, price:99490,
+   specs:{power:'6 kW peak motor', torque:'—', gearbox:'Automatic (single speed)', mileage:'93–146 km IDC range', tank:'2.2 or 3.4 kWh removable battery', weight:'Ask showroom', engine:'Removable battery; top speed 70 km/h', battery:'2.2 / 3.4 kWh', top:'70 km/h'},
+   colours:[], photos:[]},
+  {slug:'vida-vx2-plus', name:'VIDA VX2 Plus', type:'ev', seg:'Electric scooter', cc:0, price:131000,
+   specs:{power:'6 kW peak motor', torque:'—', gearbox:'Automatic (single speed)', mileage:'up to 187 km IDC range (4.4 kWh)', tank:'3.4 or 4.4 kWh removable battery', weight:'Ask showroom', engine:'Removable battery; top speed 80–90 km/h', battery:'3.4 / 4.4 kWh', top:'80–90 km/h'},
+   colours:[], photos:[]},
+  {slug:'vida-v2-plus', name:'VIDA V2 Plus', type:'ev', seg:'Electric scooter', cc:0, price:105000,
+   specs:{power:'6 kW peak, 3.9 kW continuous', torque:'25 Nm', gearbox:'Automatic (single speed)', mileage:'143 km IDC range', tank:'3.44 kWh (two removable packs)', weight:'Ask showroom', engine:'Top speed 80 km/h; 0–80% charge in about 5 h 15 min (home charger)', battery:'3.44 kWh', top:'80 km/h'},
+   colours:[], photos:[]},
+  {slug:'vida-v2-pro', name:'VIDA V2 Pro', type:'ev', seg:'Electric scooter', cc:0, price:110000,
+   specs:{power:'6 kW peak, 3.9 kW continuous', torque:'25 Nm', gearbox:'Automatic (single speed)', mileage:'165 km IDC range', tank:'3.94 kWh (two removable packs)', weight:'Ask showroom', engine:'Top speed 90 km/h; 0–80% charge in about 5 h 55 min (home charger); DC fast charging', battery:'3.94 kWh', top:'90 km/h'},
+   colours:[], photos:[]}
 ];
