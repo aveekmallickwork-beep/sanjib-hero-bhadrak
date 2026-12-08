@@ -11,7 +11,7 @@ window.SITE = {
   address: '3GM8+5J8 Baral Pokhari, Charampa, Bhadrak, Odisha 756101',
   hours: '10:00 AM – 8:00 PM',
   mapsQuery: '3GM8+5J8 Baral Pokhari Charampa Bhadrak Odisha 756101',
-  // Home banner. A photo of your own showroom or a bike you sell works best.
+  // Home banner (full-width background). A photo of your own showroom or an official Hero banner works best.
   // Put the file in images/hero/ and use e.g. 'images/hero/banner.jpg'. A video can go in heroVideo.
   heroVideo: '',
   heroPhoto: { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png/1280px-Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png',
@@ -31,11 +31,11 @@ window.MODELS = [
   {slug:'hf-deluxe', name:'HF Deluxe', type:'bike', seg:'Commuter', cc:97.2, price:59998,
    specs:{power:'7.91 bhp @ 8000 rpm', torque:'8.05 Nm @ 6000 rpm', gearbox:'4-speed manual', mileage:'70 kmpl', tank:'9.6 L', weight:'112 kg', engine:'Air-cooled, single cylinder, fuel injection'},
    colours:[['Canvas Black','#1b1b1b'],['Black Grey Stripe','#3d3f43'],['Candy Blazing Red','#c8141c'],['Black Nexus Blue','#1d3f8f'],['Sports Red Black','#d0262a']],
-   photos:[C('b/b1/Hero_HF_100.jpg','Lambani Lakyanaik','Shown: Hero HF 100, the HF Deluxe’s kick-start sister model'),C('d/d6/Hero_HF_100_(left_side).jpg','LeopardLakya','Shown: Hero HF 100, the HF Deluxe’s kick-start sister model')]},
+   photos:[]},
   {slug:'splendor-plus', name:'Splendor+', type:'bike', seg:'Commuter', cc:97.2, price:77777,
    specs:{power:'7.91 bhp @ 8000 rpm', torque:'8.05 Nm @ 6000 rpm', gearbox:'4-speed manual', mileage:'70 kmpl', tank:'9.8 L', weight:'112 kg', engine:'Air-cooled, single cylinder, i3S idle stop-start'},
    colours:[['Black And Accent','#141414'],['Sports Red Black','#d0262a'],['Blue Black','#1d3f8f'],['Black Grey Stripe','#3d3f43'],['Force Silver','#b8bcc2'],['Matt Grey','#6c6f73'],['Black Red Purple','#5a2a6a']],
-   photos:[C('6/60/Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png','Sonachalam 2k Ramalingame','Splendor+ i3S, Black edition (2023)'),C('a/a0/Hero_Splendor_Plus_i3s_and_IBS_2018.jpg','Sonachalam 2k Ramalingame','Splendor+ i3S (2018)')]},
+   photos:[]},
   {slug:'splendor-plus-xtec', name:'Splendor+ XTEC', type:'bike', seg:'Commuter', cc:97.2, price:81283,
    specs:{power:'7.9 bhp @ 8000 rpm', torque:'8.05 Nm @ 6000 rpm', gearbox:'4-speed manual', mileage:'73 kmpl', tank:'9.8 L', weight:'112 kg', engine:'Air-cooled, single cylinder; digital console with Bluetooth'},
    colours:[['Black Sparking Blue','#1f4fb8'],['Black Tornado Grey','#4a4d52'],['Red Black','#c8141c'],['Pearl Fadeless White','#eeeeea']], photos:[]},

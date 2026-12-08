@@ -21,7 +21,7 @@ def head(title, desc, root, path, extra=''):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
-<meta name="theme-color" content="#d9622a">
+<meta name="theme-color" content="#0b0b0b">
 <link rel="canonical" href="{BASE}{path}">
 <meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{BASE}images/og.png">
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
@@ -62,7 +62,7 @@ def home():
 <main id="main">
 <section class="hero" id="home">
   <div class="hl">
-    <div class="disp" data-i="hl">Ride home a Hero you can trust</div>
+    <span class="accent"></span><div class="disp" data-i="hl">Ride home a Hero you can trust</div>
     <p data-i="hlp">New bikes and scooters, test rides, easy EMI and genuine service — at Baral Pokhari, Charampa.</p>
     <a class="pill p-red" href="#models" data-i="hExplore">Explore models</a>
   </div>
@@ -70,9 +70,10 @@ def home():
     <h1 data-i="hr">Sales &amp; Service</h1>
     <p data-i="hrp">Bhadrak's authorised Hero showroom. Choose it, test ride it, finance it and keep it running — with one team you know.</p>
   </div>
-  <div class="stage" id="stage"><div class="giant" aria-hidden="true">HERO</div><figure class="hphoto" id="heroPhoto"></figure></div>
+  <figure class="hbg" id="heroPhoto"></figure>
+  <div class="stage" id="stage"><div class="giant" aria-hidden="true">HERO</div></div>
   <div class="hb">
-    <div class="stats"><div class="stat"><small data-i="s1">Hero models</small><b id="mCount">15</b></div><div class="stat"><small data-i="s2">Open</small><b>10–8</b></div><div class="stat"><small data-i="s3">Book on</small><b>WhatsApp</b></div></div>
+    <div class="stats"><div class="stat"><small data-i="s2">Open</small><b>10 AM – 8 PM</b></div><a class="stat" data-wa="" target="_blank" rel="noopener"><small data-i="s3">Book on</small><b>WhatsApp</b></a><a class="stat" data-tel><small data-i="s4">Call us</small><b data-phone>092899 22608</b></a></div>
     <a class="hcard glass" href="#service"><div><span data-i="hcT">Your partner in every ride</span><i>↗</i></div><p data-i="hcP">Free and paid services, oil change and repairs. Book your slot in under a minute.</p></a>
   </div>
 </section>

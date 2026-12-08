@@ -4,7 +4,7 @@
 const S=window.SITE, M=window.MODELS;
 const T={en:{navModels:'Models',navRide:'Test ride',navService:'Service',navEmi:'EMI',navContact:'Contact',navCta:'Book test ride',
 hl:'Ride home a Hero you can trust',hlp:'New bikes and scooters, test rides, easy EMI and genuine service — at Baral Pokhari, Charampa.',hExplore:'Explore models',hr:'Sales & Service',hrp:"Bhadrak's authorised Hero showroom. Choose it, test ride it, finance it and keep it running — with one team you know.",
-s1:'Hero models',s2:'Open',s3:'Book on',hcT:'Your partner in every ride',hcP:'Free and paid services, oil change and repairs. Book your slot in under a minute.',
+s2:'Open',s3:'Book on',s4:'Call us',hcT:'Your partner in every ride',hcP:'Free and paid services, oil change and repairs. Book your slot in under a minute.',
 catT:'Explore the range',catP:'Swipe through the line-up. Open any model for its gallery, price and a test ride.',tabBikes:'Motorcycles',tabScoot:'Scooters',
 from:'Starting ex-showroom',ask:'Call for price',view:'View model →',manual:'Manual',auto:'Automatic',priceNote:"Prices are indicative ex-showroom starting prices. For today's on-road price in Bhadrak, colours and stock, call or WhatsApp us.",
 rideT:'Book a test ride',rideP:'Your details go straight to our sales team on WhatsApp.',fName:'Your name',fPhone:'Phone number',fModel:'Model',optRide:'Test ride',optPrice:'On-road price',optEmi:'Finance / EMI',optExch:'Exchange old bike',fDate:'Preferred date',fMsg:'Message (optional)',send:'Send on WhatsApp',doneTxt:"Your message is ready. If WhatsApp didn't open, tap here:",openWa:'Open WhatsApp',
@@ -19,7 +19,7 @@ home:'Home',models:'Models',engine:'Engine',body:'Type',gearbox:'Gearbox',segmen
 mRide:'Book a test ride',mPrice:'Get on-road price',mCall:'Call showroom',mEmi:'EMI from',perMonth:'/month*',mEmiNote:'*36 months, 20% down, 9.5% yearly — estimate only.',others:'More models',soon:'Real showroom photos coming soon.',askPhotos:'Ask us for photos on WhatsApp →',fMileage:'Mileage',fPowerL:'Power',specsT:'Specifications',coloursT:'Colour options',sEngine:'Engine',sPower:'Max power',sTorque:'Max torque',sGear:'Gearbox',sMileage:'Mileage',sTank:'Fuel tank',sWeight:'Kerb weight',claimed:'(claimed)',specNote:'Manufacturer-claimed figures; they can differ slightly by variant. Colours depend on variant and stock.',official:'Full specifications on heromotocorp.com ↗',bikeT:'Motorcycle',scootT:'Scooter'},
 or:{navModels:'ମଡେଲ୍',navRide:'ଟେଷ୍ଟ ରାଇଡ୍',navService:'ସର୍ଭିସ',navEmi:'EMI',navContact:'ଯୋଗାଯୋଗ',navCta:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍',
 hl:'ଭରସାର ହିରୋ ନେଇ ଘରକୁ ଫେରନ୍ତୁ',hlp:'ନୂଆ ବାଇକ୍ ଓ ସ୍କୁଟର, ଟେଷ୍ଟ ରାଇଡ୍, ସହଜ EMI ଓ ଅସଲି ସର୍ଭିସ — ବରାଳ ପୋଖରୀ, ଚରମ୍ପାରେ।',hExplore:'ମଡେଲ୍ ଦେଖନ୍ତୁ',hr:'ବିକ୍ରି ଓ ସର୍ଭିସ',hrp:'ଭଦ୍ରକର ଅନୁମୋଦିତ ହିରୋ ସୋରୁମ୍। ଗାଡ଼ି ବାଛନ୍ତୁ, ଟେଷ୍ଟ ରାଇଡ୍ କରନ୍ତୁ, ଫାଇନାନ୍ସ କରନ୍ତୁ ଓ ଚଳାଉଥାନ୍ତୁ — ଏକ ପରିଚିତ ଟିମ୍ ସହ।',
-s1:'ହିରୋ ମଡେଲ୍',s2:'ଖୋଲା ସମୟ',s3:'ବୁକିଂ',hcT:'ପ୍ରତି ଯାତ୍ରାରେ ଆପଣଙ୍କ ସାଥୀ',hcP:'ମାଗଣା ଓ ପେଡ୍ ସର୍ଭିସ, ଅଏଲ୍ ବଦଳ ଓ ମରାମତି। ଏକ ମିନିଟରେ ସ୍ଲଟ୍ ବୁକ୍ କରନ୍ତୁ।',
+s2:'ଖୋଲା ସମୟ',s3:'ବୁକିଂ',s4:'କଲ୍ କରନ୍ତୁ',hcT:'ପ୍ରତି ଯାତ୍ରାରେ ଆପଣଙ୍କ ସାଥୀ',hcP:'ମାଗଣା ଓ ପେଡ୍ ସର୍ଭିସ, ଅଏଲ୍ ବଦଳ ଓ ମରାମତି। ଏକ ମିନିଟରେ ସ୍ଲଟ୍ ବୁକ୍ କରନ୍ତୁ।',
 catT:'ସମସ୍ତ ମଡେଲ୍ ଦେଖନ୍ତୁ',catP:'ସ୍ୱାଇପ୍ କରି ମଡେଲ୍ ଦେଖନ୍ତୁ। ଫଟୋ, ମୂଲ୍ୟ ଓ ଟେଷ୍ଟ ରାଇଡ୍ ପାଇଁ ଯେକୌଣସି ମଡେଲ୍ ଖୋଲନ୍ତୁ।',tabBikes:'ମୋଟରସାଇକେଲ୍',tabScoot:'ସ୍କୁଟର',
 from:'ଆରମ୍ଭ ଏକ୍ସ-ସୋରୁମ୍ ମୂଲ୍ୟ',ask:'ମୂଲ୍ୟ ପାଇଁ କଲ୍ କରନ୍ତୁ',view:'ମଡେଲ୍ ଦେଖନ୍ତୁ →',manual:'ମାନୁଆଲ୍',auto:'ଅଟୋମାଟିକ୍',priceNote:'ମୂଲ୍ୟଗୁଡ଼ିକ ଆନୁମାନିକ ଏକ୍ସ-ସୋରୁମ୍ ଆରମ୍ଭ ମୂଲ୍ୟ। ଭଦ୍ରକରେ ଆଜିର ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ, ରଙ୍ଗ ଓ ଷ୍ଟକ୍ ପାଇଁ ଆମକୁ କଲ୍ ବା ହ୍ୱାଟସଆପ୍ କରନ୍ତୁ।',
 rideT:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍ କରନ୍ତୁ',rideP:'ଆପଣଙ୍କ ବିବରଣୀ ସିଧା ହ୍ୱାଟସଆପ୍‌ରେ ଆମ ସେଲ୍ସ ଟିମ୍ ପାଖରେ ପହଞ୍ଚିବ।',fName:'ଆପଣଙ୍କ ନାମ',fPhone:'ଫୋନ୍ ନମ୍ବର',fModel:'ମଡେଲ୍',optRide:'ଟେଷ୍ଟ ରାଇଡ୍',optPrice:'ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ',optEmi:'ଫାଇନାନ୍ସ / EMI',optExch:'ପୁରୁଣା ଗାଡ଼ି ବଦଳ',fDate:'ପସନ୍ଦର ତାରିଖ',fMsg:'ବାର୍ତ୍ତା (ଇଚ୍ଛାଧୀନ)',send:'ହ୍ୱାଟସଆପ୍‌ରେ ପଠାନ୍ତୁ',doneTxt:'ଆପଣଙ୍କ ବାର୍ତ୍ତା ପ୍ରସ୍ତୁତ। ହ୍ୱାଟସଆପ୍ ନ ଖୋଲିଲେ ଏଠାରେ ଦବାନ୍ତୁ:',openWa:'ହ୍ୱାଟସଆପ୍ ଖୋଲନ୍ତୁ',
@@ -101,17 +101,14 @@ function modelOptions(){return M.map(m=>`<option>${esc(m.name)}</option>`).join(
 
 /* ---------- HOME ---------- */
 function home(){
-  // banner photo / video
+  // banner photo / video (full-bleed background)
   const hp=S.heroPhoto, frame=$('heroPhoto');
   if(S.heroVideo){frame.innerHTML=`<video autoplay muted loop playsinline ${hp?`poster="${esc(hp.src)}"`:''}><source src="${esc(S.heroVideo)}" type="video/mp4"></video>`}
-  else if(hp){frame.innerHTML=`<img src="${esc(hp.src)}" alt="${esc(hp.caption||'Hero motorcycle')}" fetchpriority="high">${hp.by?`<figcaption>${esc(hp.caption)} · ${credit(hp)}</figcaption>`:''}`}
+  else if(hp){frame.innerHTML=`<img src="${esc(hp.src)}" alt="" fetchpriority="high">${hp.by?`<figcaption>${credit(hp)}</figcaption>`:''}`}
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, giant=document.querySelector('.giant');
-  $('stage').addEventListener('pointermove',e=>{if(reduce||e.pointerType!=='mouse')return;const r=e.currentTarget.getBoundingClientRect();frame.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*8+'deg');frame.style.setProperty('--rx',-((e.clientY-r.top)/r.height-.5)*5+'deg')});
-  $('stage').addEventListener('pointerleave',()=>{frame.style.setProperty('--ry','0deg');frame.style.setProperty('--rx','0deg')});
   let tick=false;
-  const onScroll=()=>{const y=scrollY;if(!reduce&&y<1200){giant.style.setProperty('--gy',y*-.15+'px');frame.style.setProperty('--by',y*-.06+'px')}tick=false};
+  const onScroll=()=>{const y=scrollY;if(!reduce&&y<1200){giant.style.setProperty('--gy',y*.3+'px');frame.style.setProperty('--zoom',Math.min(y/4000,.12))}tick=false};
   addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
-  $('mCount').textContent=M.length;
 
   // showroom rail
   let tab='bike';const r=$('rail');
