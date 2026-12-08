@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aveekmallickwork-beep.github.io/sanjib-hero-bhadrak/sitemap.xml
