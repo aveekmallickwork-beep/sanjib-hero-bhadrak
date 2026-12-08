@@ -14,7 +14,7 @@ window.SITE = {
   // Home banner. A photo of your own showroom or a bike you sell works best.
   // Put the file in images/hero/ and use e.g. 'images/hero/banner.jpg'. A video can go in heroVideo.
   heroVideo: '',
-  heroPhoto: { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png/1600px-Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png',
+  heroPhoto: { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png/1280px-Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png',
     caption: 'Hero Splendor+ (2023)', by: 'Sonachalam 2k Ramalingame', license: 'CC BY-SA 4.0',
     page: 'https://commons.wikimedia.org/wiki/File:Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png' }
 };
@@ -22,7 +22,7 @@ window.SITE = {
 /* Photo helpers. Your own photos: put them in images/models/<slug>/ and add {src:'1.jpg'} (local files need no credit).
    Photos from Wikimedia Commons must keep their credit (by, license, page). */
 const BYSA = 'CC BY-SA 4.0';
-const C = (file, by, caption) => ({ src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/' + file + '/1600px-' + file.split('/').pop(), by, license: BYSA,
+const C = (file, by, caption) => ({ src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/' + file + '/1280px-' + file.split('/').pop(), by, license: BYSA,
   page: 'https://commons.wikimedia.org/wiki/File:' + file.split('/').pop(), caption });
 
 /* Models. price: indicative starting ex-showroom (0 = "Call for price").
