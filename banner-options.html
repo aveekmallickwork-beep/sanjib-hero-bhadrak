@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Banner options | Sanjib Hero</title>
+<link rel="icon" href="images/brand/favicon.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:16px/1.5 Manrope,system-ui,sans-serif;background:#ddd;color:#111}
+.label{background:#111;color:#fff;padding:14px max(4vw,16px);font:800 18px Archivo,sans-serif;font-stretch:115%;letter-spacing:.04em}.label span{color:#ff3333}
+.pill{display:inline-flex;align-items:center;min-height:46px;padding:10px 22px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
+.red{background:#ff0000;color:#fff;box-shadow:0 8px 22px rgba(255,0,0,.3)}.blk{background:#111;color:#fff}.wht{background:#fff;color:#111}.ghost{box-shadow:inset 0 0 0 2px currentColor;color:inherit}
+.stats{display:flex;gap:10px;flex-wrap:wrap}.stat{background:#fff;color:#111;border:1px solid #ddd;border-radius:14px;padding:9px 15px;box-shadow:0 8px 20px rgba(0,0,0,.08)}.stat small{display:block;font-size:12px;color:#666}.stat b{font:800 18px Archivo,sans-serif;white-space:nowrap}
+h1{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;line-height:.98;margin:0;text-transform:uppercase}
+img{display:block}
+.kick{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+
+/* ===== A: NIGHT SHOWROOM — one vehicle under a spotlight ===== */
+.a{position:relative;min-height:620px;background:radial-gradient(70% 90% at 68% 100%,#2a2a2a 0%,#111 55%,#050505 100%);color:#fff;overflow:hidden;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;padding:56px max(4vw,16px)}
+.a .beam{position:absolute;left:52%;top:-10%;width:46%;height:120%;background:conic-gradient(from 180deg at 50% 0%,transparent 160deg,rgba(255,255,255,.13) 172deg,rgba(255,255,255,.2) 180deg,rgba(255,255,255,.13) 188deg,transparent 200deg);pointer-events:none}
+.a .floor{position:absolute;left:46%;right:2%;bottom:8%;height:90px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,0,0,.55),rgba(255,0,0,.12) 60%,transparent)}
+.a .word{position:absolute;right:2%;top:8%;font:900 clamp(70px,10vw,170px)/.85 Archivo,sans-serif;font-stretch:125%;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.18);text-transform:uppercase;text-align:right}
+.a .l{position:relative;z-index:3;display:grid;gap:18px}
+.a .kick{color:#ff3b3b}.a h1{font-size:clamp(38px,4.4vw,66px)}.a h1 em{font-style:normal;color:#ff1a1a}
+.a p{margin:0;color:#bdbdbd;max-width:30em}
+.a .cta{display:flex;gap:10px;flex-wrap:wrap}
+.a .stats .stat{background:#1a1a1a;border-color:#2c2c2c;color:#fff;box-shadow:none}.a .stats small{color:#9a9a9a}
+.a .r{position:relative;z-index:2;display:grid;place-items:center}
+.a .bike{width:min(700px,108%);filter:drop-shadow(0 30px 30px rgba(0,0,0,.6)) brightness(1.04)}
+.a .price{position:absolute;right:4%;bottom:12%;z-index:3;border-left:4px solid #ff0000;padding:4px 0 4px 14px}.a .price small{display:block;color:#9a9a9a;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.1em}.a .price b{font:900 26px Archivo,sans-serif;font-stretch:115%}
+
+/* ===== B: THREE DOORS — Motorcycles / Scooters / VIDA panels ===== */
+.b{background:#fff}
+.b .top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;padding:40px max(4vw,16px) 22px}
+.b .kick{color:#ff0000}.b h1{font-size:clamp(34px,4.2vw,60px);margin-top:8px}.b h1 em{font-style:normal;color:#ff0000}
+.b .panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:0 max(4vw,16px) 26px}
+.b .pn{position:relative;height:400px;border-radius:24px;overflow:hidden;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;padding:24px;transition:transform .3s}
+.b .pn:hover{transform:translateY(-6px)}
+.b .pn small{font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:12px;opacity:.85}
+.b .pn h2{font:900 clamp(28px,2.8vw,40px)/1 Archivo,sans-serif;font-stretch:125%;margin:6px 0 0;text-transform:uppercase}
+.b .pn img{position:absolute;left:50%;bottom:66px;transform:translateX(-50%);height:62%;width:auto;max-width:92%;object-fit:contain;filter:drop-shadow(0 20px 18px rgba(0,0,0,.4));transition:transform .4s}
+.b .pn:hover img{transform:translateX(-50%) scale(1.05)}
+.b .pn .go{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;font-weight:800}
+.b .pn .go i{width:40px;height:40px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;font-style:normal}
+.b .p1{background:linear-gradient(160deg,#ff1a1a,#a30000)}.b .p2{background:linear-gradient(160deg,#ffcc1a,#d68f00)}.b .p2,.b .p2 .go i{color:#111}.b .p2 .go i{background:#111;color:#fff}.b .p3{background:linear-gradient(160deg,#3cc6f0,#0f6c9c)}
+@media(max-width:820px){.b .panels{grid-template-columns:1fr}.b .pn{height:300px}}
+
+/* ===== C: EDITORIAL — big type, red disc, model ticker ===== */
+.c{position:relative;background:#f4f4f4;overflow:hidden}
+.c .grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);align-items:center;min-height:540px;padding:40px max(4vw,16px) 30px}
+.c .kick{color:#ff0000}
+.c h1{font-size:clamp(44px,6vw,96px);line-height:.92;margin:12px 0 16px}.c h1 span{display:block}.c h1 em{font-style:normal;color:#ff0000}
+.c p{margin:0 0 20px;color:#444;max-width:30em}
+.c .cta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.c .r{position:relative;display:grid;place-items:center;height:100%}
+.c .disc{position:absolute;width:min(470px,86%);aspect-ratio:1;border-radius:50%;background:#ff0000;box-shadow:inset -30px -40px 80px rgba(0,0,0,.25)}
+.c .ring{position:absolute;width:min(560px,100%);aspect-ratio:1;border-radius:50%;border:2px dashed rgba(0,0,0,.15)}
+.c .bike{position:relative;width:min(620px,112%);filter:drop-shadow(0 26px 22px rgba(0,0,0,.35))}
+.c .sticker{position:absolute;right:4%;top:10%;width:120px;height:120px;border-radius:50%;background:#111;color:#fff;display:grid;place-items:center;text-align:center;transform:rotate(-10deg);box-shadow:0 10px 24px rgba(0,0,0,.3)}.c .sticker div{display:grid;gap:2px}.c .sticker small{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#ff4d4d}.c .sticker b{display:block;font:900 20px/1.05 Archivo,sans-serif}
+.c .ticker{background:#111;color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font:800 18px Archivo,sans-serif;font-stretch:115%;text-transform:uppercase;letter-spacing:.04em}
+.c .ticker div{display:inline-block;animation:tick 30s linear infinite}.c .ticker span{margin:0 22px}.c .ticker span::after{content:"●";color:#ff0000;margin-left:44px;font-size:10px;vertical-align:middle}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media(max-width:820px){.c .grid{grid-template-columns:1fr}.c .r{min-height:320px}}
+
+/* ===== D: OFFER BOARD — bold red, perks band, motion streaks ===== */
+.d{position:relative;min-height:600px;background:#e60000;color:#fff;overflow:hidden;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;padding:50px max(4vw,16px) 110px}
+.d::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-55deg,rgba(255,255,255,.05) 0 2px,transparent 2px 26px)}
+.d .l{position:relative;z-index:3;display:grid;gap:16px}
+.d .kick{color:#ffd0d0}.d h1{font-size:clamp(40px,5vw,76px)}
+.d p{margin:0;color:#ffe5e5;max-width:28em}
+.d .cta{display:flex;gap:10px;flex-wrap:wrap}
+.d .r{position:relative;z-index:2;display:grid;place-items:center}
+.d .streaks{position:absolute;right:52%;top:36%;width:42%;height:34%;background:repeating-linear-gradient(180deg,rgba(255,255,255,.75) 0 3px,transparent 3px 22px);-webkit-mask:linear-gradient(90deg,transparent,#000);mask:linear-gradient(90deg,transparent,#000);opacity:.55}
+.d .bike{position:relative;width:min(700px,110%);filter:drop-shadow(0 30px 26px rgba(0,0,0,.45))}
+.d .band{position:absolute;left:-2%;right:-2%;bottom:0;background:#fff;color:#111;transform:skewY(-2deg);transform-origin:left;padding:22px max(4vw,16px) 26px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;z-index:4}
+.d .perk{display:flex;align-items:center;gap:8px;font-weight:800;padding:8px 14px;border-radius:999px;background:#f1f1f1}.d .perk i{width:22px;height:22px;border-radius:50%;background:#ff0000;color:#fff;display:grid;place-items:center;font-style:normal;font-size:13px}
+.d .band .stat{box-shadow:none}
+@media(max-width:820px){.a,.d{grid-template-columns:1fr}.a .word{display:none}}
+</style>
+</head>
+<body>
+
+<div class="label">OPTION <span>A</span> — NIGHT SHOWROOM · one model under a spotlight</div>
+<section class="a">
+  <div class="beam"></div><div class="floor"></div><div class="word">Glamour X</div>
+  <div class="l">
+    <span class="kick">Authorised Hero showroom · Bhadrak</span>
+    <h1>Step into the <em>spotlight</em></h1>
+    <p>The new Glamour X 125 is here — with cruise control and ride modes. Test ride it today at Baral Pokhari, Charampa.</p>
+    <div class="cta"><a class="pill red" href="#">Book a test ride</a><a class="pill ghost" href="#">Explore models</a></div>
+    <div class="stats"><div class="stat"><small>Open</small><b>10 AM – 8 PM</b></div><div class="stat"><small>Book on</small><b>WhatsApp</b></div><div class="stat"><small>Call us</small><b>092899 22608</b></div></div>
+  </div>
+  <div class="r"><img class="bike" src="images/models/glamour-x-125/side.webp" alt="Glamour X 125"></div>
+  <div class="price"><small>Glamour X 125 · from</small><b>₹89,562*</b></div>
+</section>
+
+<div class="label">OPTION <span>B</span> — THREE DOORS · pick your range: Motorcycles, Scooters, VIDA</div>
+<section class="b">
+  <div class="top">
+    <div><span class="kick">Authorised Hero showroom · Bhadrak</span><h1>What will you <em>ride</em> home?</h1></div>
+    <div class="stats"><div class="stat"><small>Open</small><b>10 AM – 8 PM</b></div><div class="stat"><small>Book on</small><b>WhatsApp</b></div><div class="stat"><small>Call us</small><b>092899 22608</b></div></div>
+  </div>
+  <div class="panels">
+    <a class="pn p1" href="#"><div><small>8 models</small><h2>Motorcycles</h2></div><img src="images/models/glamour-x-125/side.webp" alt=""><div class="go">Explore <i>→</i></div></a>
+    <a class="pn p2" href="#"><div><small>6 models</small><h2>Scooters</h2></div><img src="images/models/xoom-125/side.webp" alt=""><div class="go">Explore <i>→</i></div></a>
+    <a class="pn p3" href="#"><div><small>4 models</small><h2>VIDA Electric</h2></div><img src="images/models/vida-v2-pro/side.webp" alt=""><div class="go">Explore <i>→</i></div></a>
+  </div>
+</section>
+
+<div class="label">OPTION <span>C</span> — EDITORIAL · big type, red disc, moving model ticker</div>
+<section class="c">
+  <div class="grid">
+    <div>
+      <span class="kick">Sanjib Hero · Bhadrak</span>
+      <h1><span>Ride</span><span>your <em>Hero</em></span><span>home.</span></h1>
+      <p>Bikes, scooters and VIDA electric — test rides, easy EMI and genuine service at Baral Pokhari, Charampa.</p>
+      <div class="cta"><a class="pill red" href="#">Explore models</a><a class="pill blk" href="#">Book a test ride</a></div>
+      <div class="stats"><div class="stat"><small>Open</small><b>10 AM – 8 PM</b></div><div class="stat"><small>Book on</small><b>WhatsApp</b></div><div class="stat"><small>Call us</small><b>092899 22608</b></div></div>
+    </div>
+    <div class="r"><div class="ring"></div><div class="disc"></div><img class="bike" src="images/models/xtreme-125r/side.webp" alt="Xtreme 125R"><div class="sticker"><div><small>Featured</small><b>Xtreme<br>125R</b></div></div></div>
+  </div>
+  <div class="ticker"><div><span>HF Deluxe</span><span>Splendor+</span><span>Splendor+ XTEC</span><span>Passion+</span><span>Super Splendor XTEC</span><span>Glamour X 125</span><span>Xtreme 125R</span><span>Mavrick 440</span><span>Pleasure+</span><span>Destini 125</span><span>Xoom 125</span><span>Xoom 160</span><span>VIDA V2 Pro</span><span>HF Deluxe</span><span>Splendor+</span><span>Splendor+ XTEC</span><span>Passion+</span><span>Super Splendor XTEC</span><span>Glamour X 125</span><span>Xtreme 125R</span><span>Mavrick 440</span><span>Pleasure+</span><span>Destini 125</span><span>Xoom 125</span><span>Xoom 160</span><span>VIDA V2 Pro</span></div></div>
+</section>
+
+<div class="label">OPTION <span>D</span> — OFFER BOARD · bold red with your key perks</div>
+<section class="d">
+  <div class="l">
+    <span class="kick">Authorised Hero showroom · Bhadrak</span>
+    <h1>Your new Hero is ready</h1>
+    <p>Walk in, test ride and ride out — finance, exchange and service all sorted by one team.</p>
+    <div class="cta"><a class="pill wht" href="#">Book a test ride</a><a class="pill blk" href="#">Explore models</a></div>
+  </div>
+  <div class="r"><div class="streaks"></div><img class="bike" src="images/models/splendor-plus/side.webp" alt="Splendor+"></div>
+  <div class="band">
+    <span class="perk"><i>✓</i>Free test ride</span><span class="perk"><i>✓</i>Easy EMI</span><span class="perk"><i>✓</i>Exchange your old bike</span><span class="perk"><i>✓</i>Genuine service</span>
+    <span style="flex:1"></span>
+    <div class="stat"><small>Call us</small><b>092899 22608</b></div><div class="stat"><small>Open</small><b>10 AM – 8 PM</b></div>
+  </div>
+</section>
+
+</body>
+</html>
