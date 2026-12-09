@@ -8,7 +8,7 @@ data = (ROOT/'js/data.js').read_text(encoding='utf-8')
 models = []
 for m in re.finditer(r"\{slug:'([^']+)',\s*name:'([^']+)',\s*type:'(\w+)',\s*seg:'([^']+)',\s*cc:([\d.]+),\s*price:(\d+)", data):
     models.append(dict(slug=m[1], name=m[2], type=m[3], seg=m[4], cc=m[5], price=int(m[6])))
-assert len(models) == 19, len(models)
+assert len(models) == 18, len(models)
 E = html.escape
 
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Manrope:wght@400;600;700&family=Noto+Sans+Oriya:wght@400;700&display=swap" rel="stylesheet">'
