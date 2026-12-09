@@ -16,7 +16,7 @@ errName:'Please enter your name.',errPhone:'Please enter a 10-digit mobile numbe
 emiT:'Plan your EMI',emiP:"Pick a model, set your down payment and see your monthly EMI. Ask us about this month's offers and exchange bonus.",ePrice:'Bike price (₹)',eDown:'Down payment',eRate:'Interest rate (yearly)',eTen:'Tenure',months:'months',eMonthly:'Monthly EMI',eLoan:'Loan amount',eInt:'Total interest',eTotal:'Total payable',eAskBtn:'Ask about offers on WhatsApp',eNote:'Estimate only. Actual rate, processing fee and approval depend on the finance partner.',
 conT:'Visit us in Bhadrak',addr:'Address',dir:'Get directions',callT:'Call or WhatsApp',callBtn:'Call now',hrsT:'Opening hours',hrsSub:'Sales and service desk',foot:'Sanjib Hero, Bhadrak · Authorised Hero MotoCorp sales & service',
 home:'Home',models:'Models',engine:'Engine',body:'Type',gearbox:'Gearbox',segment:'Segment',mPriceNote:'Indicative ex-showroom starting price. Ask us for the on-road price in Bhadrak.',
-mRide:'Book a test ride',mPrice:'Get on-road price',mCall:'Call showroom',mEmi:'EMI from',perMonth:'/month*',mEmiNote:'*36 months, 20% down, 9.5% yearly — estimate only.',others:'More models',soon:'Real showroom photos coming soon.',askPhotos:'Ask us for photos on WhatsApp →',fMileage:'Mileage',fPowerL:'Power',specsT:'Specifications',coloursT:'Colour options',sEngine:'Engine',sPower:'Max power',sTorque:'Max torque',sGear:'Gearbox',sMileage:'Mileage',sTank:'Fuel tank',sWeight:'Kerb weight',claimed:'(claimed)',specNote:'Manufacturer-claimed figures; they can differ slightly by variant. Colours depend on variant and stock.',official:'Full specifications on heromotocorp.com ↗',bikeT:'Motorcycle',scootT:'Scooter'},
+mRide:'Book a test ride',mPrice:'Get on-road price',mCall:'Call showroom',mEmi:'EMI from',perMonth:'/month*',mEmiNote:'*36 months, 20% down, 9.5% yearly — estimate only.',others:'More models',soon:'Real showroom photos coming soon.',soonShort:'Photo coming soon',askPhotos:'Ask us for photos on WhatsApp →',fMileage:'Mileage',fPowerL:'Power',specsT:'Specifications',coloursT:'Colour options',sEngine:'Engine',sPower:'Max power',sTorque:'Max torque',sGear:'Gearbox',sMileage:'Mileage',sTank:'Fuel tank',sWeight:'Kerb weight',claimed:'(claimed)',specNote:'Manufacturer-claimed figures; they can differ slightly by variant. Colours depend on variant and stock.',official:'Full specifications on heromotocorp.com ↗',bikeT:'Motorcycle',scootT:'Scooter'},
 or:{navModels:'ମଡେଲ୍',navRide:'ଟେଷ୍ଟ ରାଇଡ୍',navService:'ସର୍ଭିସ',navEmi:'EMI',navContact:'ଯୋଗାଯୋଗ',navCta:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍',
 hl:'ଭରସାର ହିରୋ ନେଇ ଘରକୁ ଫେରନ୍ତୁ',hlp:'ନୂଆ ବାଇକ୍ ଓ ସ୍କୁଟର, ଟେଷ୍ଟ ରାଇଡ୍, ସହଜ EMI ଓ ଅସଲି ସର୍ଭିସ — ବରାଳ ପୋଖରୀ, ଚରମ୍ପାରେ।',hExplore:'ମଡେଲ୍ ଦେଖନ୍ତୁ',hr:'ବିକ୍ରି ଓ ସର୍ଭିସ',hrp:'ଭଦ୍ରକର ଅନୁମୋଦିତ ହିରୋ ସୋରୁମ୍। ଗାଡ଼ି ବାଛନ୍ତୁ, ଟେଷ୍ଟ ରାଇଡ୍ କରନ୍ତୁ, ଫାଇନାନ୍ସ କରନ୍ତୁ ଓ ଚଳାଉଥାନ୍ତୁ — ଏକ ପରିଚିତ ଟିମ୍ ସହ।',
 s2:'ଖୋଲା ସମୟ',s3:'ବୁକିଂ',s4:'କଲ୍ କରନ୍ତୁ',hcT:'ପ୍ରତି ଯାତ୍ରାରେ ଆପଣଙ୍କ ସାଥୀ',hcP:'ମାଗଣା ଓ ପେଡ୍ ସର୍ଭିସ, ଅଏଲ୍ ବଦଳ ଓ ମରାମତି। ଏକ ମିନିଟରେ ସ୍ଲଟ୍ ବୁକ୍ କରନ୍ତୁ।',
@@ -31,7 +31,7 @@ errName:'ଦୟାକରି ଆପଣଙ୍କ ନାମ ଲେଖନ୍ତୁ�
 emiT:'ଆପଣଙ୍କ EMI ଯୋଜନା',emiP:'ମଡେଲ୍ ବାଛନ୍ତୁ, ଡାଉନ୍ ପେମେଣ୍ଟ ସେଟ୍ କରନ୍ତୁ ଓ ମାସିକ EMI ଦେଖନ୍ତୁ। ଏହି ମାସର ଅଫର୍ ଓ ଏକ୍ସଚେଞ୍ଜ ବୋନସ୍ ବିଷୟରେ ପଚାରନ୍ତୁ।',ePrice:'ଗାଡ଼ି ମୂଲ୍ୟ (₹)',eDown:'ଡାଉନ୍ ପେମେଣ୍ଟ',eRate:'ସୁଧ ହାର (ବାର୍ଷିକ)',eTen:'ଅବଧି',months:'ମାସ',eMonthly:'ମାସିକ EMI',eLoan:'ଋଣ ପରିମାଣ',eInt:'ମୋଟ ସୁଧ',eTotal:'ମୋଟ ପରିଶୋଧ',eAskBtn:'ହ୍ୱାଟସଆପ୍‌ରେ ଅଫର୍ ପଚାରନ୍ତୁ',eNote:'ଏହା କେବଳ ଆକଳନ। ପ୍ରକୃତ ସୁଧ ହାର, ପ୍ରୋସେସିଂ ଫି ଓ ଅନୁମୋଦନ ଫାଇନାନ୍ସ ସଂସ୍ଥା ଉପରେ ନିର୍ଭର କରେ।',
 conT:'ଭଦ୍ରକରେ ଆମ ପାଖକୁ ଆସନ୍ତୁ',addr:'ଠିକଣା',dir:'ରାସ୍ତା ଦେଖନ୍ତୁ',callT:'କଲ୍ ବା ହ୍ୱାଟସଆପ୍',callBtn:'ବର୍ତ୍ତମାନ କଲ୍ କରନ୍ତୁ',hrsT:'ଖୋଲା ସମୟ',hrsSub:'ସେଲ୍ସ ଓ ସର୍ଭିସ ଡେସ୍କ',foot:'ସଞ୍ଜିବ ହିରୋ, ଭଦ୍ରକ · ଅନୁମୋଦିତ ହିରୋ ମୋଟୋକର୍ପ ବିକ୍ରି ଓ ସର୍ଭିସ',
 home:'ମୂଳ ପୃଷ୍ଠା',models:'ମଡେଲ୍',engine:'ଇଞ୍ଜିନ୍',body:'ପ୍ରକାର',gearbox:'ଗିଅରବକ୍ସ',segment:'ଶ୍ରେଣୀ',mPriceNote:'ଆନୁମାନିକ ଏକ୍ସ-ସୋରୁମ୍ ଆରମ୍ଭ ମୂଲ୍ୟ। ଭଦ୍ରକରେ ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ ପାଇଁ ପଚାରନ୍ତୁ।',
-mRide:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍ କରନ୍ତୁ',mPrice:'ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ ଜାଣନ୍ତୁ',mCall:'ସୋରୁମ୍‌କୁ କଲ୍',mEmi:'EMI ଆରମ୍ଭ',perMonth:'/ମାସ*',mEmiNote:'*୩୬ ମାସ, ୨୦% ଡାଉନ୍, ୯.୫% ବାର୍ଷିକ — କେବଳ ଆକଳନ।',others:'ଅନ୍ୟ ମଡେଲ୍',soon:'ସୋରୁମ୍‌ର ପ୍ରକୃତ ଫଟୋ ଶୀଘ୍ର ଆସୁଛି।',askPhotos:'ହ୍ୱାଟସଆପ୍‌ରେ ଫଟୋ ମାଗନ୍ତୁ →',fMileage:'ମାଇଲେଜ୍',fPowerL:'ପାୱାର',specsT:'ବିଶେଷ ବିବରଣୀ',coloursT:'ରଙ୍ଗ ବିକଳ୍ପ',sEngine:'ଇଞ୍ଜିନ୍',sPower:'ସର୍ବାଧିକ ପାୱାର',sTorque:'ସର୍ବାଧିକ ଟର୍କ',sGear:'ଗିଅରବକ୍ସ',sMileage:'ମାଇଲେଜ୍',sTank:'ଇନ୍ଧନ ଟ୍ୟାଙ୍କ',sWeight:'ଓଜନ',claimed:'(ଦାବି କରାଯାଇଥିବା)',specNote:'ନିର୍ମାତାଙ୍କ ଦାବି କରାଯାଇଥିବା ତଥ୍ୟ; ଭାରିଆଣ୍ଟ ଅନୁସାରେ ସାମାନ୍ୟ ଭିନ୍ନ ହୋଇପାରେ। ରଙ୍ଗ ଭାରିଆଣ୍ଟ ଓ ଷ୍ଟକ୍ ଉପରେ ନିର୍ଭର କରେ।',official:'ସମ୍ପୂର୍ଣ୍ଣ ବିବରଣୀ heromotocorp.com ରେ ↗',bikeT:'ମୋଟରସାଇକେଲ୍',scootT:'ସ୍କୁଟର'}};
+mRide:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍ କରନ୍ତୁ',mPrice:'ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ ଜାଣନ୍ତୁ',mCall:'ସୋରୁମ୍‌କୁ କଲ୍',mEmi:'EMI ଆରମ୍ଭ',perMonth:'/ମାସ*',mEmiNote:'*୩୬ ମାସ, ୨୦% ଡାଉନ୍, ୯.୫% ବାର୍ଷିକ — କେବଳ ଆକଳନ।',others:'ଅନ୍ୟ ମଡେଲ୍',soon:'ସୋରୁମ୍‌ର ପ୍ରକୃତ ଫଟୋ ଶୀଘ୍ର ଆସୁଛି।',soonShort:'ଫଟୋ ଶୀଘ୍ର ଆସୁଛି',askPhotos:'ହ୍ୱାଟସଆପ୍‌ରେ ଫଟୋ ମାଗନ୍ତୁ →',fMileage:'ମାଇଲେଜ୍',fPowerL:'ପାୱାର',specsT:'ବିଶେଷ ବିବରଣୀ',coloursT:'ରଙ୍ଗ ବିକଳ୍ପ',sEngine:'ଇଞ୍ଜିନ୍',sPower:'ସର୍ବାଧିକ ପାୱାର',sTorque:'ସର୍ବାଧିକ ଟର୍କ',sGear:'ଗିଅରବକ୍ସ',sMileage:'ମାଇଲେଜ୍',sTank:'ଇନ୍ଧନ ଟ୍ୟାଙ୍କ',sWeight:'ଓଜନ',claimed:'(ଦାବି କରାଯାଇଥିବା)',specNote:'ନିର୍ମାତାଙ୍କ ଦାବି କରାଯାଇଥିବା ତଥ୍ୟ; ଭାରିଆଣ୍ଟ ଅନୁସାରେ ସାମାନ୍ୟ ଭିନ୍ନ ହୋଇପାରେ। ରଙ୍ଗ ଭାରିଆଣ୍ଟ ଓ ଷ୍ଟକ୍ ଉପରେ ନିର୍ଭର କରେ।',official:'ସମ୍ପୂର୍ଣ୍ଣ ବିବରଣୀ heromotocorp.com ରେ ↗',bikeT:'ମୋଟରସାଇକେଲ୍',scootT:'ସ୍କୁଟର'}};
 const W={ride:'Test ride request',price:'On-road price enquiry',emi:'Finance / EMI enquiry',exch:'Exchange enquiry'};
 let L='en';
 const $=id=>document.getElementById(id), t=k=>T[L][k]??T.en[k];
@@ -49,9 +49,14 @@ const photoSrc=p=>/^https?:/.test(p.src)?p.src:`${ROOT}images/models/${p.slug||'
 const credit=p=>p.by?`<a href="${esc(p.page)}" target="_blank" rel="noopener">Photo: ${esc(p.by)} · ${esc(p.license)}</a>`:'';
 function photoOf(m,i){const p=m.photos[i];return p?Object.assign({slug:/^https?:/.test(p.src)?'':m.slug},p):null}
 function tile(m){ // shown when a model has no photo yet
-  return `<div class="tilecard"><span class="tc-seg">${esc(m.seg)}</span><b>${esc(m.name)}</b><span class="tc-cc">${esc(eng(m))}</span><span class="dots">${m.colours.map(c=>`<i style="background:${c[1]}" title="${esc(c[0])}"></i>`).join('')}</span></div>`;
+  return `<div class="tilecard"><span class="tc-seg">${esc(m.seg)}</span><span class="tc-cc">${esc(eng(m))}</span><span class="dots">${m.colours.map(c=>`<i style="background:${c[1]}" title="${esc(c[0])}"></i>`).join('')}</span><span class="tc-soon">${esc(t('soonShort'))}</span></div>`;
 }
-function media(m,i){const p=photoOf(m,i);return p?`<img src="${esc(photoSrc(p))}" alt="${esc(p.caption||m.name)}" loading="lazy" decoding="async">`:tile(m)}
+// dealer-style stage: red-to-white gradient, faded model name behind, bike in front
+function media(m,i){
+  const p=photoOf(m,i);
+  const ghost=`<svg class="ghost" viewBox="0 0 1000 180" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><text x="500" y="150" text-anchor="middle" textLength="${Math.min(960,m.name.length*92)}" lengthAdjust="spacingAndGlyphs">${esc(m.name.toUpperCase())}</text></svg>`;
+  return `<div class="dstage">${ghost}${p?`<img class="bikeimg" src="${esc(photoSrc(p))}" alt="${esc(p.caption||m.name)}" loading="lazy" decoding="async">`:tile(m)}</div>`;
+}
 
 /* ---------- language ---------- */
 function applyLang(l){
@@ -167,7 +172,7 @@ function model(){
   const m=M.find(x=>x.slug===document.body.dataset.model);if(!m)return;
   const n=Math.max(m.photos.length,1), slides=$('slides'), thumbs=$('thumbs');
   const build=()=>{
-    slides.innerHTML=Array.from({length:n},(_,i)=>{const p=photoOf(m,i);return `<figure class="slide${p?'':' empty'}" id="s${i}">${media(m,i)}${p?`<figcaption>${p.caption?esc(p.caption)+' · ':''}${credit(p)}</figcaption>`:`<figcaption class="soon">${esc(t('soon'))} <a data-wa-photo target="_blank" rel="noopener">${esc(t('askPhotos'))}</a></figcaption>`}</figure>`}).join('');
+    slides.innerHTML=Array.from({length:n},(_,i)=>{const p=photoOf(m,i);return `<figure class="slide${p?'':' empty'}" id="s${i}">${media(m,i)}${p?`<figcaption>${[p.caption?esc(p.caption):'',credit(p)].filter(Boolean).join(' · ')}</figcaption>`:`<figcaption class="soon">${esc(t('soon'))} <a data-wa-photo target="_blank" rel="noopener">${esc(t('askPhotos'))}</a></figcaption>`}</figure>`}).join('');
     thumbs.innerHTML=n>1?Array.from({length:n},(_,i)=>`<button aria-label="Photo ${i+1}" data-k="${i}">${media(m,i)}</button>`).join(''):'';
     slides.querySelectorAll('[data-wa-photo]').forEach(a=>a.href=wa(`Hi ${S.name}, please send me real photos of the ${m.name} in all colours.`));
     $('gPrev').hidden=$('gNext').hidden=$('count').hidden=n<2;

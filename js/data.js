@@ -30,7 +30,7 @@ window.MODELS = [
   {slug:'hf-deluxe', name:'HF Deluxe', type:'bike', seg:'Commuter', cc:97.2, price:59998,
    specs:{power:'7.91 bhp @ 8000 rpm', torque:'8.05 Nm @ 6000 rpm', gearbox:'4-speed manual', mileage:'70 kmpl', tank:'9.6 L', weight:'112 kg', engine:'Air-cooled, single cylinder, fuel injection'},
    colours:[['Canvas Black','#1b1b1b'],['Black Grey Stripe','#3d3f43'],['Candy Blazing Red','#c8141c'],['Black Nexus Blue','#1d3f8f'],['Sports Red Black','#d0262a']],
-   photos:[]},
+   photos:[{src:'side.webp',caption:'Hero HF Deluxe'}]},
   {slug:'splendor-plus', name:'Splendor+', type:'bike', seg:'Commuter', cc:97.2, price:77777,
    specs:{power:'7.91 bhp @ 8000 rpm', torque:'8.05 Nm @ 6000 rpm', gearbox:'4-speed manual', mileage:'70 kmpl', tank:'9.8 L', weight:'112 kg', engine:'Air-cooled, single cylinder, i3S idle stop-start'},
    colours:[['Black And Accent','#141414'],['Sports Red Black','#d0262a'],['Blue Black','#1d3f8f'],['Black Grey Stripe','#3d3f43'],['Force Silver','#b8bcc2'],['Matt Grey','#6c6f73'],['Black Red Purple','#5a2a6a']],
