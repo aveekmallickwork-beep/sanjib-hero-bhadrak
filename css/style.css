@@ -283,3 +283,26 @@ body.hi .pill,body.hi .tabs button,body.hi input,body.hi select,body.hi textarea
 .lu.s3{flex-grow:1.25;max-width:23%}
 .lu img{width:100%;height:auto;max-height:var(--h);object-fit:contain}
 @media(max-width:600px){.lu{max-width:30%}.lu.s3{max-width:36%}.lp .lineup{gap:4px}}
+
+/* ===== Home banner: night showroom spotlight ===== */
+.na{position:relative;height:100svh;max-height:880px;min-height:580px;background:radial-gradient(70% 90% at 68% 100%,#2a2a2a 0%,#111 55%,#050505 100%);color:#fff;overflow:hidden;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:20px;padding:clamp(84px,10vh,110px) max(4vw,16px) clamp(30px,5vh,60px)}
+.na .beam{position:absolute;left:52%;top:-10%;width:46%;height:120%;background:conic-gradient(from 180deg at 50% 0%,transparent 160deg,rgba(255,255,255,.12) 172deg,rgba(255,255,255,.2) 180deg,rgba(255,255,255,.12) 188deg,transparent 200deg);pointer-events:none;animation:beamOn 1.4s ease both}
+.na .floor{position:absolute;left:44%;right:2%;bottom:7%;height:clamp(60px,11vh,100px);border-radius:50%;background:radial-gradient(closest-side,rgba(255,0,0,.55),rgba(255,0,0,.12) 60%,transparent);animation:beamOn 1.6s ease both}
+@keyframes beamOn{from{opacity:0}to{opacity:1}}
+.na .word{position:absolute;right:2%;top:clamp(76px,10vh,100px);font:900 clamp(64px,10vw,170px)/.85 Archivo,sans-serif;font-stretch:125%;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.17);text-transform:uppercase;text-align:right;white-space:nowrap;pointer-events:none}
+.na .l{position:relative;z-index:3;display:grid;gap:min(18px,2.2vh);justify-items:start}
+.na .kick{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:#ff3b3b}
+.na h1{font:900 min(4.4vw,8vh,66px)/1 Archivo,sans-serif;font-stretch:125%;text-transform:uppercase;margin:0;color:#fff}.na h1 em{font-style:normal;color:#ff1a1a}
+body.or .na h1,body.hi .na h1{text-transform:none;line-height:1.2}body.hi .na h1{font-family:"Noto Sans Devanagari",sans-serif}body.or .na h1{font-family:"Noto Sans Oriya",sans-serif}
+.na p{margin:0;color:#bdbdbd;max-width:30em}
+.na .cta{display:flex;gap:10px;flex-wrap:wrap}.na .p-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}.na .p-line:hover{background:#fff;color:#111}
+.na .stats{display:flex;gap:10px;flex-wrap:wrap}.na .stat{background:#1a1a1a;border:1px solid #2c2c2c;color:#fff;box-shadow:none}.na .stat small{color:#9a9a9a}.na a.stat:hover{border-color:#ff0000}
+.na .r{position:relative;z-index:2;display:grid;place-items:center;align-self:end;margin-bottom:2vh}
+.na .bike{width:min(700px,108%,calc((100svh - 220px)*1.38));height:auto;filter:drop-shadow(0 30px 30px rgba(0,0,0,.6)) brightness(1.04);animation:rollIn 1.3s cubic-bezier(.2,.8,.2,1) both;transition:transform .4s}
+.na .r:hover .bike{transform:scale(1.03)}
+@keyframes rollIn{from{opacity:0;transform:translateX(12%)}to{opacity:1;transform:none}}
+.na .price{position:absolute;right:4%;bottom:clamp(24px,8vh,70px);z-index:3;border-left:4px solid #ff0000;padding:4px 0 4px 14px}.na .price small{display:block;color:#9a9a9a;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.1em}.na .price b{font:900 26px Archivo,sans-serif;font-stretch:115%}
+@media(max-width:900px){.na{height:auto;max-height:none;grid-template-columns:1fr;padding-top:140px;padding-bottom:90px}.na .word{top:auto;bottom:40%;font-size:22vw;right:-2%}.na .beam{left:30%;width:70%}.na .floor{left:5%;bottom:60px}.na .r{margin:0}.na .bike{width:100%}.na .price{bottom:22px;right:16px}}
+@media (prefers-reduced-motion:reduce){.na .bike,.na .beam,.na .floor{animation:none}}
+
+@media(max-width:900px){.na h1{font-size:clamp(34px,9vw,52px)}}
