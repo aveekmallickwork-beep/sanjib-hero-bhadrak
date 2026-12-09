@@ -57,7 +57,7 @@ def home():
     return head('Sanjib Hero Bhadrak | Hero Bikes & Scooters, Sales and Service',
                 'Sanjib Hero, Bhadrak: authorised Hero MotoCorp showroom at Baral Pokhari, Charampa. Explore Hero bikes and scooters, book a test ride or service on WhatsApp, and calculate your EMI.',
                 '', '', f'<script type="application/ld+json">{json.dumps(LD)}</script>\n') + f'''
-<body data-page="home" data-root="">
+<body data-page="home" data-root="" data-v="{V}">
 {nav('', True)}
 <main id="main">
 <section class="hero" id="home">
@@ -163,7 +163,7 @@ def model_page(m):
           "offers":{"@type":"Offer","priceCurrency":"INR","price":str(m['price']) if m['price'] else None,"seller":{"@type":"MotorcycleDealer","name":"Sanjib Hero, Bhadrak"},"availability":"https://schema.org/InStoreOnly"}}
     if not m['price']: del ld['offers']['price']
     return head(t, d, '../', f"models/{m['slug']}.html", f'<script type="application/ld+json">{json.dumps(ld)}</script>\n') + f'''
-<body data-page="model" data-root="../" data-model="{m['slug']}">
+<body data-page="model" data-root="../" data-model="{m['slug']}" data-v="{V}">
 {nav('../')}
 <main id="main">
 <section class="mhero"><div class="wrap">

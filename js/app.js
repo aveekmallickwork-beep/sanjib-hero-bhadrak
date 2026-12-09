@@ -45,26 +45,28 @@ const emiCalc=(P,ratePct,n)=>{const r=ratePct/1200;return P<=0?0:(r===0?P/n:P*r*
 /* ---------- photos ---------- */
 const eng=m=>m.type==='ev'?m.specs.battery:m.cc+' cc';
 const isEv=m=>m.type==='ev';
-const photoSrc=p=>/^https?:/.test(p.src)?p.src:`${ROOT}images/models/${p.slug||''}${p.slug?'/':''}${p.src}`;
+const AV=document.body.dataset.v||'';
+const photoSrc=p=>/^https?:/.test(p.src)?p.src:`${ROOT}images/models/${p.slug||''}${p.slug?'/':''}${p.src}${AV?'?v='+AV:''}`;
+window.__imgRetry=function(img){if(!img.dataset.r){img.dataset.r='1';img.src=img.src.split('?')[0]+'?r='+Date.now()}else{img.remove()}};
 const credit=p=>p.by?`<a href="${esc(p.page)}" target="_blank" rel="noopener">Photo: ${esc(p.by)} · ${esc(p.license)}</a>`:'';
 function photoOf(m,i){const p=m.photos[i];return p?Object.assign({slug:/^https?:/.test(p.src)?'':m.slug},p):null}
 function tile(m){ // shown when a model has no photo yet
   return `<div class="tilecard"><span class="tc-seg">${esc(m.seg)}</span><span class="tc-cc">${esc(eng(m))}</span><span class="dots">${m.colours.map(c=>`<i style="background:${c[1]}" title="${esc(c[0])}"></i>`).join('')}</span><span class="tc-soon">${esc(t('soonShort'))}</span></div>`;
 }
 // dealer-style stage: red-to-white gradient, faded model name behind, bike in front
-function media(m,i){
+function media(m,i,eager){
   const p=photoOf(m,i);
   const ghost=`<svg class="ghost" viewBox="0 0 1000 180" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><text x="500" y="150" text-anchor="middle" textLength="${Math.min(960,m.name.length*92)}" lengthAdjust="spacingAndGlyphs">${esc(m.name.toUpperCase())}</text></svg>`;
-  return `<div class="dstage">${ghost}${p?`<img class="bikeimg" src="${esc(photoSrc(p))}" alt="${esc(p.caption||m.name)}" loading="lazy" decoding="async">`:tile(m)}</div>`;
+  return `<div class="dstage">${ghost}${p?`<img class="bikeimg" src="${esc(photoSrc(p))}" alt="${esc(p.caption||m.name)}" ${eager?'loading="eager" fetchpriority="high"':'loading="lazy"'} decoding="async" onload="this.classList.add('ok')" onerror="__imgRetry(this)">`:tile(m)}</div>`;
 }
 
 /* ---------- language ---------- */
-function applyLang(l){
-  L=l;document.documentElement.lang=l;document.body.classList.toggle('or',l==='or');
+function applyLang(l,fire){
+  const changed=l!==L;L=l;document.documentElement.lang=l;document.body.classList.toggle('or',l==='or');
   $('lEn')?.setAttribute('aria-pressed',l==='en');$('lOr')?.setAttribute('aria-pressed',l==='or');
   document.querySelectorAll('[data-i]').forEach(e=>{const v=t(e.dataset.i);if(typeof v==='string')e.textContent=v});
   try{localStorage.setItem('sh-lang',l)}catch(e){}
-  document.dispatchEvent(new Event('langchange'));
+  if(fire!==false&&changed)document.dispatchEvent(new Event('langchange'));
 }
 
 /* ---------- shared bits: nav, fab, contact, reveal ---------- */
@@ -83,12 +85,12 @@ function common(){
 }
 
 /* ---------- model cards rail ---------- */
-function cardHTML(m){
-  return `<a class="mcard glass" href="${ROOT}models/${m.slug}.html"><div class="ph">${media(m,0)}</div><div class="bd"><span class="seg">${esc(m.seg)}</span><h3>${esc(m.name)}</h3>
+function cardHTML(m,idx){
+  return `<a class="mcard glass" href="${ROOT}models/${m.slug}.html"><div class="ph">${media(m,0,idx<4)}</div><div class="bd"><span class="seg">${esc(m.seg)}</span><h3>${esc(m.name)}</h3>
   <div class="price">${m.price?inr(m.price):esc(t('ask'))}${m.price?`<small>${esc(t('from'))}</small>`:''}</div>
   <div class="spec"><span><b>${esc(eng(m))}</b></span><span><b>${esc(isEv(m)?m.specs.mileage.replace(/ IDC range.*/,''):m.specs.mileage)}</b></span><span>${esc(m.type==='bike'?t('manual'):isEv(m)?t('electric'):t('auto'))}</span></div><span class="dots sm">${m.colours.map(c=>`<i style="background:${c[1]}" title="${esc(c[0])}"></i>`).join('')}</span><span class="more">${esc(t('view'))}</span></div></a>`;
 }
-function rail(el,list){el.innerHTML=list.map(cardHTML).join('')}
+function rail(el,list){el.innerHTML=list.map((m,i)=>cardHTML(m,i)).join('')}
 function railArrows(railEl,prev,next){
   const go=d=>{const c=railEl.firstElementChild;const w=c?c.getBoundingClientRect().width+18:300;railEl.scrollBy({left:d*w,behavior:'smooth'})};
   prev.onclick=()=>go(-1);next.onclick=()=>go(1);
@@ -163,7 +165,9 @@ function home(){
   $('rDate').min=today();$('sDate').min=today();
 
   document.addEventListener('langchange',()=>{draw();tiles();selects();emi()});
+  draw();tiles();
   selects();$('eModel').value='77777';$('ePrice').value=77777;$('eDown').value=15000;$('eRate').value=9.5;$('eTen').value=36;
+  emi();
   if(q){const m=M.find(x=>x.slug===q);if(m){selects();$('rModel').value=m.name}}
 }
 
@@ -172,19 +176,17 @@ function model(){
   const m=M.find(x=>x.slug===document.body.dataset.model);if(!m)return;
   const n=Math.max(m.photos.length,1), slides=$('slides'), thumbs=$('thumbs');
   const build=()=>{
-    slides.innerHTML=Array.from({length:n},(_,i)=>{const p=photoOf(m,i);return `<figure class="slide${p?'':' empty'}" id="s${i}">${media(m,i)}${p?`<figcaption>${[p.caption?esc(p.caption):'',credit(p)].filter(Boolean).join(' · ')}</figcaption>`:`<figcaption class="soon">${esc(t('soon'))} <a data-wa-photo target="_blank" rel="noopener">${esc(t('askPhotos'))}</a></figcaption>`}</figure>`}).join('');
+    slides.innerHTML=Array.from({length:n},(_,i)=>{const p=photoOf(m,i);return `<figure class="slide${p?'':' empty'}" id="s${i}">${media(m,i,i===0)}${p?`<figcaption>${[p.caption?esc(p.caption):'',credit(p)].filter(Boolean).join(' · ')}</figcaption>`:`<figcaption class="soon">${esc(t('soon'))} <a data-wa-photo target="_blank" rel="noopener">${esc(t('askPhotos'))}</a></figcaption>`}</figure>`}).join('');
     thumbs.innerHTML=n>1?Array.from({length:n},(_,i)=>`<button aria-label="Photo ${i+1}" data-k="${i}">${media(m,i)}</button>`).join(''):'';
     slides.querySelectorAll('[data-wa-photo]').forEach(a=>a.href=wa(`Hi ${S.name}, please send me real photos of the ${m.name} in all colours.`));
     $('gPrev').hidden=$('gNext').hidden=$('count').hidden=n<2;
   };
-  build();
   let cur=0;const set=i=>{cur=(i+n)%n;slides.scrollTo({left:slides.clientWidth*cur,behavior:'smooth'})};
   const mark=()=>{cur=Math.round(slides.scrollLeft/slides.clientWidth);$('count').textContent=`${cur+1} / ${n}`;thumbs.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-current',i===cur))};
   slides.addEventListener('scroll',()=>requestAnimationFrame(mark),{passive:true});
   $('gPrev').onclick=()=>set(cur-1);$('gNext').onclick=()=>set(cur+1);
   thumbs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)set(+b.dataset.k)});
   document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea,select'))return;if(e.key==='ArrowRight')set(cur+1);if(e.key==='ArrowLeft')set(cur-1)});
-  mark();
   const fill=()=>{
     $('mPriceV').textContent=m.price?inr(m.price):t('ask');
     const s=m.specs;
@@ -203,9 +205,9 @@ function model(){
 }
 
 /* ---------- boot ---------- */
+{let saved='en';try{saved=localStorage.getItem('sh-lang')||'en'}catch(e){}L=saved;}
+applyLang(L,false);
 common();
 if(document.body.dataset.page==='home')home();
 if(document.body.dataset.page==='model')model();
-let saved='en';try{saved=localStorage.getItem('sh-lang')||'en'}catch(e){}
-applyLang(saved);
 })();

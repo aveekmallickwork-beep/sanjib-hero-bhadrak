@@ -226,3 +226,5 @@ footer{background:#000;color:#aaa;border-top:4px solid var(--red)}footer a{color
 .tilecard .tc-cc{color:#111}.tc-soon{font-size:12px;font-weight:700;color:#555}
 .thumbs .tilecard{display:none}.thumbs .ghost{top:30%}
 .slide.empty .tilecard b{font-size:inherit}
+
+.bikeimg{opacity:0;transition:opacity .45s ease,transform .4s ease}.bikeimg.ok{opacity:1}
