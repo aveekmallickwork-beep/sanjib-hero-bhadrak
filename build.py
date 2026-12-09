@@ -60,22 +60,19 @@ def home():
 <body data-page="home" data-root="" data-v="{V}">
 {nav('', True)}
 <main id="main">
-<section class="hero" id="home">
-  <div class="hl">
-    <span class="accent"></span><div class="disp" data-i="hl">Ride home a Hero you can trust</div>
-    <p data-i="hlp">New bikes and scooters, test rides, easy EMI and genuine service — at Baral Pokhari, Charampa.</p>
-    <a class="pill p-red" href="#models" data-i="hExplore">Explore models</a>
-  </div>
-  <div class="hr">
-    <h1 data-i="hr">Sales &amp; Service</h1>
-    <p data-i="hrp">Bhadrak's authorised Hero showroom. Choose it, test ride it, finance it and keep it running — with one team you know.</p>
-  </div>
-  <span class="sweep" aria-hidden="true"></span><span class="sweep2" aria-hidden="true"></span>
-  <div class="stage" id="stage"><div class="giant" aria-hidden="true">HER<span>O</span></div></div>
-  <div class="hb">
-    <div class="stats"><div class="stat"><small data-i="s2">Open</small><b>10 AM – 8 PM</b></div><a class="stat" data-wa="" target="_blank" rel="noopener"><small data-i="s3">Book on</small><b>WhatsApp</b></a><a class="stat" data-tel><small data-i="s4">Call us</small><b data-phone>092899 22608</b></a></div>
-    <a class="hcard glass" href="#service"><div><span data-i="hcT">Your partner in every ride</span><i>↗</i></div><p data-i="hcP">Free and paid services, oil change and repairs. Book your slot in under a minute.</p></a>
-  </div>
+<section class="lp" id="home">
+  <span class="kick" data-i="kick">Authorised Hero showroom · Bhadrak</span>
+  <h1><span data-i="lpA">Every</span> <em>HERO</em>. <span data-i="lpB">One showroom.</span></h1>
+  <p data-i="lpP">Motorcycles, scooters and VIDA electric — test ride any of them today, with easy EMI and genuine service.</p>
+  <div class="cta"><a class="pill p-red" href="#models" data-i="hExplore">Explore models</a><a class="pill p-wht" href="#ride" data-i="navCta">Book test ride</a></div>
+  <div class="stats"><div class="stat"><small data-i="s2">Open</small><b>10 AM – 8 PM</b></div><a class="stat" data-wa="" target="_blank" rel="noopener"><small data-i="s3">Book on</small><b>WhatsApp</b></a><a class="stat" data-tel><small data-i="s4">Call us</small><b data-phone>092899 22608</b></a></div>
+  <div class="runway" aria-label="Featured models"><div class="lineup">
+    <a class="lu s1" href="models/hf-deluxe.html"><img src="images/models/hf-deluxe/side.webp" alt="HF Deluxe" fetchpriority="high"></a>
+    <a class="lu s2" href="models/xoom-125.html"><img src="images/models/xoom-125/side.webp" alt="Xoom 125" fetchpriority="high"></a>
+    <a class="lu s3" href="models/glamour-x-125.html"><img src="images/models/glamour-x-125/side.webp" alt="Glamour X 125" fetchpriority="high"></a>
+    <a class="lu s4" href="models/vida-v2-pro.html"><img src="images/models/vida-v2-pro/side.webp" alt="VIDA V2 Pro" fetchpriority="high"></a>
+    <a class="lu s5" href="models/splendor-plus.html"><img src="images/models/splendor-plus/side.webp" alt="Splendor+" fetchpriority="high"></a>
+  </div></div>
 </section>
 
 <section class="band dark" id="models"><div class="wrap">
