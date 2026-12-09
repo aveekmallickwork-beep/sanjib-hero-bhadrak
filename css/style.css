@@ -239,3 +239,9 @@ body.hi h1,body.hi h2,body.hi h3,body.hi .disp{text-transform:none;font-family:"
 body.hi .pill,body.hi .tabs button,body.hi input,body.hi select,body.hi textarea{font-family:"Noto Sans Devanagari",Manrope,sans-serif}
 .lang button{padding:0 10px}
 @media(max-width:420px){.lang button{padding:0 8px;font-size:13px}}
+
+/* brand mark */
+.logo{gap:10px}.logo .mark{height:34px;width:auto;display:block}
+.logo .lt{display:grid;line-height:1}.logo .lt b{font:800 18px Archivo,sans-serif;font-stretch:125%;letter-spacing:.5px}.logo .lt small{font:600 11px Manrope,sans-serif;color:#595959;letter-spacing:.12em;text-transform:uppercase;margin-top:3px}
+.fbrand{display:inline-flex;align-items:center;gap:10px}.fbrand img{height:25px;width:auto}
+@media(max-width:420px){.logo .lt b{font-size:16px}.logo .mark{height:30px}}

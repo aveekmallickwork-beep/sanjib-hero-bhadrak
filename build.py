@@ -24,7 +24,7 @@ def head(title, desc, root, path, extra=''):
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="{BASE}{path}">
 <meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{BASE}images/og.png">
-<link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{root}images/brand/favicon.png" type="image/png"><link rel="apple-touch-icon" href="{root}images/brand/favicon.png">
 {FONTS}
 <link rel="stylesheet" href="{root}css/style.css?v={V}">
 {extra}</head>'''
@@ -33,7 +33,7 @@ def nav(root, home=False):
     p = '' if home else f'{root}index.html'
     return f'''<a class="skip" href="#main">Skip to content</a>
 <header class="top always" id="top"><div class="wrap">
-  <a class="logo" href="{root}index.html"><i>SH</i>SANJIB HERO</a>
+  <a class="logo" href="{root}index.html" aria-label="Sanjib Hero, Bhadrak home"><img class="mark" src="{root}images/brand/hero-mark.png" alt="Hero" width="22" height="34"><span class="lt"><b>SANJIB HERO</b><small>Bhadrak</small></span></a>
   <nav class="nav" aria-label="Main"><a href="{p}#models" data-i="navModels">Models</a><a href="{p}#ride" data-i="navRide">Test ride</a><a href="{p}#service" data-i="navService">Service</a><a href="{p}#emi" data-i="navEmi">EMI</a><a href="{p}#contact" data-i="navContact">Contact</a></nav>
   <div class="tr"><div class="lang" role="group" aria-label="Language"><button id="lEn" aria-pressed="true">EN</button><button id="lOr" aria-pressed="false">ଓଡ଼ିଆ</button><button id="lHi" aria-pressed="false">हिंदी</button></div><a class="pill p-red" href="{p}#ride" data-i="navCta">Book test ride</a></div>
 </div></header>'''
@@ -41,7 +41,7 @@ def nav(root, home=False):
 WA_ICON = '<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.4z"/></svg>'
 
 def footer(root):
-    return f'''<footer><span data-i="foot">Sanjib Hero, Bhadrak · Authorised Hero MotoCorp sales &amp; service</span><span>© <span id="yr"></span> Sanjib Hero · <a href="https://www.heromotocorp.com" target="_blank" rel="noopener">heromotocorp.com</a></span></footer>
+    return f'''<footer><span class="fbrand"><img src="{root}images/brand/hero-mark-white.png" alt="Hero" width="16" height="25"><span data-i="foot">Sanjib Hero, Bhadrak · Authorised Hero MotoCorp sales &amp; service</span></span><span>© <span id="yr"></span> Sanjib Hero · <a href="https://www.heromotocorp.com" target="_blank" rel="noopener">heromotocorp.com</a></span></footer>
 <a class="fab" data-wa="" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">{WA_ICON}</a>
 <script src="{root}js/data.js?v={V}"></script>
 <script src="{root}js/app.js?v={V}"></script>
