@@ -70,8 +70,16 @@ def home():
     <div class="cta"><a class="pill p-red" href="?model=glamour-x-125#ride" data-i="mRide">Book a test ride</a><a class="pill p-line" href="#models" data-i="hExplore">Explore models</a></div>
     <div class="stats"><div class="stat"><small data-i="s2">Open</small><b>10 AM – 8 PM</b></div><a class="stat" data-wa="" target="_blank" rel="noopener"><small data-i="s3">Book on</small><b>WhatsApp</b></a><a class="stat" data-tel><small data-i="s4">Call us</small><b data-phone>092899 22608</b></a></div>
   </div>
-  <a class="r" href="models/glamour-x-125.html" aria-label="Glamour X 125"><span class="contact" aria-hidden="true"></span><img class="bike" src="images/hero/glamour-x-125-hd.webp" alt="Hero Glamour X 125" fetchpriority="high"><img class="refl" src="images/hero/glamour-x-125-hd.webp" alt="" aria-hidden="true"></a>
-  <div class="price"><small data-i="priceLbl">Glamour X 125 · from</small><b id="naPrice">₹89,562*</b></div>
+  <a class="r" href="models/glamour-x-125.html" aria-label="Glamour X 125"><span class="contact" aria-hidden="true"></span><span class="bw"><img class="bike" src="images/hero/glamour-x-125-hd.webp" alt="Hero Glamour X 125" fetchpriority="high"><img class="refl" src="images/hero/glamour-x-125-hd.webp" alt="" aria-hidden="true">
+    <span class="co c1" style="--x:21%;--y:33%"><i></i><b data-i="f1">LED headlamp</b></span>
+    <span class="co c2" style="--x:50%;--y:19%"><i></i><b data-i="f2">Cruise control*</b></span>
+    <span class="co c3" style="--x:29%;--y:15%"><i></i><b data-i="f3">Colour LCD + Bluetooth</b></span>
+    <span class="co c4" style="--x:52%;--y:33%"><i></i><b data-i="f4">3 ride modes</b></span>
+    <span class="co c5" style="--x:46%;--y:63%"><i></i><b>124.7cc · 11.4 bhp</b></span>
+    <span class="co c6" style="--x:84%;--y:72%"><i></i><b>65 kmpl</b></span>
+  </span></a>
+  <div class="feats" aria-label="Glamour X 125 features"><span data-i="f1">LED headlamp</span><span data-i="f2">Cruise control*</span><span data-i="f3">Colour LCD + Bluetooth</span><span data-i="f4">3 ride modes</span><span>124.7cc · 11.4 bhp</span><span>65 kmpl</span></div>
+  <div class="price"><small data-i="priceLbl">Glamour X 125 · from</small><b id="naPrice">₹89,562*</b><em data-i="fnote">*Cruise control on disc variant</em></div>
 </section>
 
 <section class="band dark" id="models"><div class="wrap">

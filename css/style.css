@@ -318,3 +318,29 @@ body.or .na h1,body.hi .na h1{text-transform:none;line-height:1.2}body.hi .na h1
 .na .refl{position:absolute;z-index:1;left:0;right:0;top:calc(100% - 6px);width:100%;height:auto;transform:scaleY(-1);transform-origin:top;opacity:.16;filter:blur(1.5px) brightness(.8);-webkit-mask-image:linear-gradient(to bottom,#000 0%,transparent 38%);mask-image:linear-gradient(to bottom,#000 0%,transparent 38%);pointer-events:none}
 .na .contact{position:absolute;z-index:1;left:8%;right:8%;bottom:1%;height:7%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.85),rgba(0,0,0,.35) 60%,transparent);filter:blur(4px)}
 @media(max-width:900px){.na .word{width:92%;right:4%;top:auto;bottom:38%}}
+
+/* feature callouts on the spotlight bike */
+.na .bw{position:relative;display:block;width:min(700px,108%,calc((100svh - 220px)*1.38))}
+.na .bw .bike{width:100%}
+.co{position:absolute;left:var(--x);top:var(--y);z-index:4;display:flex;align-items:center;gap:0;pointer-events:none;opacity:0;animation:coIn .6s ease forwards}
+.co i{position:relative;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#ff0000;box-shadow:0 0 0 4px rgba(255,0,0,.25),0 0 14px rgba(255,0,0,.8);flex:none}
+.co i::after{content:"";position:absolute;left:50%;top:50%;width:var(--len,46px);height:1.5px;background:linear-gradient(90deg,#ff3b3b,rgba(255,255,255,.7));transform-origin:0 50%;transform:rotate(var(--ang,-30deg))}
+.co b{position:absolute;left:calc(cos(var(--ang,-30deg)) * var(--len,46px) + 6px);top:calc(sin(var(--ang,-30deg)) * var(--len,46px) - 15px);white-space:nowrap;font:700 13px Manrope,"Noto Sans Oriya","Noto Sans Devanagari",sans-serif;color:#fff;background:rgba(20,20,20,.82);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px);padding:6px 11px;border-radius:999px;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.co.c1{--ang:-150deg;--len:50px}.co.c1 b{left:auto;right:calc(-1 * cos(var(--ang)) * var(--len) + 6px)}
+.co.c3{--ang:-120deg;--len:58px}.co.c3 b{left:auto;right:calc(-1 * cos(var(--ang)) * var(--len) - 30px)}
+.co.c2{--ang:-60deg;--len:48px}
+.co.c4{--ang:-20deg;--len:70px}
+.co.c5{--ang:150deg;--len:62px}.co.c5 b{left:auto;right:calc(-1 * cos(var(--ang)) * var(--len) + 6px)}
+.co.c6{--ang:30deg;--len:40px}
+.co.c1{animation-delay:1.3s}.co.c2{animation-delay:1.45s}.co.c3{animation-delay:1.6s}.co.c4{animation-delay:1.75s}.co.c5{animation-delay:1.9s}.co.c6{animation-delay:2.05s}
+@keyframes coIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.na .price em{display:block;font-style:normal;font-size:11px;color:#8a8a8a;margin-top:4px}
+@media(max-width:1100px){.co b{font-size:11.5px;padding:5px 9px}}
+@media(max-width:900px){.na .bw{width:100%}.co i::after{width:calc(var(--len) * .6)}.co b{font-size:11px;padding:4px 8px;left:calc(cos(var(--ang,-30deg)) * var(--len,46px) * .6 + 4px);top:calc(sin(var(--ang,-30deg)) * var(--len,46px) * .6 - 13px)}.co.c1 b,.co.c3 b,.co.c5 b{left:auto;right:calc(-1 * cos(var(--ang)) * var(--len) * .6 + 4px)}.co.c3{display:none}}
+@media (prefers-reduced-motion:reduce){.co{animation:none;opacity:1}}
+
+.na .feats{display:none}
+@media(max-width:900px){.co{display:none!important}.na .feats{display:flex;flex-wrap:wrap;gap:8px;position:relative;z-index:3;margin-top:-4px}
+.na .feats span{font:700 12.5px Manrope,"Noto Sans Oriya","Noto Sans Devanagari",sans-serif;color:#fff;background:#1a1a1a;border:1px solid #2c2c2c;border-radius:999px;padding:6px 11px;display:inline-flex;align-items:center;gap:6px}
+.na .feats span::before{content:"";width:7px;height:7px;border-radius:50%;background:#ff0000;box-shadow:0 0 8px #ff0000}
+.na .price{position:relative;right:auto;bottom:auto;margin-top:6px}}
