@@ -221,6 +221,16 @@ function model(){
   document.addEventListener('langchange',fill);fill();
 }
 
+/* ---------- freshness check: if this page is an old saved copy, load the latest once ---------- */
+(function(){
+  if(!AV||!window.fetch)return;
+  fetch(`${ROOT}version.json?t=${Date.now()}`,{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{
+    if(!j||!j.v||j.v===AV)return;
+    let k='sh-reload-'+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}
+    const u=new URL(location.href);u.searchParams.set('v',j.v);location.replace(u.toString());
+  }).catch(()=>{});
+})();
+
 /* ---------- boot ---------- */
 {let saved='en';try{saved=localStorage.getItem('sh-lang')||'en'}catch(e){}L=['en','or','hi'].includes(saved)?saved:'en';}
 applyLang(L,false);

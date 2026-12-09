@@ -22,6 +22,7 @@ def head(title, desc, root, path, extra=''):
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <meta name="theme-color" content="#ffffff">
+<meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <link rel="canonical" href="{BASE}{path}">
 <meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{BASE}images/og.png">
 <link rel="icon" href="{root}images/brand/favicon.png" type="image/png"><link rel="apple-touch-icon" href="{root}images/brand/favicon.png">
@@ -207,4 +208,5 @@ for m in models:
     (ROOT/'models'/f"{m['slug']}.html").write_text(model_page(m), encoding='utf-8')
 urls = [BASE] + [f"{BASE}models/{m['slug']}.html" for m in models]
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
+(ROOT/'version.json').write_text(json.dumps({'v':V}), encoding='utf-8')
 print('built', 1 + len(models), 'pages')
