@@ -265,3 +265,14 @@ body.hi .pill,body.hi .tabs button,body.hi input,body.hi select,body.hi textarea
 .lu{animation:lurise .9s cubic-bezier(.2,.8,.2,1) both}.lu.s1{animation-delay:.05s}.lu.s2{animation-delay:.15s}.lu.s3{animation-delay:.25s}.lu.s4{animation-delay:.35s}.lu.s5{animation-delay:.45s}
 @media(max-width:900px){.lp{padding-top:140px}}
 @media(max-width:600px){.lu.s1,.lu.s5{display:none}.lu{margin:0 -5%}.lu.s2,.lu.s4{--h:118px}.lu.s3{--h:150px}.lp .runway{height:190px}.lp .stats .stat b{font-size:16px}}
+
+/* banner must fit the first screen, bikes included */
+.lp{min-height:0;height:calc(100svh - 0px);max-height:900px;min-height:560px;padding-top:clamp(84px,11vh,120px)}
+.lp h1{font-size:min(5.2vw,8.2vh,78px);margin:6px 0 8px}
+.lp p{margin-bottom:min(18px,1.8vh);font-size:min(16px,2.2vh)}
+.lp .cta{margin-bottom:min(12px,1.4vh)}.lp .cta .pill{min-height:min(46px,6vh);padding-block:min(10px,1.2vh)}
+.lp .stats .stat{padding:min(9px,1.1vh) 15px}.lp .stats .stat b{font-size:min(19px,2.6vh)}
+.lp .runway{height:min(22vw,36vh,300px);flex:none}
+.lu.s1,.lu.s5{--h:min(13vw,22vh,190px)}.lu.s2,.lu.s4{--h:min(14.5vw,25vh,212px)}.lu.s3{--h:min(17.5vw,30vh,256px)}
+@media(max-width:900px){.lp{padding-top:140px;height:auto;max-height:none}}
+@media(max-width:600px){.lu.s2,.lu.s4{--h:118px}.lu.s3{--h:150px}.lp .runway{height:190px}}
