@@ -75,14 +75,14 @@ window.MODELS = [
   // VIDA electric (Hero MotoCorp). Prices vary with subsidy and battery plan; confirm at the showroom.
   {slug:'vida-vx2-go', name:'VIDA VX2 Go', type:'ev', seg:'Electric scooter', cc:0, price:99490,
    specs:{power:'6 kW peak motor', torque:'—', gearbox:'Automatic (single speed)', mileage:'93–146 km IDC range', tank:'2.2 or 3.4 kWh removable battery', weight:'Ask showroom', engine:'Removable battery; top speed 70 km/h', battery:'2.2 / 3.4 kWh', top:'70 km/h'},
-   colours:[], photos:[]},
+   colours:[], tint:'#f2c200', photos:[{src:'side.webp',caption:'VIDA VX2 Go'}]},
   {slug:'vida-vx2-plus', name:'VIDA VX2 Plus', type:'ev', seg:'Electric scooter', cc:0, price:131000,
    specs:{power:'6 kW peak motor', torque:'—', gearbox:'Automatic (single speed)', mileage:'up to 187 km IDC range (4.4 kWh)', tank:'3.4 or 4.4 kWh removable battery', weight:'Ask showroom', engine:'Removable battery; top speed 80–90 km/h', battery:'3.4 / 4.4 kWh', top:'80–90 km/h'},
-   colours:[], photos:[]},
+   colours:[], tint:'#3d5bb5', photos:[{src:'side.webp',caption:'VIDA VX2 Plus'}]},
   {slug:'vida-v2-plus', name:'VIDA V2 Plus', type:'ev', seg:'Electric scooter', cc:0, price:105000,
    specs:{power:'6 kW peak, 3.9 kW continuous', torque:'25 Nm', gearbox:'Automatic (single speed)', mileage:'143 km IDC range', tank:'3.44 kWh (two removable packs)', weight:'Ask showroom', engine:'Top speed 80 km/h; 0–80% charge in about 5 h 15 min (home charger)', battery:'3.44 kWh', top:'80 km/h'},
-   colours:[], photos:[]},
+   colours:[], tint:'#8d949b', photos:[{src:'side.webp',caption:'VIDA V2 Plus'}]},
   {slug:'vida-v2-pro', name:'VIDA V2 Pro', type:'ev', seg:'Electric scooter', cc:0, price:110000,
    specs:{power:'6 kW peak, 3.9 kW continuous', torque:'25 Nm', gearbox:'Automatic (single speed)', mileage:'165 km IDC range', tank:'3.94 kWh (two removable packs)', weight:'Ask showroom', engine:'Top speed 90 km/h; 0–80% charge in about 5 h 55 min (home charger); DC fast charging', battery:'3.94 kWh', top:'90 km/h'},
-   colours:[], photos:[]}
+   colours:[], tint:'#2fb4dd', photos:[{src:'side.webp',caption:'VIDA V2 Pro'}]}
 ];

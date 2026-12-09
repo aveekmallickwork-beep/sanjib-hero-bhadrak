@@ -232,3 +232,10 @@ footer{background:#000;color:#aaa;border-top:4px solid var(--red)}footer a{color
 /* per-model stage colour (falls back to Hero red) */
 .mcard .ph,.slides,.thumbs button{--tint:#e00612;background:linear-gradient(180deg,#e00612 0%,#ef3b42 28%,#f8b8ba 58%,#fff 88%);background:linear-gradient(180deg,var(--tint) 0%,color-mix(in srgb,var(--tint) 72%,#fff) 30%,color-mix(in srgb,var(--tint) 28%,#fff) 60%,#fff 90%)}
 .ph[style*="--tint"],.slides[style*="--tint"],.thumbs[style*="--tint"] button{--tint:inherit}
+
+/* Hindi */
+body.hi{font-family:"Noto Sans Devanagari",Manrope,system-ui,sans-serif}
+body.hi h1,body.hi h2,body.hi h3,body.hi .disp{text-transform:none;font-family:"Noto Sans Devanagari",sans-serif;font-weight:700;line-height:1.2}
+body.hi .pill,body.hi .tabs button,body.hi input,body.hi select,body.hi textarea{font-family:"Noto Sans Devanagari",Manrope,sans-serif}
+.lang button{padding:0 10px}
+@media(max-width:420px){.lang button{padding:0 8px;font-size:13px}}

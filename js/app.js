@@ -31,7 +31,23 @@ errName:'ଦୟାକରି ଆପଣଙ୍କ ନାମ ଲେଖନ୍ତୁ�
 emiT:'ଆପଣଙ୍କ EMI ଯୋଜନା',emiP:'ମଡେଲ୍ ବାଛନ୍ତୁ, ଡାଉନ୍ ପେମେଣ୍ଟ ସେଟ୍ କରନ୍ତୁ ଓ ମାସିକ EMI ଦେଖନ୍ତୁ। ଏହି ମାସର ଅଫର୍ ଓ ଏକ୍ସଚେଞ୍ଜ ବୋନସ୍ ବିଷୟରେ ପଚାରନ୍ତୁ।',ePrice:'ଗାଡ଼ି ମୂଲ୍ୟ (₹)',eDown:'ଡାଉନ୍ ପେମେଣ୍ଟ',eRate:'ସୁଧ ହାର (ବାର୍ଷିକ)',eTen:'ଅବଧି',months:'ମାସ',eMonthly:'ମାସିକ EMI',eLoan:'ଋଣ ପରିମାଣ',eInt:'ମୋଟ ସୁଧ',eTotal:'ମୋଟ ପରିଶୋଧ',eAskBtn:'ହ୍ୱାଟସଆପ୍‌ରେ ଅଫର୍ ପଚାରନ୍ତୁ',eNote:'ଏହା କେବଳ ଆକଳନ। ପ୍ରକୃତ ସୁଧ ହାର, ପ୍ରୋସେସିଂ ଫି ଓ ଅନୁମୋଦନ ଫାଇନାନ୍ସ ସଂସ୍ଥା ଉପରେ ନିର୍ଭର କରେ।',
 conT:'ଭଦ୍ରକରେ ଆମ ପାଖକୁ ଆସନ୍ତୁ',addr:'ଠିକଣା',dir:'ରାସ୍ତା ଦେଖନ୍ତୁ',callT:'କଲ୍ ବା ହ୍ୱାଟସଆପ୍',callBtn:'ବର୍ତ୍ତମାନ କଲ୍ କରନ୍ତୁ',hrsT:'ଖୋଲା ସମୟ',hrsSub:'ସେଲ୍ସ ଓ ସର୍ଭିସ ଡେସ୍କ',foot:'ସଞ୍ଜିବ ହିରୋ, ଭଦ୍ରକ · ଅନୁମୋଦିତ ହିରୋ ମୋଟୋକର୍ପ ବିକ୍ରି ଓ ସର୍ଭିସ',
 home:'ମୂଳ ପୃଷ୍ଠା',models:'ମଡେଲ୍',engine:'ଇଞ୍ଜିନ୍',body:'ପ୍ରକାର',gearbox:'ଗିଅରବକ୍ସ',segment:'ଶ୍ରେଣୀ',mPriceNote:'ଆନୁମାନିକ ଏକ୍ସ-ସୋରୁମ୍ ଆରମ୍ଭ ମୂଲ୍ୟ। ଭଦ୍ରକରେ ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ ପାଇଁ ପଚାରନ୍ତୁ।',
-mRide:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍ କରନ୍ତୁ',mPrice:'ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ ଜାଣନ୍ତୁ',mCall:'ସୋରୁମ୍‌କୁ କଲ୍',mEmi:'EMI ଆରମ୍ଭ',perMonth:'/ମାସ*',mEmiNote:'*୩୬ ମାସ, ୨୦% ଡାଉନ୍, ୯.୫% ବାର୍ଷିକ — କେବଳ ଆକଳନ।',others:'ଅନ୍ୟ ମଡେଲ୍',soon:'ସୋରୁମ୍‌ର ପ୍ରକୃତ ଫଟୋ ଶୀଘ୍ର ଆସୁଛି।',soonShort:'ଫଟୋ ଶୀଘ୍ର ଆସୁଛି',askPhotos:'ହ୍ୱାଟସଆପ୍‌ରେ ଫଟୋ ମାଗନ୍ତୁ →',fMileage:'ମାଇଲେଜ୍',fPowerL:'ପାୱାର',specsT:'ବିଶେଷ ବିବରଣୀ',coloursT:'ରଙ୍ଗ ବିକଳ୍ପ',sEngine:'ଇଞ୍ଜିନ୍',sPower:'ସର୍ବାଧିକ ପାୱାର',sTorque:'ସର୍ବାଧିକ ଟର୍କ',sGear:'ଗିଅରବକ୍ସ',sMileage:'ମାଇଲେଜ୍',sTank:'ଇନ୍ଧନ ଟ୍ୟାଙ୍କ',sWeight:'ଓଜନ',claimed:'(ଦାବି କରାଯାଇଥିବା)',specNote:'ନିର୍ମାତାଙ୍କ ଦାବି କରାଯାଇଥିବା ତଥ୍ୟ; ଭାରିଆଣ୍ଟ ଅନୁସାରେ ସାମାନ୍ୟ ଭିନ୍ନ ହୋଇପାରେ। ରଙ୍ଗ ଭାରିଆଣ୍ଟ ଓ ଷ୍ଟକ୍ ଉପରେ ନିର୍ଭର କରେ।',official:'ସମ୍ପୂର୍ଣ୍ଣ ବିବରଣୀ heromotocorp.com ରେ ↗',bikeT:'ମୋଟରସାଇକେଲ୍',scootT:'ସ୍କୁଟର'}};
+mRide:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍ କରନ୍ତୁ',mPrice:'ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ ଜାଣନ୍ତୁ',mCall:'ସୋରୁମ୍‌କୁ କଲ୍',mEmi:'EMI ଆରମ୍ଭ',perMonth:'/ମାସ*',mEmiNote:'*୩୬ ମାସ, ୨୦% ଡାଉନ୍, ୯.୫% ବାର୍ଷିକ — କେବଳ ଆକଳନ।',others:'ଅନ୍ୟ ମଡେଲ୍',soon:'ସୋରୁମ୍‌ର ପ୍ରକୃତ ଫଟୋ ଶୀଘ୍ର ଆସୁଛି।',soonShort:'ଫଟୋ ଶୀଘ୍ର ଆସୁଛି',askPhotos:'ହ୍ୱାଟସଆପ୍‌ରେ ଫଟୋ ମାଗନ୍ତୁ →',fMileage:'ମାଇଲେଜ୍',fPowerL:'ପାୱାର',specsT:'ବିଶେଷ ବିବରଣୀ',coloursT:'ରଙ୍ଗ ବିକଳ୍ପ',sEngine:'ଇଞ୍ଜିନ୍',sPower:'ସର୍ବାଧିକ ପାୱାର',sTorque:'ସର୍ବାଧିକ ଟର୍କ',sGear:'ଗିଅରବକ୍ସ',sMileage:'ମାଇଲେଜ୍',sTank:'ଇନ୍ଧନ ଟ୍ୟାଙ୍କ',sWeight:'ଓଜନ',claimed:'(ଦାବି କରାଯାଇଥିବା)',specNote:'ନିର୍ମାତାଙ୍କ ଦାବି କରାଯାଇଥିବା ତଥ୍ୟ; ଭାରିଆଣ୍ଟ ଅନୁସାରେ ସାମାନ୍ୟ ଭିନ୍ନ ହୋଇପାରେ। ରଙ୍ଗ ଭାରିଆଣ୍ଟ ଓ ଷ୍ଟକ୍ ଉପରେ ନିର୍ଭର କରେ।',official:'ସମ୍ପୂର୍ଣ୍ଣ ବିବରଣୀ heromotocorp.com ରେ ↗',bikeT:'ମୋଟରସାଇକେଲ୍',scootT:'ସ୍କୁଟର'},
+hi:{navModels:'मॉडल',navRide:'टेस्ट राइड',navService:'सर्विस',navEmi:'EMI',navContact:'संपर्क',navCta:'टेस्ट राइड बुक करें',
+hl:'भरोसेमंद हीरो के साथ घर लौटें',hlp:'नई बाइक और स्कूटर, टेस्ट राइड, आसान EMI और असली सर्विस — बराल पोखरी, चरम्पा में।',hExplore:'मॉडल देखें',hr:'सेल्स और सर्विस',hrp:'भद्रक का अधिकृत हीरो शोरूम। गाड़ी चुनें, टेस्ट राइड लें, फाइनेंस कराएं और चलाते रहें — एक भरोसेमंद टीम के साथ।',
+s2:'खुला समय',s3:'बुकिंग',s4:'कॉल करें',hcT:'हर सफ़र में आपका साथी',hcP:'फ्री और पेड सर्विस, ऑयल चेंज और रिपेयर। एक मिनट में अपना स्लॉट बुक करें।',
+catT:'पूरी रेंज देखें',catP:'स्वाइप करके मॉडल देखें। फोटो, कीमत और टेस्ट राइड के लिए कोई भी मॉडल खोलें।',tabBikes:'मोटरसाइकिल',tabScoot:'स्कूटर',tabEv:'VIDA इलेक्ट्रिक',electric:'इलेक्ट्रिक',sBattery:'बैटरी',sRange:'रेंज',sTop:'टॉप स्पीड',sMotor:'मोटर',sNotes:'नोट्स',askColours:'स्टॉक में उपलब्ध रंगों के लिए WhatsApp पर पूछें।',
+from:'शुरुआती एक्स-शोरूम कीमत',ask:'कीमत के लिए कॉल करें',view:'मॉडल देखें →',manual:'मैनुअल',auto:'ऑटोमैटिक',priceNote:'कीमतें अनुमानित शुरुआती एक्स-शोरूम कीमतें हैं। भद्रक में आज की ऑन-रोड कीमत, रंग और स्टॉक के लिए हमें कॉल या WhatsApp करें।',
+rideT:'टेस्ट राइड बुक करें',rideP:'आपकी जानकारी सीधे WhatsApp पर हमारी सेल्स टीम तक पहुंचेगी।',fName:'आपका नाम',fPhone:'फोन नंबर',fModel:'मॉडल',optRide:'टेस्ट राइड',optPrice:'ऑन-रोड कीमत',optEmi:'फाइनेंस / EMI',optExch:'पुरानी गाड़ी एक्सचेंज',fDate:'पसंदीदा तारीख',fMsg:'संदेश (वैकल्पिक)',send:'WhatsApp पर भेजें',doneTxt:'आपका संदेश तैयार है। अगर WhatsApp नहीं खुला, तो यहां टैप करें:',openWa:'WhatsApp खोलें',
+svcHead:'सर्विस जो आपको चलाती रहे',svcIntro:'इनमें से कोई भी सर्विस एक मिनट में बुक करें। हमारी वर्कशॉप टीम WhatsApp पर आपका स्लॉट पक्का करेगी।',
+svcT:'सर्विस बुक करें',svcP:'सर्विस का प्रकार और तारीख चुनें — हम WhatsApp पर पुष्टि करेंगे।',fReg:'रजिस्ट्रेशन नंबर',fSvcType:'सर्विस का प्रकार',fKm:'ओडोमीटर (किमी, वैकल्पिक)',fIssue:'कोई समस्या जो हमें पता होनी चाहिए?',
+svc:{free:'फ्री सर्विस',paid:'पेड / नियमित सर्विस',oil:'इंजन ऑयल बदलना',repair:'सामान्य रिपेयर',accident:'दुर्घटना रिपेयर',tyre:'टायर / ब्रेक का काम',check:'सामान्य जांच'},
+svcD:{free:'आपकी तय फ्री सर्विस, समय पर।',paid:'इंजन को स्वस्थ रखने के लिए नियमित सर्विस।',oil:'इंतज़ार करते-करते ऑयल चेंज।',repair:'आवाज़, स्टार्टिंग की दिक्कत, इलेक्ट्रिकल।',accident:'गिरने के बाद बॉडी और फ्रेम रिपेयर।',tyre:'टायर, ट्यूब, ब्रेक पैड और शू।'},
+errName:'कृपया अपना नाम लिखें।',errPhone:'कृपया 10 अंकों का मोबाइल नंबर दें।',errDate:'कृपया एक तारीख चुनें।',
+emiT:'अपनी EMI प्लान करें',emiP:'मॉडल चुनें, डाउन पेमेंट तय करें और मासिक EMI देखें। इस महीने के ऑफर और एक्सचेंज बोनस के बारे में पूछें।',ePrice:'गाड़ी की कीमत (₹)',eDown:'डाउन पेमेंट',eRate:'ब्याज दर (सालाना)',eTen:'अवधि',months:'महीने',eMonthly:'मासिक EMI',eLoan:'लोन राशि',eInt:'कुल ब्याज',eTotal:'कुल भुगतान',eAskBtn:'WhatsApp पर ऑफर पूछें',eNote:'केवल अनुमान। असली ब्याज दर, प्रोसेसिंग फीस और मंज़ूरी फाइनेंस कंपनी पर निर्भर है।',
+conT:'भद्रक में हमसे मिलें',addr:'पता',dir:'रास्ता देखें',callT:'कॉल या WhatsApp',callBtn:'अभी कॉल करें',hrsT:'खुलने का समय',hrsSub:'सेल्स और सर्विस डेस्क',foot:'संजीब हीरो, भद्रक · अधिकृत हीरो मोटोकॉर्प सेल्स और सर्विस',
+home:'होम',models:'मॉडल',engine:'इंजन',body:'प्रकार',gearbox:'गियरबॉक्स',segment:'श्रेणी',mPriceNote:'अनुमानित शुरुआती एक्स-शोरूम कीमत। भद्रक में ऑन-रोड कीमत के लिए हमसे पूछें।',
+mRide:'टेस्ट राइड बुक करें',mPrice:'ऑन-रोड कीमत जानें',mCall:'शोरूम को कॉल करें',mEmi:'EMI शुरू',perMonth:'/महीना*',mEmiNote:'*36 महीने, 20% डाउन, 9.5% सालाना — केवल अनुमान।',others:'और मॉडल',soon:'शोरूम की असली फोटो जल्द आ रही हैं।',soonShort:'फोटो जल्द आ रही है',askPhotos:'WhatsApp पर फोटो मांगें →',
+fMileage:'माइलेज',fPowerL:'पावर',specsT:'स्पेसिफिकेशन',coloursT:'रंग विकल्प',sEngine:'इंजन',sPower:'अधिकतम पावर',sTorque:'अधिकतम टॉर्क',sGear:'गियरबॉक्स',sMileage:'माइलेज',sTank:'फ्यूल टैंक',sWeight:'वज़न',claimed:'(कंपनी का दावा)',specNote:'कंपनी द्वारा बताए गए आंकड़े; वेरिएंट के अनुसार थोड़ा अलग हो सकते हैं। रंग वेरिएंट और स्टॉक पर निर्भर हैं।',official:'पूरी जानकारी heromotocorp.com पर ↗',bikeT:'मोटरसाइकिल',scootT:'स्कूटर'}};
 const W={ride:'Test ride request',price:'On-road price enquiry',emi:'Finance / EMI enquiry',exch:'Exchange enquiry'};
 let L='en';
 const $=id=>document.getElementById(id), t=k=>T[L][k]??T.en[k];
@@ -62,8 +78,8 @@ function media(m,i,eager){
 
 /* ---------- language ---------- */
 function applyLang(l,fire){
-  const changed=l!==L;L=l;document.documentElement.lang=l;document.body.classList.toggle('or',l==='or');
-  $('lEn')?.setAttribute('aria-pressed',l==='en');$('lOr')?.setAttribute('aria-pressed',l==='or');
+  const changed=l!==L;L=l;document.documentElement.lang=l;document.body.classList.toggle('or',l==='or');document.body.classList.toggle('hi',l==='hi');
+  $('lEn')?.setAttribute('aria-pressed',l==='en');$('lOr')?.setAttribute('aria-pressed',l==='or');$('lHi')?.setAttribute('aria-pressed',l==='hi');
   document.querySelectorAll('[data-i]').forEach(e=>{const v=t(e.dataset.i);if(typeof v==='string')e.textContent=v});
   try{localStorage.setItem('sh-lang',l)}catch(e){}
   if(fire!==false&&changed)document.dispatchEvent(new Event('langchange'));
@@ -73,7 +89,7 @@ function applyLang(l,fire){
 function common(){
   const top=$('top');
   addEventListener('scroll',()=>top&&top.classList.toggle('solid',scrollY>40),{passive:true});
-  $('lEn')&&($('lEn').onclick=()=>applyLang('en'));$('lOr')&&($('lOr').onclick=()=>applyLang('or'));
+  $('lEn')&&($('lEn').onclick=()=>applyLang('en'));$('lOr')&&($('lOr').onclick=()=>applyLang('or'));$('lHi')&&($('lHi').onclick=()=>applyLang('hi'));
   document.querySelectorAll('[data-wa]').forEach(a=>a.href=wa(a.dataset.wa||`Hi ${S.name}, I have a question.`));
   document.querySelectorAll('[data-tel]').forEach(a=>a.href='tel:+'+S.phone);
   document.querySelectorAll('[data-phone]').forEach(e=>e.textContent=S.phoneDisplay);
@@ -206,7 +222,7 @@ function model(){
 }
 
 /* ---------- boot ---------- */
-{let saved='en';try{saved=localStorage.getItem('sh-lang')||'en'}catch(e){}L=saved;}
+{let saved='en';try{saved=localStorage.getItem('sh-lang')||'en'}catch(e){}L=['en','or','hi'].includes(saved)?saved:'en';}
 applyLang(L,false);
 common();
 if(document.body.dataset.page==='home')home();
