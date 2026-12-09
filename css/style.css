@@ -309,3 +309,12 @@ body.or .na h1,body.hi .na h1{text-transform:none;line-height:1.2}body.hi .na h1
 
 .na .word{font-size:min(7.3vw,170px)}
 @media(max-width:900px){.na .word{font-size:20vw}}
+
+/* spotlight banner v2: name locked to the right half; bike blended into the floor */
+.na .word{position:absolute;right:2%;left:auto;top:clamp(74px,9.5vh,100px);width:51%;height:auto;font:inherit;-webkit-text-stroke:0;color:inherit;overflow:visible;pointer-events:none}
+.na .word text{font:900 140px Archivo,sans-serif;font-stretch:125%;fill:none;stroke:rgba(255,255,255,.16);stroke-width:1.4}
+.na .r{isolation:isolate}
+.na .bike{position:relative;z-index:2;filter:drop-shadow(0 0 40px rgba(255,40,40,.10)) contrast(1.05) brightness(.98)}
+.na .refl{position:absolute;z-index:1;left:0;right:0;top:calc(100% - 6px);width:100%;height:auto;transform:scaleY(-1);transform-origin:top;opacity:.16;filter:blur(1.5px) brightness(.8);-webkit-mask-image:linear-gradient(to bottom,#000 0%,transparent 38%);mask-image:linear-gradient(to bottom,#000 0%,transparent 38%);pointer-events:none}
+.na .contact{position:absolute;z-index:1;left:8%;right:8%;bottom:1%;height:7%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.85),rgba(0,0,0,.35) 60%,transparent);filter:blur(4px)}
+@media(max-width:900px){.na .word{width:92%;right:4%;top:auto;bottom:38%}}

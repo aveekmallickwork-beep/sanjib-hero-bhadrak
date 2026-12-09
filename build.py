@@ -62,7 +62,7 @@ def home():
 {nav('', True)}
 <main id="main">
 <section class="na" id="home">
-  <div class="beam" aria-hidden="true"></div><div class="floor" aria-hidden="true"></div><div class="word" aria-hidden="true">Glamour X</div>
+  <div class="beam" aria-hidden="true"></div><div class="floor" aria-hidden="true"></div><svg class="word" viewBox="0 0 1000 150" preserveAspectRatio="xMaxYMin meet" aria-hidden="true"><text x="996" y="132" text-anchor="end" textLength="988" lengthAdjust="spacingAndGlyphs">GLAMOUR X</text></svg>
   <div class="l">
     <span class="kick" data-i="kick">Authorised Hero showroom · Bhadrak</span>
     <h1><span data-i="aH1">Step into the</span> <em data-i="aEm">spotlight</em></h1>
@@ -70,7 +70,7 @@ def home():
     <div class="cta"><a class="pill p-red" href="?model=glamour-x-125#ride" data-i="mRide">Book a test ride</a><a class="pill p-line" href="#models" data-i="hExplore">Explore models</a></div>
     <div class="stats"><div class="stat"><small data-i="s2">Open</small><b>10 AM – 8 PM</b></div><a class="stat" data-wa="" target="_blank" rel="noopener"><small data-i="s3">Book on</small><b>WhatsApp</b></a><a class="stat" data-tel><small data-i="s4">Call us</small><b data-phone>092899 22608</b></a></div>
   </div>
-  <a class="r" href="models/glamour-x-125.html" aria-label="Glamour X 125"><img class="bike" src="images/models/glamour-x-125/side.webp" alt="Hero Glamour X 125" fetchpriority="high"></a>
+  <a class="r" href="models/glamour-x-125.html" aria-label="Glamour X 125"><span class="contact" aria-hidden="true"></span><img class="bike" src="images/hero/glamour-x-125-hd.webp" alt="Hero Glamour X 125" fetchpriority="high"><img class="refl" src="images/hero/glamour-x-125-hd.webp" alt="" aria-hidden="true"></a>
   <div class="price"><small data-i="priceLbl">Glamour X 125 · from</small><b id="naPrice">₹89,562*</b></div>
 </section>
 
