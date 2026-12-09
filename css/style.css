@@ -276,3 +276,10 @@ body.hi .pill,body.hi .tabs button,body.hi input,body.hi select,body.hi textarea
 .lu.s1,.lu.s5{--h:min(13vw,22vh,190px)}.lu.s2,.lu.s4{--h:min(14.5vw,25vh,212px)}.lu.s3{--h:min(17.5vw,30vh,256px)}
 @media(max-width:900px){.lp{padding-top:140px;height:auto;max-height:none}}
 @media(max-width:600px){.lu.s2,.lu.s4{--h:118px}.lu.s3{--h:150px}.lp .runway{height:190px}}
+
+/* line-up: no overlap — each vehicle gets its own slot */
+.lp .lineup{gap:clamp(6px,1.2vw,22px);padding:0 2%;align-items:flex-end}
+.lu{margin:0!important;flex:1 1 0;max-width:19%;display:flex;justify-content:center;align-items:flex-end}
+.lu.s3{flex-grow:1.25;max-width:23%}
+.lu img{width:100%;height:auto;max-height:var(--h);object-fit:contain}
+@media(max-width:600px){.lu{max-width:30%}.lu.s3{max-width:36%}.lp .lineup{gap:4px}}
