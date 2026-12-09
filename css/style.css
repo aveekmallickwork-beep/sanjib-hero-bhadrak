@@ -306,3 +306,6 @@ body.or .na h1,body.hi .na h1{text-transform:none;line-height:1.2}body.hi .na h1
 @media (prefers-reduced-motion:reduce){.na .bike,.na .beam,.na .floor{animation:none}}
 
 @media(max-width:900px){.na h1{font-size:clamp(34px,9vw,52px)}}
+
+.na .word{font-size:min(7.3vw,170px)}
+@media(max-width:900px){.na .word{font-size:20vw}}
