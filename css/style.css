@@ -228,3 +228,7 @@ footer{background:#000;color:#aaa;border-top:4px solid var(--red)}footer a{color
 .slide.empty .tilecard b{font-size:inherit}
 
 .bikeimg{opacity:0;transition:opacity .45s ease,transform .4s ease}.bikeimg.ok{opacity:1}
+
+/* per-model stage colour (falls back to Hero red) */
+.mcard .ph,.slides,.thumbs button{--tint:#e00612;background:linear-gradient(180deg,#e00612 0%,#ef3b42 28%,#f8b8ba 58%,#fff 88%);background:linear-gradient(180deg,var(--tint) 0%,color-mix(in srgb,var(--tint) 72%,#fff) 30%,color-mix(in srgb,var(--tint) 28%,#fff) 60%,#fff 90%)}
+.ph[style*="--tint"],.slides[style*="--tint"],.thumbs[style*="--tint"] button{--tint:inherit}

@@ -86,7 +86,7 @@ function common(){
 
 /* ---------- model cards rail ---------- */
 function cardHTML(m,idx){
-  return `<a class="mcard glass" href="${ROOT}models/${m.slug}.html"><div class="ph">${media(m,0,idx<4)}</div><div class="bd"><span class="seg">${esc(m.seg)}</span><h3>${esc(m.name)}</h3>
+  return `<a class="mcard glass" href="${ROOT}models/${m.slug}.html"><div class="ph"${m.tint?` style="--tint:${m.tint}"`:''}>${media(m,0,idx<4)}</div><div class="bd"><span class="seg">${esc(m.seg)}</span><h3>${esc(m.name)}</h3>
   <div class="price">${m.price?inr(m.price):esc(t('ask'))}${m.price?`<small>${esc(t('from'))}</small>`:''}</div>
   <div class="spec"><span><b>${esc(eng(m))}</b></span><span><b>${esc(isEv(m)?m.specs.mileage.replace(/ IDC range.*/,''):m.specs.mileage)}</b></span><span>${esc(m.type==='bike'?t('manual'):isEv(m)?t('electric'):t('auto'))}</span></div><span class="dots sm">${m.colours.map(c=>`<i style="background:${c[1]}" title="${esc(c[0])}"></i>`).join('')}</span><span class="more">${esc(t('view'))}</span></div></a>`;
 }
@@ -175,6 +175,7 @@ function home(){
 function model(){
   const m=M.find(x=>x.slug===document.body.dataset.model);if(!m)return;
   const n=Math.max(m.photos.length,1), slides=$('slides'), thumbs=$('thumbs');
+  if(m.tint){slides.style.setProperty('--tint',m.tint);thumbs.style.setProperty('--tint',m.tint)}
   const build=()=>{
     slides.innerHTML=Array.from({length:n},(_,i)=>{const p=photoOf(m,i);return `<figure class="slide${p?'':' empty'}" id="s${i}">${media(m,i,i===0)}${p?`<figcaption>${[p.caption?esc(p.caption):'',credit(p)].filter(Boolean).join(' · ')}</figcaption>`:`<figcaption class="soon">${esc(t('soon'))} <a data-wa-photo target="_blank" rel="noopener">${esc(t('askPhotos'))}</a></figcaption>`}</figure>`}).join('');
     thumbs.innerHTML=n>1?Array.from({length:n},(_,i)=>`<button aria-label="Photo ${i+1}" data-k="${i}">${media(m,i)}</button>`).join(''):'';

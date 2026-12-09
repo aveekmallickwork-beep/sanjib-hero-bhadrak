@@ -24,7 +24,8 @@ const BYSA = 'CC BY-SA 4.0';
 const C = (file, by, caption) => ({ src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/' + file + '/1280px-' + file.split('/').pop(), by, license: BYSA,
   page: 'https://commons.wikimedia.org/wiki/File:' + file.split('/').pop(), caption });
 
-/* Models. price: indicative starting ex-showroom (0 = "Call for price").
+/* tint: background colour of the model's photo stage (defaults to Hero red).
+   Models. price: indicative starting ex-showroom (0 = "Call for price").
    specs are manufacturer-claimed figures; they vary slightly by variant. */
 window.MODELS = [
   {slug:'hf-deluxe', name:'HF Deluxe', type:'bike', seg:'Commuter', cc:97.2, price:59998,
@@ -55,22 +56,22 @@ window.MODELS = [
    colours:[['Arctic White','#efefec'],['Phantom Black','#141414'],['Enigma Black','#26262a']], photos:[{src:'side.webp',caption:'Hero Mavrick 440'}]},
   {slug:'pleasure-plus', name:'Pleasure+', type:'scooter', seg:'Scooter', cc:110.9, price:69766,
    specs:{power:'8 bhp @ 7000 rpm', torque:'8.7 Nm @ 5500 rpm', gearbox:'CVT automatic', mileage:'50 kmpl', tank:'4.8 L', weight:'104 kg', engine:'Air-cooled, single cylinder'},
-   colours:[['Sport Red','#d0262a'],['Polestar Blue','#2a63c9'],['Pearl Silver White','#e6e7e8']], photos:[]},
+   colours:[['Sport Red','#d0262a'],['Polestar Blue','#2a63c9'],['Pearl Silver White','#e6e7e8']], tint:'#6e4a3a', photos:[{src:'side.webp',caption:'Hero Pleasure+'}]},
   {slug:'destini-110', name:'Destini 110', type:'scooter', seg:'Family scooter', cc:110.9, price:73900,
    specs:{power:'8.04 bhp @ 7250 rpm', torque:'8.7 Nm @ 5750 rpm', gearbox:'CVT automatic', mileage:'56.2 kmpl', tank:'5.3 L', weight:'114 kg', engine:'Air-cooled, single cylinder; metal body, 12-inch wheels'},
-   colours:[['Nexus Blue','#1d3f8f'],['Eternal White','#efefec'],['Matt Steel Grey','#7a7d80'],['Groovy Red','#c8141c'],['Aqua Grey','#7d9196']], photos:[]},
+   colours:[['Nexus Blue','#1d3f8f'],['Eternal White','#efefec'],['Matt Steel Grey','#7a7d80'],['Groovy Red','#c8141c'],['Aqua Grey','#7d9196']], tint:'#7fa898', photos:[{src:'side.webp',caption:'Hero Destini 110'}]},
   {slug:'xoom-110', name:'Xoom 110', type:'scooter', seg:'Sporty scooter', cc:110.9, price:74321,
    specs:{power:'8.05 bhp @ 7250 rpm', torque:'8.7 Nm @ 5750 rpm', gearbox:'CVT automatic', mileage:'53.4 kmpl', tank:'5.2 L', weight:'108 kg', engine:'Air-cooled, single cylinder; LED projector headlamp'},
-   colours:[['Polestar Blue','#2a63c9'],['Sports Red','#d0262a'],['Black','#141414'],['Matte Abrax Orange','#e0702a']], photos:[]},
+   colours:[['Polestar Blue','#2a63c9'],['Sports Red','#d0262a'],['Black','#141414'],['Matte Abrax Orange','#e0702a']], tint:'#858c96', photos:[{src:'side.webp',caption:'Hero Xoom 110'}]},
   {slug:'destini-125', name:'Destini 125', type:'scooter', seg:'Family scooter', cc:124.6, price:79388,
    specs:{power:'9 bhp @ 7000 rpm', torque:'10.4 Nm @ 5500 rpm', gearbox:'CVT automatic', mileage:'59 kmpl', tank:'5 L', weight:'114 kg', engine:'Air-cooled, single cylinder, i3S idle stop-start'},
-   colours:[['Groovy Red','#c8141c'],['Eternal White','#efefec'],['Regal Black','#141414'],['Mystique Magenta','#8a2a62'],['Cosmic Blue','#22408c'],['Gun Metal Grey','#4b4f55']], photos:[]},
+   colours:[['Groovy Red','#c8141c'],['Eternal White','#efefec'],['Regal Black','#141414'],['Mystique Magenta','#8a2a62'],['Cosmic Blue','#22408c'],['Gun Metal Grey','#4b4f55']], tint:'#2b4f8a', photos:[{src:'side.webp',caption:'Hero Destini 125'}]},
   {slug:'xoom-125', name:'Xoom 125', type:'scooter', seg:'Sporty scooter', cc:124.6, price:83394,
    specs:{power:'9.8 bhp @ 7250 rpm', torque:'10.4 Nm @ 6000 rpm', gearbox:'CVT automatic', mileage:'52.8 kmpl', tank:'5 L', weight:'120 kg', engine:'Air-cooled, single cylinder, fuel injection'},
-   colours:[['Matte Neon Lime','#a6c83a'],['Metallic Turbo Blue','#1f5fd1'],['Matt Storm Grey','#5d6166'],['Inferno Red','#c8141c']], photos:[]},
+   colours:[['Matte Neon Lime','#a6c83a'],['Metallic Turbo Blue','#1f5fd1'],['Matt Storm Grey','#5d6166'],['Inferno Red','#c8141c']], tint:'#f0b400', photos:[{src:'side.webp',caption:'Hero Xoom 125'}]},
   {slug:'xoom-160', name:'Xoom 160', type:'scooter', seg:'Maxi scooter', cc:156, price:149000,
    specs:{power:'14.6 bhp @ 8000 rpm', torque:'14 Nm @ 6250 rpm', gearbox:'CVT automatic', mileage:'40 kmpl', tank:'7 L', weight:'142 kg', engine:'Liquid-cooled, 4-valve SOHC; single-channel ABS, 14-inch wheels'},
-   colours:[['Matte Rainforest Green','#4f5f45'],['Canyon Red','#a8322a'],['Summit White','#efefec'],['Matte Volcanic Grey','#55575a']], photos:[]},
+   colours:[['Matte Rainforest Green','#4f5f45'],['Canyon Red','#a8322a'],['Summit White','#efefec'],['Matte Volcanic Grey','#55575a']], tint:'#5f6b45', photos:[{src:'side.webp',caption:'Hero Xoom 160'}]},
   // VIDA electric (Hero MotoCorp). Prices vary with subsidy and battery plan; confirm at the showroom.
   {slug:'vida-vx2-go', name:'VIDA VX2 Go', type:'ev', seg:'Electric scooter', cc:0, price:99490,
    specs:{power:'6 kW peak motor', torque:'—', gearbox:'Automatic (single speed)', mileage:'93–146 km IDC range', tank:'2.2 or 3.4 kWh removable battery', weight:'Ask showroom', engine:'Removable battery; top speed 70 km/h', battery:'2.2 / 3.4 kWh', top:'70 km/h'},
