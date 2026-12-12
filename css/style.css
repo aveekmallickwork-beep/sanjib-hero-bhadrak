@@ -344,3 +344,16 @@ body.or .na h1,body.hi .na h1{text-transform:none;line-height:1.2}body.hi .na h1
 .na .feats span{font:700 12.5px Manrope,"Noto Sans Oriya","Noto Sans Devanagari",sans-serif;color:#fff;background:#1a1a1a;border:1px solid #2c2c2c;border-radius:999px;padding:6px 11px;display:inline-flex;align-items:center;gap:6px}
 .na .feats span::before{content:"";width:7px;height:7px;border-radius:50%;background:#ff0000;box-shadow:0 0 8px #ff0000}
 .na .price{position:relative;right:auto;bottom:auto;margin-top:6px}}
+/* versions & prices table */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.vert{margin-bottom:6px}
+.vert thead th{font-size:.74rem;text-transform:uppercase;letter-spacing:.09em;color:#6b6b6b;font-weight:700;width:auto;background:#f6f6f6;padding-top:12px;padding-bottom:12px}
+.vert tbody th{color:#111;font-weight:600;width:auto}
+.vert td{white-space:nowrap;font-weight:800;font-variant-numeric:tabular-nums}
+.vert td:last-child,.vert thead th:last-child{text-align:right}
+.vert tbody tr:hover{background:#fafafa}
+.venq{color:#e00000;font-weight:700;text-decoration:none;white-space:nowrap}.venq:hover{text-decoration:underline}
+@media (max-width:560px){.vert th,.vert td{padding:12px 10px}.vert tbody th{font-size:.92rem}.venq{font-size:.88rem}}
+.vert thead th{white-space:nowrap}
+.slide figcaption.soon{color:#fff;line-height:1.4;padding:8px 14px;border-radius:14px;width:max-content}
+@media (max-width:600px){.slide figcaption.soon .st{display:none}.slide figcaption.soon{bottom:10px;font-size:12px;padding:6px 12px}}

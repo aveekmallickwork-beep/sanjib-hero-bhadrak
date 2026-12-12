@@ -6,7 +6,7 @@ const T={en:{f1:'LED headlamp',f2:'Cruise control*',f3:'Colour LCD + Bluetooth',
 hl:'Ride home a Hero you can trust',hlp:'New bikes and scooters, test rides, easy EMI and genuine service — at Baral Pokhari, Charampa.',hExplore:'Explore models',hr:'Sales & Service',hrp:"Bhadrak's authorised Hero showroom. Choose it, test ride it, finance it and keep it running — with one team you know.",
 s2:'Open',s3:'Book on',s4:'Call us',hcT:'Your partner in every ride',hcP:'Free and paid services, oil change and repairs. Book your slot in under a minute.',
 catT:'Explore the range',catP:'Swipe through the line-up. Open any model for its gallery, price and a test ride.',tabBikes:'Motorcycles',tabScoot:'Scooters',tabEv:'VIDA Electric',electric:'Electric',sBattery:'Battery',sRange:'Range',sTop:'Top speed',sMotor:'Motor',sNotes:'Notes',askColours:'Ask us on WhatsApp for the colours in stock.',
-from:'Starting ex-showroom',ask:'Call for price',view:'View model →',manual:'Manual',auto:'Automatic',priceNote:"Prices are indicative ex-showroom starting prices. For today's on-road price in Bhadrak, colours and stock, call or WhatsApp us.",
+from:'Starting ex-showroom',ask:'Call for price',view:'View model →',manual:'Manual',auto:'Automatic',priceNote:"Starting ex-showroom prices at Sanjib Hero, Bhadrak. Open any model to see all its versions and prices. For the on-road price, colours and stock, call or WhatsApp us.",
 rideT:'Book a test ride',rideP:'Your details go straight to our sales team on WhatsApp.',fName:'Your name',fPhone:'Phone number',fModel:'Model',optRide:'Test ride',optPrice:'On-road price',optEmi:'Finance / EMI',optExch:'Exchange old bike',fDate:'Preferred date',fMsg:'Message (optional)',send:'Send on WhatsApp',doneTxt:"Your message is ready. If WhatsApp didn't open, tap here:",openWa:'Open WhatsApp',
 svcHead:'Service that keeps you riding',svcIntro:'Book any of these in a minute. Our workshop team confirms your slot on WhatsApp.',
 svcT:'Book a service',svcP:'Pick a service type and date — we will confirm on WhatsApp.',fReg:'Registration number',fSvcType:'Service type',fKm:'Odometer (km, optional)',fIssue:'Any problem we should know about?',
@@ -15,13 +15,13 @@ svcD:{free:'Your scheduled free services, on time.',paid:'Periodic service to ke
 errName:'Please enter your name.',errPhone:'Please enter a 10-digit mobile number.',errDate:'Please choose a date.',
 emiT:'Plan your EMI',emiP:"Pick a model, set your down payment and see your monthly EMI. Ask us about this month's offers and exchange bonus.",ePrice:'Bike price (₹)',eDown:'Down payment',eRate:'Interest rate (yearly)',eTen:'Tenure',months:'months',eMonthly:'Monthly EMI',eLoan:'Loan amount',eInt:'Total interest',eTotal:'Total payable',eAskBtn:'Ask about offers on WhatsApp',eNote:'Estimate only. Actual rate, processing fee and approval depend on the finance partner.',
 conT:'Visit us in Bhadrak',addr:'Address',dir:'Get directions',callT:'Call or WhatsApp',callBtn:'Call now',hrsT:'Opening hours',hrsSub:'Sales and service desk',foot:'Sanjib Hero, Bhadrak · Authorised Hero MotoCorp sales & service',
-home:'Home',models:'Models',engine:'Engine',body:'Type',gearbox:'Gearbox',segment:'Segment',mPriceNote:'Indicative ex-showroom starting price. Ask us for the on-road price in Bhadrak.',
+home:'Home',models:'Models',engine:'Engine',body:'Type',gearbox:'Gearbox',segment:'Segment',mPriceNote:'Starting ex-showroom price at our showroom. See every version and its price below.',verT:'Versions & prices',verCol:'Version',exCol:'Ex-showroom',enq:'Enquire',nVer:'versions',verNote:'Ex-showroom prices at Sanjib Hero, Bhadrak. On-road price adds RTO and insurance — ask us for the final figure.',
 mRide:'Book a test ride',mPrice:'Get on-road price',mCall:'Call showroom',mEmi:'EMI from',perMonth:'/month*',mEmiNote:'*36 months, 20% down, 9.5% yearly — estimate only.',others:'More models',soon:'Real showroom photos coming soon.',soonShort:'Photo coming soon',askPhotos:'Ask us for photos on WhatsApp →',fMileage:'Mileage',fPowerL:'Power',specsT:'Specifications',coloursT:'Colour options',sEngine:'Engine',sPower:'Max power',sTorque:'Max torque',sGear:'Gearbox',sMileage:'Mileage',sTank:'Fuel tank',sWeight:'Kerb weight',claimed:'(claimed)',specNote:'Manufacturer-claimed figures; they can differ slightly by variant. Colours depend on variant and stock.',official:'Full specifications on heromotocorp.com ↗',bikeT:'Motorcycle',scootT:'Scooter'},
 or:{f1:'LED ହେଡଲ୍ୟାମ୍ପ',f2:'କ୍ରୁଜ୍ କଣ୍ଟ୍ରୋଲ୍*',f3:'କଲର LCD + ବ୍ଲୁଟୁଥ୍',f4:'୩ଟି ରାଇଡ୍ ମୋଡ୍',fnote:'*କ୍ରୁଜ୍ କଣ୍ଟ୍ରୋଲ୍ ଡିସ୍କ ଭାରିଆଣ୍ଟରେ',aH1:'ଲାଇମଲାଇଟ୍‌କୁ',aEm:'ଆସନ୍ତୁ',aP:'ନୂଆ Glamour X 125 ଆସିଗଲା — କ୍ରୁଜ୍ କଣ୍ଟ୍ରୋଲ୍ ଓ ରାଇଡ୍ ମୋଡ୍ ସହ। ଆଜି ହିଁ ବରାଳ ପୋଖରୀ, ଚରମ୍ପାରେ ଟେଷ୍ଟ ରାଇଡ୍ କରନ୍ତୁ।',priceLbl:'Glamour X 125 · ଆରମ୍ଭ',kick:'ଅନୁମୋଦିତ ହିରୋ ସୋରୁମ୍ · ଭଦ୍ରକ',lpA:'ପ୍ରତ୍ୟେକ',lpB:'ଗୋଟିଏ ସୋରୁମ୍।',lpP:'ମୋଟରସାଇକେଲ୍, ସ୍କୁଟର ଓ VIDA ଇଲେକ୍ଟ୍ରିକ୍ — ଆଜି ହିଁ ଯେକୌଣସିର ଟେଷ୍ଟ ରାଇଡ୍ ନିଅନ୍ତୁ, ସହଜ EMI ଓ ଅସଲି ସର୍ଭିସ ସହ।',navModels:'ମଡେଲ୍',navRide:'ଟେଷ୍ଟ ରାଇଡ୍',navService:'ସର୍ଭିସ',navEmi:'EMI',navContact:'ଯୋଗାଯୋଗ',navCta:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍',
 hl:'ଭରସାର ହିରୋ ନେଇ ଘରକୁ ଫେରନ୍ତୁ',hlp:'ନୂଆ ବାଇକ୍ ଓ ସ୍କୁଟର, ଟେଷ୍ଟ ରାଇଡ୍, ସହଜ EMI ଓ ଅସଲି ସର୍ଭିସ — ବରାଳ ପୋଖରୀ, ଚରମ୍ପାରେ।',hExplore:'ମଡେଲ୍ ଦେଖନ୍ତୁ',hr:'ବିକ୍ରି ଓ ସର୍ଭିସ',hrp:'ଭଦ୍ରକର ଅନୁମୋଦିତ ହିରୋ ସୋରୁମ୍। ଗାଡ଼ି ବାଛନ୍ତୁ, ଟେଷ୍ଟ ରାଇଡ୍ କରନ୍ତୁ, ଫାଇନାନ୍ସ କରନ୍ତୁ ଓ ଚଳାଉଥାନ୍ତୁ — ଏକ ପରିଚିତ ଟିମ୍ ସହ।',
 s2:'ଖୋଲା ସମୟ',s3:'ବୁକିଂ',s4:'କଲ୍ କରନ୍ତୁ',hcT:'ପ୍ରତି ଯାତ୍ରାରେ ଆପଣଙ୍କ ସାଥୀ',hcP:'ମାଗଣା ଓ ପେଡ୍ ସର୍ଭିସ, ଅଏଲ୍ ବଦଳ ଓ ମରାମତି। ଏକ ମିନିଟରେ ସ୍ଲଟ୍ ବୁକ୍ କରନ୍ତୁ।',
 catT:'ସମସ୍ତ ମଡେଲ୍ ଦେଖନ୍ତୁ',catP:'ସ୍ୱାଇପ୍ କରି ମଡେଲ୍ ଦେଖନ୍ତୁ। ଫଟୋ, ମୂଲ୍ୟ ଓ ଟେଷ୍ଟ ରାଇଡ୍ ପାଇଁ ଯେକୌଣସି ମଡେଲ୍ ଖୋଲନ୍ତୁ।',tabBikes:'ମୋଟରସାଇକେଲ୍',tabScoot:'ସ୍କୁଟର',tabEv:'VIDA ଇଲେକ୍ଟ୍ରିକ୍',electric:'ଇଲେକ୍ଟ୍ରିକ୍',sBattery:'ବ୍ୟାଟେରୀ',sRange:'ରେଞ୍ଜ',sTop:'ସର୍ବାଧିକ ଗତି',sMotor:'ମୋଟର',sNotes:'ଟିପ୍ପଣୀ',askColours:'ଷ୍ଟକ୍‌ରେ ଥିବା ରଙ୍ଗ ପାଇଁ ହ୍ୱାଟସଆପ୍‌ରେ ପଚାରନ୍ତୁ।',
-from:'ଆରମ୍ଭ ଏକ୍ସ-ସୋରୁମ୍ ମୂଲ୍ୟ',ask:'ମୂଲ୍ୟ ପାଇଁ କଲ୍ କରନ୍ତୁ',view:'ମଡେଲ୍ ଦେଖନ୍ତୁ →',manual:'ମାନୁଆଲ୍',auto:'ଅଟୋମାଟିକ୍',priceNote:'ମୂଲ୍ୟଗୁଡ଼ିକ ଆନୁମାନିକ ଏକ୍ସ-ସୋରୁମ୍ ଆରମ୍ଭ ମୂଲ୍ୟ। ଭଦ୍ରକରେ ଆଜିର ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ, ରଙ୍ଗ ଓ ଷ୍ଟକ୍ ପାଇଁ ଆମକୁ କଲ୍ ବା ହ୍ୱାଟସଆପ୍ କରନ୍ତୁ।',
+from:'ଆରମ୍ଭ ଏକ୍ସ-ସୋରୁମ୍ ମୂଲ୍ୟ',ask:'ମୂଲ୍ୟ ପାଇଁ କଲ୍ କରନ୍ତୁ',view:'ମଡେଲ୍ ଦେଖନ୍ତୁ →',manual:'ମାନୁଆଲ୍',auto:'ଅଟୋମାଟିକ୍',priceNote:'ସଞ୍ଜିବ ହିରୋ, ଭଦ୍ରକର ଆରମ୍ଭ ଏକ୍ସ-ସୋରୁମ୍ ମୂଲ୍ୟ। ସବୁ ଭାରିଆଣ୍ଟ ଓ ମୂଲ୍ୟ ପାଇଁ ଯେକୌଣସି ମଡେଲ୍ ଖୋଲନ୍ତୁ। ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ, ରଙ୍ଗ ଓ ଷ୍ଟକ୍ ପାଇଁ ଆମକୁ କଲ୍ ବା ହ୍ୱାଟସଆପ୍ କରନ୍ତୁ।',
 rideT:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍ କରନ୍ତୁ',rideP:'ଆପଣଙ୍କ ବିବରଣୀ ସିଧା ହ୍ୱାଟସଆପ୍‌ରେ ଆମ ସେଲ୍ସ ଟିମ୍ ପାଖରେ ପହଞ୍ଚିବ।',fName:'ଆପଣଙ୍କ ନାମ',fPhone:'ଫୋନ୍ ନମ୍ବର',fModel:'ମଡେଲ୍',optRide:'ଟେଷ୍ଟ ରାଇଡ୍',optPrice:'ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ',optEmi:'ଫାଇନାନ୍ସ / EMI',optExch:'ପୁରୁଣା ଗାଡ଼ି ବଦଳ',fDate:'ପସନ୍ଦର ତାରିଖ',fMsg:'ବାର୍ତ୍ତା (ଇଚ୍ଛାଧୀନ)',send:'ହ୍ୱାଟସଆପ୍‌ରେ ପଠାନ୍ତୁ',doneTxt:'ଆପଣଙ୍କ ବାର୍ତ୍ତା ପ୍ରସ୍ତୁତ। ହ୍ୱାଟସଆପ୍ ନ ଖୋଲିଲେ ଏଠାରେ ଦବାନ୍ତୁ:',openWa:'ହ୍ୱାଟସଆପ୍ ଖୋଲନ୍ତୁ',
 svcHead:'ଆପଣଙ୍କ ଗାଡ଼ି ସଦା ଚାଲୁ ରଖିବା ସର୍ଭିସ',svcIntro:'ଏଥିରୁ ଯେକୌଣସି ଏକ ମିନିଟରେ ବୁକ୍ କରନ୍ତୁ। ଆମ ୱର୍କସପ୍ ଟିମ୍ ହ୍ୱାଟସଆପ୍‌ରେ ସ୍ଲଟ୍ ନିଶ୍ଚିତ କରିବ।',
 svcT:'ସର୍ଭିସ ବୁକ୍ କରନ୍ତୁ',svcP:'ସର୍ଭିସ ପ୍ରକାର ଓ ତାରିଖ ବାଛନ୍ତୁ — ଆମେ ହ୍ୱାଟସଆପ୍‌ରେ ନିଶ୍ଚିତ କରିବୁ।',fReg:'ରେଜିଷ୍ଟ୍ରେସନ୍ ନମ୍ବର',fSvcType:'ସର୍ଭିସ ପ୍ରକାର',fKm:'ଓଡୋମିଟର (କି.ମି., ଇଚ୍ଛାଧୀନ)',fIssue:'କିଛି ସମସ୍ୟା ଅଛି କି?',
@@ -30,13 +30,13 @@ svcD:{free:'ଆପଣଙ୍କ ମାଗଣା ସର୍ଭିସ, ଠିକ୍ 
 errName:'ଦୟାକରି ଆପଣଙ୍କ ନାମ ଲେଖନ୍ତୁ।',errPhone:'ଦୟାକରି ୧୦ ଅଙ୍କର ମୋବାଇଲ୍ ନମ୍ବର ଦିଅନ୍ତୁ।',errDate:'ଦୟାକରି ଏକ ତାରିଖ ବାଛନ୍ତୁ।',
 emiT:'ଆପଣଙ୍କ EMI ଯୋଜନା',emiP:'ମଡେଲ୍ ବାଛନ୍ତୁ, ଡାଉନ୍ ପେମେଣ୍ଟ ସେଟ୍ କରନ୍ତୁ ଓ ମାସିକ EMI ଦେଖନ୍ତୁ। ଏହି ମାସର ଅଫର୍ ଓ ଏକ୍ସଚେଞ୍ଜ ବୋନସ୍ ବିଷୟରେ ପଚାରନ୍ତୁ।',ePrice:'ଗାଡ଼ି ମୂଲ୍ୟ (₹)',eDown:'ଡାଉନ୍ ପେମେଣ୍ଟ',eRate:'ସୁଧ ହାର (ବାର୍ଷିକ)',eTen:'ଅବଧି',months:'ମାସ',eMonthly:'ମାସିକ EMI',eLoan:'ଋଣ ପରିମାଣ',eInt:'ମୋଟ ସୁଧ',eTotal:'ମୋଟ ପରିଶୋଧ',eAskBtn:'ହ୍ୱାଟସଆପ୍‌ରେ ଅଫର୍ ପଚାରନ୍ତୁ',eNote:'ଏହା କେବଳ ଆକଳନ। ପ୍ରକୃତ ସୁଧ ହାର, ପ୍ରୋସେସିଂ ଫି ଓ ଅନୁମୋଦନ ଫାଇନାନ୍ସ ସଂସ୍ଥା ଉପରେ ନିର୍ଭର କରେ।',
 conT:'ଭଦ୍ରକରେ ଆମ ପାଖକୁ ଆସନ୍ତୁ',addr:'ଠିକଣା',dir:'ରାସ୍ତା ଦେଖନ୍ତୁ',callT:'କଲ୍ ବା ହ୍ୱାଟସଆପ୍',callBtn:'ବର୍ତ୍ତମାନ କଲ୍ କରନ୍ତୁ',hrsT:'ଖୋଲା ସମୟ',hrsSub:'ସେଲ୍ସ ଓ ସର୍ଭିସ ଡେସ୍କ',foot:'ସଞ୍ଜିବ ହିରୋ, ଭଦ୍ରକ · ଅନୁମୋଦିତ ହିରୋ ମୋଟୋକର୍ପ ବିକ୍ରି ଓ ସର୍ଭିସ',
-home:'ମୂଳ ପୃଷ୍ଠା',models:'ମଡେଲ୍',engine:'ଇଞ୍ଜିନ୍',body:'ପ୍ରକାର',gearbox:'ଗିଅରବକ୍ସ',segment:'ଶ୍ରେଣୀ',mPriceNote:'ଆନୁମାନିକ ଏକ୍ସ-ସୋରୁମ୍ ଆରମ୍ଭ ମୂଲ୍ୟ। ଭଦ୍ରକରେ ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ ପାଇଁ ପଚାରନ୍ତୁ।',
+home:'ମୂଳ ପୃଷ୍ଠା',models:'ମଡେଲ୍',engine:'ଇଞ୍ଜିନ୍',body:'ପ୍ରକାର',gearbox:'ଗିଅରବକ୍ସ',segment:'ଶ୍ରେଣୀ',mPriceNote:'ଆମ ସୋରୁମ୍‌ର ଆରମ୍ଭ ଏକ୍ସ-ସୋରୁମ୍ ମୂଲ୍ୟ। ତଳେ ସବୁ ଭାରିଆଣ୍ଟ ଓ ମୂଲ୍ୟ ଦେଖନ୍ତୁ।',verT:'ଭାରିଆଣ୍ଟ ଓ ମୂଲ୍ୟ',verCol:'ଭାରିଆଣ୍ଟ',exCol:'ଏକ୍ସ-ସୋରୁମ୍',enq:'ପଚାରନ୍ତୁ',nVer:'ଟି ଭାରିଆଣ୍ଟ',verNote:'ସଞ୍ଜିବ ହିରୋ, ଭଦ୍ରକର ଏକ୍ସ-ସୋରୁମ୍ ମୂଲ୍ୟ। ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟରେ RTO ଓ ଇନସୁରାନ୍ସ ଯୋଗ ହୁଏ — ଚୂଡ଼ାନ୍ତ ମୂଲ୍ୟ ପାଇଁ ଆମକୁ ପଚାରନ୍ତୁ।',
 mRide:'ଟେଷ୍ଟ ରାଇଡ୍ ବୁକ୍ କରନ୍ତୁ',mPrice:'ଅନ୍-ରୋଡ୍ ମୂଲ୍ୟ ଜାଣନ୍ତୁ',mCall:'ସୋରୁମ୍‌କୁ କଲ୍',mEmi:'EMI ଆରମ୍ଭ',perMonth:'/ମାସ*',mEmiNote:'*୩୬ ମାସ, ୨୦% ଡାଉନ୍, ୯.୫% ବାର୍ଷିକ — କେବଳ ଆକଳନ।',others:'ଅନ୍ୟ ମଡେଲ୍',soon:'ସୋରୁମ୍‌ର ପ୍ରକୃତ ଫଟୋ ଶୀଘ୍ର ଆସୁଛି।',soonShort:'ଫଟୋ ଶୀଘ୍ର ଆସୁଛି',askPhotos:'ହ୍ୱାଟସଆପ୍‌ରେ ଫଟୋ ମାଗନ୍ତୁ →',fMileage:'ମାଇଲେଜ୍',fPowerL:'ପାୱାର',specsT:'ବିଶେଷ ବିବରଣୀ',coloursT:'ରଙ୍ଗ ବିକଳ୍ପ',sEngine:'ଇଞ୍ଜିନ୍',sPower:'ସର୍ବାଧିକ ପାୱାର',sTorque:'ସର୍ବାଧିକ ଟର୍କ',sGear:'ଗିଅରବକ୍ସ',sMileage:'ମାଇଲେଜ୍',sTank:'ଇନ୍ଧନ ଟ୍ୟାଙ୍କ',sWeight:'ଓଜନ',claimed:'(ଦାବି କରାଯାଇଥିବା)',specNote:'ନିର୍ମାତାଙ୍କ ଦାବି କରାଯାଇଥିବା ତଥ୍ୟ; ଭାରିଆଣ୍ଟ ଅନୁସାରେ ସାମାନ୍ୟ ଭିନ୍ନ ହୋଇପାରେ। ରଙ୍ଗ ଭାରିଆଣ୍ଟ ଓ ଷ୍ଟକ୍ ଉପରେ ନିର୍ଭର କରେ।',official:'ସମ୍ପୂର୍ଣ୍ଣ ବିବରଣୀ heromotocorp.com ରେ ↗',bikeT:'ମୋଟରସାଇକେଲ୍',scootT:'ସ୍କୁଟର'},
 hi:{f1:'LED हेडलैंप',f2:'क्रूज़ कंट्रोल*',f3:'कलर LCD + ब्लूटूथ',f4:'3 राइड मोड',fnote:'*क्रूज़ कंट्रोल डिस्क वेरिएंट में',aH1:'स्पॉटलाइट में',aEm:'कदम रखें',aP:'नई Glamour X 125 आ गई है — क्रूज़ कंट्रोल और राइड मोड्स के साथ। आज ही बराल पोखरी, चरम्पा में टेस्ट राइड लें।',priceLbl:'Glamour X 125 · शुरुआत',kick:'अधिकृत हीरो शोरूम · भद्रक',lpA:'हर',lpB:'एक शोरूम।',lpP:'मोटरसाइकिल, स्कूटर और VIDA इलेक्ट्रिक — आज ही किसी की भी टेस्ट राइड लें, आसान EMI और असली सर्विस के साथ।',navModels:'मॉडल',navRide:'टेस्ट राइड',navService:'सर्विस',navEmi:'EMI',navContact:'संपर्क',navCta:'टेस्ट राइड बुक करें',
 hl:'भरोसेमंद हीरो के साथ घर लौटें',hlp:'नई बाइक और स्कूटर, टेस्ट राइड, आसान EMI और असली सर्विस — बराल पोखरी, चरम्पा में।',hExplore:'मॉडल देखें',hr:'सेल्स और सर्विस',hrp:'भद्रक का अधिकृत हीरो शोरूम। गाड़ी चुनें, टेस्ट राइड लें, फाइनेंस कराएं और चलाते रहें — एक भरोसेमंद टीम के साथ।',
 s2:'खुला समय',s3:'बुकिंग',s4:'कॉल करें',hcT:'हर सफ़र में आपका साथी',hcP:'फ्री और पेड सर्विस, ऑयल चेंज और रिपेयर। एक मिनट में अपना स्लॉट बुक करें।',
 catT:'पूरी रेंज देखें',catP:'स्वाइप करके मॉडल देखें। फोटो, कीमत और टेस्ट राइड के लिए कोई भी मॉडल खोलें।',tabBikes:'मोटरसाइकिल',tabScoot:'स्कूटर',tabEv:'VIDA इलेक्ट्रिक',electric:'इलेक्ट्रिक',sBattery:'बैटरी',sRange:'रेंज',sTop:'टॉप स्पीड',sMotor:'मोटर',sNotes:'नोट्स',askColours:'स्टॉक में उपलब्ध रंगों के लिए WhatsApp पर पूछें।',
-from:'शुरुआती एक्स-शोरूम कीमत',ask:'कीमत के लिए कॉल करें',view:'मॉडल देखें →',manual:'मैनुअल',auto:'ऑटोमैटिक',priceNote:'कीमतें अनुमानित शुरुआती एक्स-शोरूम कीमतें हैं। भद्रक में आज की ऑन-रोड कीमत, रंग और स्टॉक के लिए हमें कॉल या WhatsApp करें।',
+from:'शुरुआती एक्स-शोरूम कीमत',ask:'कीमत के लिए कॉल करें',view:'मॉडल देखें →',manual:'मैनुअल',auto:'ऑटोमैटिक',priceNote:'संजीब हीरो, भद्रक की शुरुआती एक्स-शोरूम कीमतें। सभी वेरिएंट और कीमतें देखने के लिए कोई भी मॉडल खोलें। ऑन-रोड कीमत, रंग और स्टॉक के लिए हमें कॉल या WhatsApp करें।',
 rideT:'टेस्ट राइड बुक करें',rideP:'आपकी जानकारी सीधे WhatsApp पर हमारी सेल्स टीम तक पहुंचेगी।',fName:'आपका नाम',fPhone:'फोन नंबर',fModel:'मॉडल',optRide:'टेस्ट राइड',optPrice:'ऑन-रोड कीमत',optEmi:'फाइनेंस / EMI',optExch:'पुरानी गाड़ी एक्सचेंज',fDate:'पसंदीदा तारीख',fMsg:'संदेश (वैकल्पिक)',send:'WhatsApp पर भेजें',doneTxt:'आपका संदेश तैयार है। अगर WhatsApp नहीं खुला, तो यहां टैप करें:',openWa:'WhatsApp खोलें',
 svcHead:'सर्विस जो आपको चलाती रहे',svcIntro:'इनमें से कोई भी सर्विस एक मिनट में बुक करें। हमारी वर्कशॉप टीम WhatsApp पर आपका स्लॉट पक्का करेगी।',
 svcT:'सर्विस बुक करें',svcP:'सर्विस का प्रकार और तारीख चुनें — हम WhatsApp पर पुष्टि करेंगे।',fReg:'रजिस्ट्रेशन नंबर',fSvcType:'सर्विस का प्रकार',fKm:'ओडोमीटर (किमी, वैकल्पिक)',fIssue:'कोई समस्या जो हमें पता होनी चाहिए?',
@@ -45,7 +45,7 @@ svcD:{free:'आपकी तय फ्री सर्विस, समय प�
 errName:'कृपया अपना नाम लिखें।',errPhone:'कृपया 10 अंकों का मोबाइल नंबर दें।',errDate:'कृपया एक तारीख चुनें।',
 emiT:'अपनी EMI प्लान करें',emiP:'मॉडल चुनें, डाउन पेमेंट तय करें और मासिक EMI देखें। इस महीने के ऑफर और एक्सचेंज बोनस के बारे में पूछें।',ePrice:'गाड़ी की कीमत (₹)',eDown:'डाउन पेमेंट',eRate:'ब्याज दर (सालाना)',eTen:'अवधि',months:'महीने',eMonthly:'मासिक EMI',eLoan:'लोन राशि',eInt:'कुल ब्याज',eTotal:'कुल भुगतान',eAskBtn:'WhatsApp पर ऑफर पूछें',eNote:'केवल अनुमान। असली ब्याज दर, प्रोसेसिंग फीस और मंज़ूरी फाइनेंस कंपनी पर निर्भर है।',
 conT:'भद्रक में हमसे मिलें',addr:'पता',dir:'रास्ता देखें',callT:'कॉल या WhatsApp',callBtn:'अभी कॉल करें',hrsT:'खुलने का समय',hrsSub:'सेल्स और सर्विस डेस्क',foot:'संजीब हीरो, भद्रक · अधिकृत हीरो मोटोकॉर्प सेल्स और सर्विस',
-home:'होम',models:'मॉडल',engine:'इंजन',body:'प्रकार',gearbox:'गियरबॉक्स',segment:'श्रेणी',mPriceNote:'अनुमानित शुरुआती एक्स-शोरूम कीमत। भद्रक में ऑन-रोड कीमत के लिए हमसे पूछें।',
+home:'होम',models:'मॉडल',engine:'इंजन',body:'प्रकार',gearbox:'गियरबॉक्स',segment:'श्रेणी',mPriceNote:'हमारे शोरूम की शुरुआती एक्स-शोरूम कीमत। नीचे हर वेरिएंट और उसकी कीमत देखें।',verT:'वेरिएंट और कीमतें',verCol:'वेरिएंट',exCol:'एक्स-शोरूम',enq:'पूछें',nVer:'वेरिएंट',verNote:'संजीब हीरो, भद्रक की एक्स-शोरूम कीमतें। ऑन-रोड कीमत में RTO और बीमा जुड़ता है — अंतिम कीमत के लिए हमसे पूछें।',
 mRide:'टेस्ट राइड बुक करें',mPrice:'ऑन-रोड कीमत जानें',mCall:'शोरूम को कॉल करें',mEmi:'EMI शुरू',perMonth:'/महीना*',mEmiNote:'*36 महीने, 20% डाउन, 9.5% सालाना — केवल अनुमान।',others:'और मॉडल',soon:'शोरूम की असली फोटो जल्द आ रही हैं।',soonShort:'फोटो जल्द आ रही है',askPhotos:'WhatsApp पर फोटो मांगें →',
 fMileage:'माइलेज',fPowerL:'पावर',specsT:'स्पेसिफिकेशन',coloursT:'रंग विकल्प',sEngine:'इंजन',sPower:'अधिकतम पावर',sTorque:'अधिकतम टॉर्क',sGear:'गियरबॉक्स',sMileage:'माइलेज',sTank:'फ्यूल टैंक',sWeight:'वज़न',claimed:'(कंपनी का दावा)',specNote:'कंपनी द्वारा बताए गए आंकड़े; वेरिएंट के अनुसार थोड़ा अलग हो सकते हैं। रंग वेरिएंट और स्टॉक पर निर्भर हैं।',official:'पूरी जानकारी heromotocorp.com पर ↗',bikeT:'मोटरसाइकिल',scootT:'स्कूटर'}};
 const W={ride:'Test ride request',price:'On-road price enquiry',emi:'Finance / EMI enquiry',exch:'Exchange enquiry'};
@@ -56,6 +56,7 @@ const inr=n=>'₹'+Math.round(n).toLocaleString('en-IN');
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const ROOT=document.body.dataset.root||'';
 const wa=text=>'https://wa.me/'+S.phone+'?text='+encodeURIComponent(text);
+const vers=m=>(m.versions||[]).slice().sort((a,b)=>a[1]-b[1]),vc=m=>(m.versions||[]).length;
 const emiCalc=(P,ratePct,n)=>{const r=ratePct/1200;return P<=0?0:(r===0?P/n:P*r*(1+r)**n/((1+r)**n-1))};
 
 /* ---------- photos ---------- */
@@ -102,7 +103,7 @@ function common(){
 
 /* ---------- model cards rail ---------- */
 function cardHTML(m,idx){
-  return `<a class="mcard glass" href="${ROOT}models/${m.slug}.html"><div class="ph"${m.tint?` style="--tint:${m.tint}"`:''}>${media(m,0,idx<4)}</div><div class="bd"><span class="seg">${esc(m.seg)}</span><h3>${esc(m.name)}</h3>
+  return `<a class="mcard glass" href="${ROOT}models/${m.slug}.html"><div class="ph"${m.tint?` style="--tint:${m.tint}"`:''}>${media(m,0,idx<4)}</div><div class="bd"><span class="seg">${esc(m.seg)}${vc(m)>1?` · ${vc(m)} ${esc(t('nVer'))}`:''}</span><h3>${esc(m.name)}</h3>
   <div class="price">${m.price?inr(m.price):esc(t('ask'))}${m.price?`<small>${esc(t('from'))}</small>`:''}</div>
   <div class="spec"><span><b>${esc(eng(m))}</b></span><span><b>${esc(isEv(m)?m.specs.mileage.replace(/ IDC range.*/,''):m.specs.mileage)}</b></span><span>${esc(m.type==='bike'?t('manual'):isEv(m)?t('electric'):t('auto'))}</span></div><span class="dots sm">${m.colours.map(c=>`<i style="background:${c[1]}" title="${esc(c[0])}"></i>`).join('')}</span><span class="more">${esc(t('view'))}</span></div></a>`;
 }
@@ -155,7 +156,7 @@ function home(){
   // selects
   const selects=()=>{
     for(const id of ['rModel','sModel']){const v=$(id).value;$(id).innerHTML=modelOptions()+(id==='sModel'?'<option>Other Hero model</option>':'');if(v)$(id).value=v}
-    const ev=$('eModel').value;$('eModel').innerHTML=M.filter(m=>m.price).map(m=>`<option value="${m.price}">${esc(m.name)}</option>`).join('');if(ev)$('eModel').value=ev;
+    const ev=$('eModel').value;$('eModel').innerHTML=M.filter(m=>m.price).map(m=>vers(m).length>1?`<optgroup label="${esc(m.name)}">${vers(m).map(v=>`<option value="${v[1]}">${esc(v[0])}</option>`).join('')}</optgroup>`:`<option value="${m.price}">${esc(vers(m)[0]?vers(m)[0][0]:m.name)}</option>`).join('');if(ev)$('eModel').value=ev;
     const sv=$('sType').value;$('sType').innerHTML=['free','paid','oil','repair','accident','tyre','check'].map(k=>`<option value="${k}">${esc(t('svc')[k])}</option>`).join('');if(sv)$('sType').value=sv;
   };
   const q=new URLSearchParams(location.search).get('model');
@@ -183,7 +184,7 @@ function home(){
 
   document.addEventListener('langchange',()=>{draw();tiles();selects();emi()});
   draw();tiles();
-  selects();$('eModel').value='77777';$('ePrice').value=77777;$('eDown').value=15000;$('eRate').value=9.5;$('eTen').value=36;
+  selects();{const sp=M.find(x=>x.slug==='splendor-plus');$('eModel').value=String(sp.price);$('ePrice').value=sp.price}$('eDown').value=15000;$('eRate').value=9.5;$('eTen').value=36;
   emi();
   if(q){const m=M.find(x=>x.slug===q);if(m){selects();$('rModel').value=m.name}}
 }
@@ -194,7 +195,7 @@ function model(){
   const n=Math.max(m.photos.length,1), slides=$('slides'), thumbs=$('thumbs');
   if(m.tint){slides.style.setProperty('--tint',m.tint);thumbs.style.setProperty('--tint',m.tint)}
   const build=()=>{
-    slides.innerHTML=Array.from({length:n},(_,i)=>{const p=photoOf(m,i);return `<figure class="slide${p?'':' empty'}" id="s${i}">${media(m,i,i===0)}${p?`<figcaption>${[p.caption?esc(p.caption):'',credit(p)].filter(Boolean).join(' · ')}</figcaption>`:`<figcaption class="soon">${esc(t('soon'))} <a data-wa-photo target="_blank" rel="noopener">${esc(t('askPhotos'))}</a></figcaption>`}</figure>`}).join('');
+    slides.innerHTML=Array.from({length:n},(_,i)=>{const p=photoOf(m,i);return `<figure class="slide${p?'':' empty'}" id="s${i}">${media(m,i,i===0)}${p?`<figcaption>${[p.caption?esc(p.caption):'',credit(p)].filter(Boolean).join(' · ')}</figcaption>`:`<figcaption class="soon"><span class="st">${esc(t('soon'))}</span> <a data-wa-photo target="_blank" rel="noopener">${esc(t('askPhotos'))}</a></figcaption>`}</figure>`}).join('');
     thumbs.innerHTML=n>1?Array.from({length:n},(_,i)=>`<button aria-label="Photo ${i+1}" data-k="${i}">${media(m,i)}</button>`).join(''):'';
     slides.querySelectorAll('[data-wa-photo]').forEach(a=>a.href=wa(`Hi ${S.name}, please send me real photos of the ${m.name} in all colours.`));
     $('gPrev').hidden=$('gNext').hidden=$('count').hidden=n<2;
@@ -212,6 +213,8 @@ function model(){
     const rows=isEv(m)?[['sBattery',s.tank],['sRange',s.mileage+' '+t('claimed')],['sTop',s.top],['sMotor',s.power],['sTorque',s.torque],['sNotes',s.engine],['segment',m.seg]]:[['sEngine',`${m.cc} cc · ${s.engine}`],['sPower',s.power],['sTorque',s.torque],['sGear',s.gearbox],['sMileage',s.mileage+' '+t('claimed')],['sTank',s.tank],['sWeight',s.weight],['segment',m.seg]];
     $('specT').innerHTML=rows.map(r=>`<tr><th scope="row">${esc(t(r[0]))}</th><td>${esc(r[1])}</td></tr>`).join('');
     $('cols').innerHTML=m.colours.length?m.colours.map(c=>`<li><i style="background:${c[1]}"></i>${esc(c[0])}</li>`).join(''):`<li>${esc(t('askColours'))}</li>`;
+    const vs=vers(m);$('verWrap').hidden=!vs.length;
+    $('verB').innerHTML=vs.map(v=>`<tr><th scope="row">${esc(v[0])}</th><td>${inr(v[1])}</td><td><a class="venq" target="_blank" rel="noopener" href="${wa(`*Price enquiry* – ${S.name} ${S.city}\nVersion: ${v[0]}\nEx-showroom: ${inr(v[1])}\nPlease share the on-road price and colours in stock.`)}">${esc(t('enq'))} →</a></td></tr>`).join('');
     if(m.price){$('emiBox').hidden=false;$('mEmiV').textContent=inr(emiCalc(m.price*.8,9.5,36))}
     $('aRide').href=wa(`*Test ride request* – ${S.name} ${S.city}\nModel: ${m.name}\nPlease share a convenient time.`);
     $('aPrice').href=wa(`*On-road price enquiry* – ${S.name} ${S.city}\nModel: ${m.name}\nPlease share the on-road price in Bhadrak and available colours.`);

@@ -8,7 +8,7 @@ data = (ROOT/'js/data.js').read_text(encoding='utf-8')
 models = []
 for m in re.finditer(r"\{slug:'([^']+)',\s*name:'([^']+)',\s*type:'(\w+)',\s*seg:'([^']+)',\s*cc:([\d.]+),\s*price:(\d+)", data):
     models.append(dict(slug=m[1], name=m[2], type=m[3], seg=m[4], cc=m[5], price=int(m[6])))
-assert len(models) == 18, len(models)
+assert len(models) == 21, len(models)
 E = html.escape
 
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Manrope:wght@400;600;700&family=Noto+Sans+Oriya:wght@400;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">'
@@ -87,7 +87,7 @@ def home():
     <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div class="tabs" role="tablist" aria-label="Category"><button role="tab" id="tB" aria-selected="true" data-i="tabBikes">Motorcycles</button><button role="tab" id="tS" aria-selected="false" data-i="tabScoot">Scooters</button><button role="tab" id="tE" aria-selected="false" data-i="tabEv">VIDA Electric</button></div>
     <div class="arrows"><button id="rPrev" aria-label="Previous models">←</button><button id="rNext" aria-label="Next models">→</button></div></div></div>
   <div class="rail" id="rail" tabindex="0" aria-label="Models"></div>
-  <p class="note" data-i="priceNote">Prices are indicative ex-showroom starting prices. For today's on-road price in Bhadrak, colours and stock, call or WhatsApp us.</p>
+  <p class="note" data-i="priceNote">Starting ex-showroom prices at Sanjib Hero, Bhadrak. Open any model to see all its versions and prices. For the on-road price, colours and stock, call or WhatsApp us.</p>
 </div></section>
 
 <section class="band warm"><div class="wrap">
@@ -182,7 +182,7 @@ def model_page(m):
     <div class="mside">
       <span class="seg">{E(m['seg'])}</span>
       <h1>{E(m['name'])}</h1>
-      <div class="price"><span id="mPriceV"></span><small data-i="mPriceNote">Indicative ex-showroom starting price. Ask us for the on-road price in Bhadrak.</small></div>
+      <div class="price"><span id="mPriceV"></span><small data-i="mPriceNote">Starting ex-showroom price at our showroom. See every version and its price below.</small></div>
       <div class="facts">
         <div class="fact glass"><small data-i="engine">Engine</small><b id="fEngine"></b></div>
         <div class="fact glass"><small data-i="fMileage">Mileage</small><b id="fMileage"></b></div>
@@ -200,6 +200,7 @@ def model_page(m):
   </div>
 </div></section>
 <section class="band warm"><div class="wrap specgrid">
+  <div class="rv" id="verWrap" hidden><h2 data-i="verT">Versions &amp; prices</h2><table class="spect vert glass"><thead><tr><th scope="col" data-i="verCol">Version</th><th scope="col" data-i="exCol">Ex-showroom</th><th><span class="sr">WhatsApp</span></th></tr></thead><tbody id="verB"></tbody></table><p class="note" data-i="verNote">Ex-showroom prices at Sanjib Hero, Bhadrak. On-road price adds RTO and insurance — ask us for the final figure.</p></div>
   <div class="rv"><h2 data-i="specsT">Specifications</h2><table class="spect glass"><tbody id="specT"></tbody></table><p class="note" data-i="specNote">Manufacturer-claimed figures; they can differ slightly by variant. Colours depend on variant and stock.</p></div>
   <div class="rv"><h2 data-i="coloursT">Colour options</h2><ul class="cols" id="cols"></ul></div>
 </div></section>
